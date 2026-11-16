@@ -1,0 +1,904 @@
+{
+  "full_name": "lawlite19/MachineLearning_Python",
+  "owner": "lawlite19",
+  "name": "MachineLearning_Python",
+  "url": "https://github.com/lawlite19/MachineLearning_Python",
+  "description": "机器学习算法python实现",
+  "primary_language": "Python",
+  "topics": [],
+  "license_spdx": "MIT",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 8666,
+  "forks": 2516,
+  "open_issues": 10,
+  "created_at": "2016-10-17T15:44:59Z",
+  "pushed_at": "2024-05-20T17:21:57Z",
+  "updated_at": "2026-11-16T13:11:03Z",
+  "commits": [
+    {
+      "sha": "f8d02fd9fb2bb8268076cc7d30ae86c49988caf7",
+      "author_login": "lawlite19",
+      "authored_at": "2020-12-16T07:49:22Z",
+      "message": "Create FUNDING.yml"
+    },
+    {
+      "sha": "fc954f68d8b2d89ed4463308873ebce0d22ddaa2",
+      "author_login": "lawlite19",
+      "authored_at": "2018-11-07T08:01:44Z",
+      "message": ":memo: fix catalog of readme"
+    },
+    {
+      "sha": "5aeddce19286640becfcded59faf589453eba89e",
+      "author_login": "lawlite19",
+      "authored_at": "2018-11-07T07:56:47Z",
+      "message": ":memo: fix catalog of readme"
+    },
+    {
+      "sha": "4f71b0cd8ada920a78a07b20b502b4e3e16d245e",
+      "author_login": "lawlite19",
+      "authored_at": "2018-09-29T02:04:46Z",
+      "message": "fix logisticRegression_scikit-learn.py"
+    },
+    {
+      "sha": "eb27bf95cfc2e82e83f255870a8f2e8717416aec",
+      "author_login": "lawlite19",
+      "authored_at": "2018-09-28T16:34:27Z",
+      "message": ":memo: some updates"
+    },
+    {
+      "sha": "d3d71d8f43c1ab2cdf8d19be259fa59c6eb1a647",
+      "author_login": "lawlite19",
+      "authored_at": "2018-09-28T14:07:39Z",
+      "message": "Merge pull request #10 from Alex1996a/patch-1"
+    },
+    {
+      "sha": "7e2fd6504ded39dff47775852ba0d6d551d56eda",
+      "author_login": "lawlite19",
+      "authored_at": "2018-09-28T14:02:22Z",
+      "message": "Merge pull request #6 from cclauss/modernize-python2-code"
+    },
+    {
+      "sha": "4dd56d6e4dfb9e318bd50c52336b135313b7472f",
+      "author_login": "lawlite19",
+      "authored_at": "2018-09-28T14:01:48Z",
+      "message": "Merge branch 'master' into modernize-python2-code"
+    },
+    {
+      "sha": "c50d765efd81ef9f5d9a33b9a1e96f1e0b79dbdf",
+      "author_login": "0XFF-96",
+      "authored_at": "2018-05-16T01:53:34Z",
+      "message": "fix 梯度下降公式"
+    },
+    {
+      "sha": "d8bd5f1f1ad4170336332205519daca9b52d2ac4",
+      "author_login": "lawlite19",
+      "authored_at": "2018-03-12T03:23:20Z",
+      "message": ":bug: fix异常检测F1Score计算"
+    },
+    {
+      "sha": "e23cab5c264383a16fb882fe4a01f944fa78ff69",
+      "author_login": null,
+      "authored_at": "2018-01-04T11:33:24Z",
+      "message": "# -*- coding: utf-8 -*-"
+    },
+    {
+      "sha": "202ff3b0c04203fb9e74856d597f0318dbc825bc",
+      "author_login": null,
+      "authored_at": "2018-01-04T11:22:59Z",
+      "message": "Modernize Python 2 code to get ready for Python 3"
+    },
+    {
+      "sha": "0fe8d2e80db49ef529b3f3b9a1cdbda7cff7460f",
+      "author_login": "lawlite19",
+      "authored_at": "2018-01-04T10:54:06Z",
+      "message": ":memo: fix an error of NN"
+    },
+    {
+      "sha": "e7b815f4043e06b7162a8730ac391616eb920766",
+      "author_login": "lawlite19",
+      "authored_at": "2018-01-02T03:21:08Z",
+      "message": ":memo: svm可视化边界fix"
+    },
+    {
+      "sha": "7eac77f7446a0c69bfb1a8be7da405895409d131",
+      "author_login": "lawlite19",
+      "authored_at": "2017-12-08T02:46:06Z",
+      "message": ":memo: 修改神修修改readme"
+    },
+    {
+      "sha": "01d568878e1f49d3d983e78039442ce72bb90862",
+      "author_login": "lawlite19",
+      "authored_at": "2017-12-08T02:40:59Z",
+      "message": ":memo: 修改神经网络部分bug"
+    },
+    {
+      "sha": "7fc56845e7ef008e5a28233d455f98fc82a77d18",
+      "author_login": "lawlite19",
+      "authored_at": "2017-06-25T02:57:05Z",
+      "message": ":memo: add MIT license"
+    },
+    {
+      "sha": "63f6c1075b2cccf28f3ddc5bcbc575aee1ba0b6d",
+      "author_login": "lawlite19",
+      "authored_at": "2017-06-25T02:30:04Z",
+      "message": "Create LICENSE"
+    },
+    {
+      "sha": "3a5c22f2b9c4ff8d33a499b10a24b4b18e9921d3",
+      "author_login": "lawlite19",
+      "authored_at": "2017-04-11T13:15:53Z",
+      "message": ":tada: 修复神经网络在Pyhton3.5中可视化图片和权重函数问题"
+    },
+    {
+      "sha": "ad7375afd47b0dfd7f544a4b269dcc1fda921686",
+      "author_login": "lawlite19",
+      "authored_at": "2017-04-08T15:05:58Z",
+      "message": ":memo: 添加目录树"
+    },
+    {
+      "sha": "733ff95f010fe0896d753bb82fb11ca6e7ec2f1b",
+      "author_login": "lawlite19",
+      "authored_at": "2017-04-08T15:04:32Z",
+      "message": ":memo: 添加目录树"
+    },
+    {
+      "sha": "703a684ada7952b31306e2b314f3a8295196b237",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T10:37:44Z",
+      "message": "add formula"
+    },
+    {
+      "sha": "51317ebc310e5e5b63dbf1c0d239e25ec8eada1d",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T09:54:35Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "941421f27c451d233de98775c8abdd9a6786b075",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T09:53:34Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "43d423290f8183320d3abd4106c1a600daa4e54a",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T09:43:59Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "1ed157a26ce7d351535ba2e432920565b9ac36f9",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T09:42:23Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "65325808e9278d53284071638b8f87a2755d9902",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T08:15:07Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "d6e6f300872213dec4aeeeec962b6bd883d621ad",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T07:40:07Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "6c6288944e70986d3932420b457b67250d678cec",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T07:22:05Z",
+      "message": ":memo: add anomaly detection readme"
+    },
+    {
+      "sha": "efc8d31c9cdce0ae75309ed4280d42fbabc91415",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T06:57:18Z",
+      "message": ":memo: add code anomaly detection readme"
+    },
+    {
+      "sha": "3bc2172d05b03caa1809cd20411223964f378710",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-28T06:37:05Z",
+      "message": "add code anomaly detection异常检测代码"
+    },
+    {
+      "sha": "9f46fc7f3c58f03e6d0f964d61a50e992b132175",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-25T10:52:33Z",
+      "message": ":: coding"
+    },
+    {
+      "sha": "ce045fdf71ee9094565bd999e0be195ad067efb1",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-22T08:44:54Z",
+      "message": ":memo: 使用scikit-learn 中的PCA实现降维"
+    },
+    {
+      "sha": "2a2326322e614785f83d1db2376072448221c654",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-22T08:41:06Z",
+      "message": ":memo: 使用scikit-learn 中的PCA实现降维"
+    },
+    {
+      "sha": "6860053c9858f74ecab7721b28ba6ac442b2fdf6",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T14:14:38Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "09781cd0f1f73d515aa4c6a19d0aaa8e35b1830b",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T14:07:12Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "b0944805d16b2906384488924457668aa62e1d7a",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T14:04:30Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "324542bb626b56002754a1cbae582fd738f77f48",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T14:03:43Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "d31823c07689bca362ba2b7f70169a76994dcf19",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T13:59:47Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "d3e367e553ad6eca03dc8211a46124e914770abe",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T13:56:30Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "0d17bd908ddddbb85f5be768cd2949f092d8efb5",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T13:54:25Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "e1b7fcd3cfbfe2d5742759277af2194e9e8971cb",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T13:52:11Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "75d6f370bbb3e8b5130f9ef2edc924da32bc99e1",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T13:51:30Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "bc3624901a28dbcb231baf51d6a5e08e75dd7e09",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T13:48:05Z",
+      "message": ":memo: PCA主成分分析，数据降维"
+    },
+    {
+      "sha": "8b5da448fe36217c70bb659a390db8227cd68203",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-21T10:35:25Z",
+      "message": "add PCA code"
+    },
+    {
+      "sha": "06470cd07ce2894d7b86e1ffde04861fdb37bb05",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-12T02:05:57Z",
+      "message": "test ssh"
+    },
+    {
+      "sha": "1083e12b7361f252635f19ee04a9d1452a764d4a",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-09T14:58:07Z",
+      "message": ":memo: 增加梯度下降最小化代价原因"
+    },
+    {
+      "sha": "4c440cd74cc315a666ca8d4a0ffd805e7e707851",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-09T14:27:53Z",
+      "message": ":memo: 增加梯度下降最小化代价原因"
+    },
+    {
+      "sha": "afc2acb96437b101e2b1d19e35d54da70010c868",
+      "author_login": "lawlite19",
+      "authored_at": "2016-12-09T14:25:38Z",
+      "message": ":memo: 增加梯度下降最小化代价原因"
+    },
+    {
+      "sha": "67acf4dcbce51ed6ba845d8ffe30ab67f0016dbb",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-25T10:19:07Z",
+      "message": ":art PCA主成分分析"
+    },
+    {
+      "sha": "fae67e6b5195cff6d5a13e816d66267603269757",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-18T09:23:57Z",
+      "message": "K-Means"
+    },
+    {
+      "sha": "034c2475a0cb999c2c9be32b71937aebfc2b53a0",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-18T09:01:43Z",
+      "message": "K-Means"
+    },
+    {
+      "sha": "2e9dffc6cf4dbba8e86dcec33602c61fd049033e",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-18T09:01:12Z",
+      "message": "K-Means"
+    },
+    {
+      "sha": "516765219df6649d26a9f315440e2abadeba590a",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-18T08:57:44Z",
+      "message": "K-Means"
+    },
+    {
+      "sha": "3705ccc9cf2deb56f7da2764558a6b11e28ff4d2",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-10T14:15:07Z",
+      "message": "KMenas 聚类"
+    },
+    {
+      "sha": "c8c59ca69757b51cfa0fcac744ce4a43056ccf06",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-10T14:04:33Z",
+      "message": "KMeas聚类"
+    },
+    {
+      "sha": "a35a3e52680dba9c4b137c8ae0e9262268f261b3",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-09T14:19:02Z",
+      "message": "K-Means聚类"
+    },
+    {
+      "sha": "1f8e75ddb7b66b1486b21969493c9f8c812b4525",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T16:09:17Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "1cdb5a502b75dbcfe4f5f7aec22ca5257a859397",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T15:02:21Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "00a07d8d61f669d6cf072783691b7447f880681c",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T14:52:19Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "3a63f13ba3efaa701fdc186e3081006f5a583e10",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T14:45:00Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "d81f5935c2a8e382e6f13632258b818a7f5deba2",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T12:17:36Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "802739876bb0d05e82aab18f492545d1114f5673",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T12:10:50Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "5b39d9ef72631ecdbe4b2c2460790a1f9353a290",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T11:56:47Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "708df8a6b8c87250c78fcbfb9fcbf5cc381223bc",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T11:23:07Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "74afc0e54cc554b384e2e1e20b76b83870e09590",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T11:16:38Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "b19027a00d956b804c8370a76c1eae047e47518b",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T10:49:18Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "bcade57e260b55b93454c1e17f723e232c1034fa",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T09:34:24Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "2998f8ff81f9ce46f9c017ed65532e62692f7541",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T03:35:42Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "b2640f509eced6c67b7f277edd64d7077a2c2aea",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T03:16:17Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "1ea92097effe3d6861b7cbc026ef36f39fa124b7",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-08T02:46:56Z",
+      "message": "SVM"
+    },
+    {
+      "sha": "2aaf3e47968bf8c4b7d3c5db42ec53046d299491",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-05T15:15:41Z",
+      "message": "change readme"
+    },
+    {
+      "sha": "156aa72006eb74e0f6aa1182c53bb6c446bcde79",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-05T03:22:42Z",
+      "message": "神经网络"
+    },
+    {
+      "sha": "08fe8f42e6bcbf42a58d77519d0ed8571c8dce42",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-05T02:58:24Z",
+      "message": "神经网络"
+    },
+    {
+      "sha": "674bc338b5ca85645a416e8ac3d968e93b98837a",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T13:16:55Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "797449243cac6197780d3944975f51eed4b2dd52",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T13:15:13Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "43c7cef46addc3f3b01b20fa157013dc20841c04",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T13:13:43Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "5041748529cc3f4ee1158c00f014fbe95a72695c",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T13:11:52Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "211db913e359884ed5780b6d0f9d6e183a8c1f2a",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T09:03:39Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "4b97ea7d1afcf025c81e5689ef5c866225d561d7",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:50:03Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "e23d56bd4eb90efbee177ea95739da00bd53144d",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:48:43Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "ab45e10ffe7a25ca02f6f90e26fbab17e2cc0cd6",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:34:52Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "d8aec502449d57bd41203fb5b5eabebf3c0d81ce",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:14:02Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "ecf615d61639c0ba635c2ab17356f0dd75b7dc6c",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:13:07Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "9178c1e4f65d8c4f20e9b87a72f0047d2d7bb2a3",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:08:33Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "978be43023a0a66ba05d7c6143fd684667bac270",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:07:20Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "47898c72ccf57811054c3d065cb60fa681dc6bc9",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-04T08:05:50Z",
+      "message": "Neural Network"
+    },
+    {
+      "sha": "715eb020bc0c83e31565b9b4081939d7b0e67649",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-02T13:32:52Z",
+      "message": "神经网络"
+    },
+    {
+      "sha": "6768e4c9bbda5fa2c793cb6a738f19655d59e377",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-02T13:26:35Z",
+      "message": "神经网络"
+    },
+    {
+      "sha": "3c953d6747a090ce7905852e7c655e77ff024de8",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-01T14:03:51Z",
+      "message": "逻辑回归——手写数字识别"
+    },
+    {
+      "sha": "b48ab4fc86d610fd72ad129ccdbfe89db4959939",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-01T14:02:24Z",
+      "message": "逻辑回归——手写数字识别"
+    },
+    {
+      "sha": "e179a6d218ee55550417fed088744b08f1ee6b26",
+      "author_login": "lawlite19",
+      "authored_at": "2016-11-01T05:46:14Z",
+      "message": "逻辑回归 多分类"
+    },
+    {
+      "sha": "438e96c457ef386e0e1d73087727fc66bddeaab6",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T09:55:36Z",
+      "message": "逻辑回归"
+    },
+    {
+      "sha": "75eb351afec7beccd975844eb52a4d0117a6c16c",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T09:26:42Z",
+      "message": "逻辑回归"
+    },
+    {
+      "sha": "f2ae48af4d3576a5e761474596b1d7bd814270f2",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T09:11:36Z",
+      "message": "逻辑回归"
+    },
+    {
+      "sha": "f0b5627c1d83b65f70eb5d03e2d2a56eb962b0d3",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T08:42:43Z",
+      "message": "逻辑回归"
+    },
+    {
+      "sha": "942f3d4b57fc6620d4058a77189f6e317abad7a1",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T08:34:21Z",
+      "message": "逻辑回归"
+    },
+    {
+      "sha": "ddea5ce7771b89e7612c8765d42eb729e0ed6403",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T08:30:56Z",
+      "message": "逻辑回归"
+    },
+    {
+      "sha": "507d3fa2917bcb628572034520166fec3eebf065",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T08:27:47Z",
+      "message": "Logistic Regression 说明"
+    },
+    {
+      "sha": "2b59aac80198ff7e90f41716e4cc4885f3c6cbad",
+      "author_login": "lawlite19",
+      "authored_at": "2016-10-31T07:38:48Z",
+      "message": "add"
+    }
+  ],
+  "issues": [
+    {
+      "number": 33,
+      "title": "发现线性回归归一化其实不需要加入",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-09-27T09:43:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 32,
+      "title": "MCP Server 功能演示",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2025-05-29T08:11:29Z",
+      "closed_at": "2025-05-29T08:12:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 30,
+      "title": "学到了，谢谢！",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-24T13:36:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 29,
+      "title": "Create Ml-python",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-05-20T17:21:57Z",
+      "closed_at": "2025-10-31T18:19:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 28,
+      "title": "Create ML",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-09-19T02:38:41Z",
+      "closed_at": "2025-01-10T03:23:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 27,
+      "title": "Update LinearRegression_scikit-learn.py",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-09-08T13:02:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 26,
+      "title": "Trading model",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-10T20:15:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 25,
+      "title": "Create requirements.txt",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-05-12T06:07:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 24,
+      "title": "请教如何建立这样的知识体系",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-01-19T11:32:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 23,
+      "title": "机器学习相关",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-07T15:40:26Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 22,
+      "title": "Hi sir I want to learn python machine learning for that I should want to learn python first or I want to start machine learning now ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-01-17T17:49:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 19,
+      "title": "学习",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-09-15T06:00:59Z",
+      "closed_at": "2020-09-25T07:41:10Z",
+      "first_response_at": null
+    },
+    {
+      "number": 18,
+      "title": "Website development",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-28T07:18:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 17,
+      "title": "Pavan",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-29T18:13:26Z",
+      "closed_at": "2020-09-02T10:50:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 16,
+      "title": "机器学习",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-06-23T16:28:59Z",
+      "closed_at": "2020-09-02T10:50:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 15,
+      "title": "Python-machine learning",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-05-11T07:59:44Z",
+      "closed_at": "2020-05-11T08:00:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 14,
+      "title": "机器学习",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-03-18T14:02:15Z",
+      "closed_at": "2020-06-17T01:01:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 13,
+      "title": "readMe文档中目录链接没法跳转。",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-07T07:37:56Z",
+      "closed_at": "2020-06-23T16:30:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 12,
+      "title": "xor using Ann added",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-01T17:57:44Z",
+      "closed_at": "2020-06-14T15:44:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 11,
+      "title": "LogisticRegression_scikit-learn.py",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-09-18T09:08:33Z",
+      "closed_at": "2020-09-02T10:50:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 10,
+      "title": "fix 梯度下降公式",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-05-16T01:53:52Z",
+      "closed_at": "2018-09-28T14:07:39Z",
+      "first_response_at": null
+    },
+    {
+      "number": 9,
+      "title": "假负表达式错误，selectThreshold中fn = np.sum((cvPrecision == 1) & (yval == 0)).astype(float)",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-12T02:32:17Z",
+      "closed_at": "2025-08-30T03:29:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 8,
+      "title": "Font issue for MacOS",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-08T08:25:05Z",
+      "closed_at": "2018-03-08T08:26:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 7,
+      "title": "# -*- coding: utf-8 -*-",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-05T11:08:53Z",
+      "closed_at": "2018-09-28T14:09:10Z",
+      "first_response_at": null
+    },
+    {
+      "number": 6,
+      "title": "Modernize Python 2 code to get ready for Python 3",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-04T11:24:32Z",
+      "closed_at": "2018-09-28T14:02:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 5,
+      "title": "bug？",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-12-29T05:47:38Z",
+      "closed_at": "2018-01-02T03:19:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 4,
+      "title": "关于nnGradient函数的一个问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-12-05T08:01:17Z",
+      "closed_at": "2017-12-08T03:07:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 3,
+      "title": "关于反向传播的问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2017-12-04T03:05:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 2,
+      "title": "关于nn_params的问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-12-04T02:32:24Z",
+      "closed_at": "2017-12-04T03:11:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1,
+      "title": "这里理论推导应该是负梯度方向啊，为什么这里用的是梯度方向，关键是结果还正确。",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-11-24T07:41:05Z",
+      "closed_at": "2017-11-25T13:10:22Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "lawlite19",
+      "contributions": 119
+    },
+    {
+      "login": "0XFF-96",
+      "contributions": 1
+    }
+  ],
+  "releases": [],
+  "collected_at": "2026-11-16T14:29:00.859258Z"
+}

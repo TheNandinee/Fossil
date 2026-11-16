@@ -1,0 +1,529 @@
+{
+  "full_name": "sxei/chrome-plugin-demo",
+  "owner": "sxei",
+  "name": "chrome-plugin-demo",
+  "url": "https://github.com/sxei/chrome-plugin-demo",
+  "description": "《Chrome插件开发全攻略》配套完整Demo，欢迎clone体验",
+  "primary_language": "JavaScript",
+  "topics": [],
+  "license_spdx": null,
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 8659,
+  "forks": 1891,
+  "open_issues": 32,
+  "created_at": "2017-06-02T11:40:11Z",
+  "pushed_at": "2023-02-05T12:10:19Z",
+  "updated_at": "2026-11-14T17:19:09Z",
+  "commits": [
+    {
+      "sha": "e57a885efbc6fa36dd2d7fb79c3ab681a9ddf342",
+      "author_login": "sxei",
+      "authored_at": "2020-06-18T03:32:20Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "fcf38a4305fd9a33184f1fcda4c27b03e8127276",
+      "author_login": "sxei",
+      "authored_at": "2020-06-08T11:16:45Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "223c5ae71e20072fcb4dbc7a7c435e3ec15f350d",
+      "author_login": "sxei",
+      "authored_at": "2020-05-19T04:54:15Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "8ac8f29ebe703b85e2320e8e6b7aba90b4fb5cdb",
+      "author_login": "sxei",
+      "authored_at": "2019-12-24T07:04:44Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "31f085b936f2f119aaaca49ded343e9704b575ed",
+      "author_login": "sxei",
+      "authored_at": "2019-10-29T07:46:01Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "93949165f843714bfba57d09315b784b547ac369",
+      "author_login": null,
+      "authored_at": "2019-01-14T03:32:47Z",
+      "message": "增加 simple-chrome-plugin-demo，修改原代码目录名称，修改自述文件。"
+    },
+    {
+      "sha": "93fc19f93d7ed3f153b5a9e5cbc316b72f92e511",
+      "author_login": "sxei",
+      "authored_at": "2018-11-08T06:36:46Z",
+      "message": "Merge pull request #7 from hiyangguo/patch-1"
+    },
+    {
+      "sha": "c7445e6ad593174c00efef76d82bc51329aef12b",
+      "author_login": "hiyangguo",
+      "authored_at": "2018-11-07T15:12:10Z",
+      "message": "Bugfixed：修复调用方式对比一节中 Table 的排版错误"
+    },
+    {
+      "sha": "fd961f89e27bbde9180b185daf2e31b8057b6d87",
+      "author_login": "sxei",
+      "authored_at": "2018-01-15T03:32:42Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "9927d235d4f6045b9e2b0c602e75fb3f54ab9459",
+      "author_login": null,
+      "authored_at": "2017-07-10T14:36:59Z",
+      "message": "修改介绍文件"
+    },
+    {
+      "sha": "0f518853f1a1f2e0632b42baa3fb8b2138b2220d",
+      "author_login": "sxei",
+      "authored_at": "2017-06-25T18:13:17Z",
+      "message": "修改示例"
+    },
+    {
+      "sha": "c5ffb784a5d5ae89fc96e22129db81b8252cbff5",
+      "author_login": null,
+      "authored_at": "2017-06-23T13:11:15Z",
+      "message": "大修改"
+    },
+    {
+      "sha": "669babe5fd8916b6db81414fc73ae1117e708516",
+      "author_login": null,
+      "authored_at": "2017-06-16T10:54:57Z",
+      "message": "修改文件"
+    },
+    {
+      "sha": "1bc804cf7d28ab7a12e782a256196e02f804ec86",
+      "author_login": null,
+      "authored_at": "2017-06-02T11:40:48Z",
+      "message": "初始化"
+    },
+    {
+      "sha": "5bf1ff7cfdab478cb799258e37461f8c3b026d19",
+      "author_login": "sxei",
+      "authored_at": "2017-06-02T11:40:11Z",
+      "message": "Initial commit"
+    }
+  ],
+  "issues": [
+    {
+      "number": 46,
+      "title": "version 2",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-02-26T12:53:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 45,
+      "title": "V3版本开发视频教程，欢迎入群共同学习",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-25T07:04:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 44,
+      "title": "求开发插件，很简单。",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-10-11T03:49:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 43,
+      "title": "博客打不开了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-06-11T15:27:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 42,
+      "title": "JS 通信理没有介绍 通过 chrome.scripting.executeScript 添加的 JS 如何与其他的JS 通信",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-11-13T08:50:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 41,
+      "title": "我要付费入群，我的微信bingxinti",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-11-02T09:49:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 40,
+      "title": "交友失败♂",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-10-17T03:47:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 39,
+      "title": "Update README.md",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-02-05T12:10:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 38,
+      "title": "加群被拒绝了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-01-06T03:32:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 37,
+      "title": "Add a Gitter chat badge to README.md",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2022-10-19T11:46:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 36,
+      "title": "请教下如何知道 background、content-scripts 分别能访问哪些 API？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-09-24T16:42:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 35,
+      "title": "大大，想进群，麻烦再贴一个群二维码",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-06-27T06:22:30Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 34,
+      "title": "想进群和基佬们交流下",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-04-22T06:19:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 33,
+      "title": "请问下怎么把项目部署在camo上面",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-03-15T13:22:37Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 32,
+      "title": "问下 popup 弹出的框的页面能改大么，我改到800px就不能再大了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-03-06T01:46:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 31,
+      "title": "来个V3版本的chrome扩展的开发全攻略吧，绝对是国语全网独一份啊",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-12-23T01:56:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 30,
+      "title": "js 文件路径",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-12-23T01:47:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 29,
+      "title": "请教一个问题！关于tabs.sendMessage",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-12-18T18:53:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 28,
+      "title": "希望补充“获取tabs图标”的相关知识点",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-11-01T07:03:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 27,
+      "title": "微信群进不了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-09-16T07:00:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 26,
+      "title": "如何调试popup.html",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-10T00:10:06Z",
+      "closed_at": "2020-07-10T14:33:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 25,
+      "title": "微信群扫码过期。",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-28T10:44:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 24,
+      "title": "扩展开发能实现实时预览吗？每次重载unpacked太慢了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-23T02:58:27Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 22,
+      "title": "补充一个应该是一般的调试devtools.js的方法",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-02-27T14:47:59Z",
+      "closed_at": "2020-03-16T03:41:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 21,
+      "title": "谢谢总结，学习了！",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-02-18T14:50:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 20,
+      "title": "setPopup的参数",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-01-02T03:20:07Z",
+      "closed_at": "2020-01-02T03:55:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 19,
+      "title": " \"content_scripts\" 里用 JS 引入外部 CSS 文件的样式加载问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-12-22T13:45:06Z",
+      "closed_at": "2019-12-25T09:37:47Z",
+      "first_response_at": null
+    },
+    {
+      "number": 18,
+      "title": "Can someone create an extension for me? Please",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-11-02T17:27:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 17,
+      "title": "inject注入js加载顺序问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-08-21T03:05:14Z",
+      "closed_at": "2020-07-30T13:39:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 16,
+      "title": "希望补充插件TCP通信方面的实例",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-05-30T03:00:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 15,
+      "title": "桌面通知 chrome.notifications  需要定义权限",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-05-05T08:25:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 14,
+      "title": "修复一个小失误",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-04-02T05:30:37Z",
+      "closed_at": "2019-04-03T02:19:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 13,
+      "title": "大佬，有个小问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-03-16T07:20:16Z",
+      "closed_at": "2019-03-19T11:11:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 12,
+      "title": "请教一个问题,可否在content-script中改变window下变量的值",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-03-13T09:32:55Z",
+      "closed_at": "2019-04-22T06:22:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 11,
+      "title": "操作cookie的疑问",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-12-12T04:03:27Z",
+      "closed_at": "2018-12-18T09:15:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 10,
+      "title": "关于 `injected-script`和 `content-script` 的描述有误。",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-12T09:52:41Z",
+      "closed_at": "2019-04-22T06:26:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 9,
+      "title": "发布审核出现延期问题？ 一般审核周期会是多长时间？",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-09T09:43:02Z",
+      "closed_at": "2018-11-13T03:33:07Z",
+      "first_response_at": null
+    },
+    {
+      "number": 8,
+      "title": "大佬,问个问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-07T17:40:06Z",
+      "closed_at": "2018-11-08T06:36:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 7,
+      "title": "Bugfixed：修复调用方式对比一节中 Table 的排版错误",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-11-07T15:12:25Z",
+      "closed_at": "2018-11-08T06:36:47Z",
+      "first_response_at": null
+    },
+    {
+      "number": 6,
+      "title": "写的太详细了，补充一个quick start",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-09-29T02:07:15Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 5,
+      "title": "popup的窗口 如何使用圆角",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-09-27T12:55:35Z",
+      "closed_at": "2018-10-14T03:08:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 4,
+      "title": "在Chrome70上，好几个onxxx事件出现没有此属性的错误",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-09-01T10:28:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 3,
+      "title": "好文，补充",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-12T07:45:22Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 2,
+      "title": "`調試方式對比` 部份的表格配置似乎有誤",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-06-04T08:14:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 1,
+      "title": "修改script,image,requestHeaders项目无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-05-02T09:37:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "sxei",
+      "contributions": 9
+    },
+    {
+      "login": "hiyangguo",
+      "contributions": 1
+    }
+  ],
+  "releases": [],
+  "collected_at": "2026-11-16T14:29:02.915453Z"
+}

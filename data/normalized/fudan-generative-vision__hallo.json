@@ -1,0 +1,1311 @@
+{
+  "full_name": "fudan-generative-vision/hallo",
+  "owner": "fudan-generative-vision",
+  "name": "hallo",
+  "url": "https://github.com/fudan-generative-vision/hallo",
+  "description": "Hallo: Hierarchical Audio-Driven Visual Synthesis for Portrait Image Animation",
+  "primary_language": "Python",
+  "topics": [
+    "face-animation",
+    "image-animation",
+    "video-animation"
+  ],
+  "license_spdx": "MIT",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 8675,
+  "forks": 1119,
+  "open_issues": 114,
+  "created_at": "2024-06-12T02:53:36Z",
+  "pushed_at": "2024-09-14T13:23:02Z",
+  "updated_at": "2026-11-15T21:44:45Z",
+  "commits": [
+    {
+      "sha": "8fd7c572a3d43c2a9c1a5473219ce4fc1b6e3ed2",
+      "author_login": "cuijh26",
+      "authored_at": "2024-09-14T13:23:01Z",
+      "message": "Update README.md (#195)"
+    },
+    {
+      "sha": "83dd4ebf52baa27de737045773d4fc4163d7c820",
+      "author_login": "xumingw",
+      "authored_at": "2024-07-04T03:21:08Z",
+      "message": "fix: bug #124 (#133)"
+    },
+    {
+      "sha": "c1ce01f25eafa2084d4cb699396e295320879211",
+      "author_login": null,
+      "authored_at": "2024-07-02T06:15:45Z",
+      "message": "docs: fix huggingface demo & model links (#127)"
+    },
+    {
+      "sha": "ea7478eecaa23a5e7892fe8272b1eeab23d68006",
+      "author_login": null,
+      "authored_at": "2024-06-28T08:30:32Z",
+      "message": "docs: add News & update Roadmap in README.md (#116)"
+    },
+    {
+      "sha": "0aa001a178d5fe656af2016983cac420d6b0b418",
+      "author_login": "xumingw",
+      "authored_at": "2024-06-28T07:38:10Z",
+      "message": "docs: add data preprocessing and training guide (#113)"
+    },
+    {
+      "sha": "3ba5448b45d9d4246c9cd2fdbb5885350832afee",
+      "author_login": "qingkunsu",
+      "authored_at": "2024-06-27T11:21:09Z",
+      "message": "docs: Add a new HF demo to the Community Resources section: TTS x Hallo Talking Portrait Generator. (#109)"
+    },
+    {
+      "sha": "53bc81aed722ea69ecc99ad2faa55591496443d9",
+      "author_login": "xumingw",
+      "authored_at": "2024-06-27T06:54:01Z",
+      "message": "feat: data preprocessing code of hallo (#103)"
+    },
+    {
+      "sha": "0152cd969e587dc2cb35e6c46cdb45bfde453704",
+      "author_login": "xumingw",
+      "authored_at": "2024-06-26T16:54:16Z",
+      "message": "feat: training code of hallo (#101)"
+    },
+    {
+      "sha": "cfd181598db0bfb79b37bf16bd4e1df7c19accdb",
+      "author_login": null,
+      "authored_at": "2024-06-26T02:29:29Z",
+      "message": "docs: fix wrong hf space link & remove deprecated schedule (#96)"
+    },
+    {
+      "sha": "c92a25e5dd62f72df1993ffd76a192d8d9305a72",
+      "author_login": null,
+      "authored_at": "2024-06-24T16:04:40Z",
+      "message": "feat: merge config with cli args (#89)"
+    },
+    {
+      "sha": "c2b8ab55a9e1a849b7164d4574d19939657ce603",
+      "author_login": null,
+      "authored_at": "2024-06-24T15:57:12Z",
+      "message": "docs: Update News & Roadmap in README (#86)"
+    },
+    {
+      "sha": "01d7fa2272a10a9dabf1eb5cdb67be8c67ef6517",
+      "author_login": "danieldunderfelt",
+      "authored_at": "2024-06-24T01:20:37Z",
+      "message": "Fix face detect when no faces are detected. Install only onnxruntime-gpu, otherwise CUDA doesn't work. (#85)"
+    },
+    {
+      "sha": "25f032f4a265ba217b5fd915c650ef33a041372a",
+      "author_login": "crystallee-ai",
+      "authored_at": "2024-06-22T09:30:34Z",
+      "message": "fix: add audio padding only in FaceAnimatePipeline (#74)"
+    },
+    {
+      "sha": "77e56b03c96b08daad3fa6ea57760ff105096dbb",
+      "author_login": null,
+      "authored_at": "2024-06-22T06:46:08Z",
+      "message": "docs: fix \"pretrained_models\" folder structure in README (#83)"
+    },
+    {
+      "sha": "d8e2ccc8333929f5ddbc544c04ba526e55d3560a",
+      "author_login": null,
+      "authored_at": "2024-06-21T05:08:47Z",
+      "message": "fix: optimize gradio demo. remove unnecessary options (#76)"
+    },
+    {
+      "sha": "4f99075c78ee840b32c7101e45840673d28073f6",
+      "author_login": "ashleykleynhans",
+      "authored_at": "2024-06-21T01:52:39Z",
+      "message": "docs: Added link to Docker image and RunPod template in README (#71)"
+    },
+    {
+      "sha": "e12f2303bc59858116f5fe129c2ce2b1a6e9ac0f",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-20T06:10:39Z",
+      "message": "Merge pull request #66 from AricGamma/main"
+    },
+    {
+      "sha": "1c790d3c4254be0053a0cb6e163af5bd065d0569",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-20T06:10:07Z",
+      "message": "Merge pull request #62 from fudan-generative-vision/AricGamma-patch-2"
+    },
+    {
+      "sha": "07ffd49627f20638cb0d98cc6ad6ca5e832e538f",
+      "author_login": "cocktailpeanut",
+      "authored_at": "2024-06-20T06:01:24Z",
+      "message": "feat: gradio WebUI (#51)"
+    },
+    {
+      "sha": "8464f720e6f00089af8f6893e557e1ed13eb171a",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-20T05:59:19Z",
+      "message": "fix: use pytorch+cuda version. test on Ubuntu & Windows"
+    },
+    {
+      "sha": "ec80fdf3a86ff6c990aca7ab6018bf60dcf0e5d4",
+      "author_login": "crystallee-ai",
+      "authored_at": "2024-06-20T03:59:01Z",
+      "message": "docs: update Acknowledgements (#65)"
+    },
+    {
+      "sha": "cfb9dd8a620abf8cf4cb5a488538f90e6d7a7116",
+      "author_login": null,
+      "authored_at": "2024-06-19T15:19:50Z",
+      "message": "docs: Update head video in README.md"
+    },
+    {
+      "sha": "f7379b4f64d0793e515e6feaeec832f68d4a039a",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-19T04:35:55Z",
+      "message": "Merge pull request #54 from Samge0/fix-patch-readme"
+    },
+    {
+      "sha": "0ccca416e96ad2565c2797982aa39ecccb901006",
+      "author_login": "Samge0",
+      "authored_at": "2024-06-19T03:20:06Z",
+      "message": "fix image path: source_imagesre -> ference_images"
+    },
+    {
+      "sha": "e8977cf081ad56b340c4b26256b513cf6a617c9b",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-19T03:05:33Z",
+      "message": "Merge pull request #52 from alexpvpmindustry/patch-1"
+    },
+    {
+      "sha": "4ce3aa14e94973b8672fd15245c2d30b19c04bf9",
+      "author_login": "alexpvpmindustry",
+      "authored_at": "2024-06-19T02:51:39Z",
+      "message": "docs: fix some grammar (#53)"
+    },
+    {
+      "sha": "b5e43b441e82838538756def4c2cfe577bb4d2d4",
+      "author_login": "alexpvpmindustry",
+      "authored_at": "2024-06-19T02:39:47Z",
+      "message": "fix html"
+    },
+    {
+      "sha": "ba83d037d21164477f0aa9c3344d4317ff678792",
+      "author_login": "eltociear",
+      "authored_at": "2024-06-19T02:01:19Z",
+      "message": "docs: update README.md (#49)"
+    },
+    {
+      "sha": "7d92f0499928955a6b9aefb9ef8f462e6fcfae4d",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-18T17:36:24Z",
+      "message": "Merge pull request #47 from AricGamma/docs/README"
+    },
+    {
+      "sha": "11f08926aad1fbac42a661ac48b4cf27fca99dcc",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-18T10:06:23Z",
+      "message": "docs: update README"
+    },
+    {
+      "sha": "1b8e520235c98ff03b50141a7c0d4f3b551e6476",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-18T12:20:34Z",
+      "message": "Merge pull request #46 from AricGamma/fix/setup"
+    },
+    {
+      "sha": "8175d4ba6af1cb72600ae19159c147c5f45bdbd9",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-18T12:15:36Z",
+      "message": "fix: wrong package name"
+    },
+    {
+      "sha": "31c91b19dd434ef49a554081bd2c0202bf4ea799",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-18T03:54:07Z",
+      "message": "Merge pull request #43 from EIFY/patch-1"
+    },
+    {
+      "sha": "2dcdc6262a7beacfa3fb42a3b91e754ce82bca45",
+      "author_login": "EIFY",
+      "authored_at": "2024-06-18T02:58:38Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "3e64ebd383b42ae769b55d63ce14cdc9e8e14482",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-16T08:27:25Z",
+      "message": "Merge pull request #20 from AricGamma/main"
+    },
+    {
+      "sha": "d53ead97406a5165fff1311c01ab32ff402e00ed",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-16T07:42:25Z",
+      "message": "docs: add inference data preparation"
+    },
+    {
+      "sha": "97368ea1413360e00e9d900287c439054608af23",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-16T07:33:25Z",
+      "message": "Merge pull request #17 from AricGamma/main"
+    },
+    {
+      "sha": "b62a2a448223c2361bb0b4f3af48eb63ca25f29a",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-16T07:19:48Z",
+      "message": "docs: add inference examples data"
+    },
+    {
+      "sha": "b6c497efe2ec05003dc4977145ec5da3e51de04b",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-16T02:17:42Z",
+      "message": "Create LICENSE"
+    },
+    {
+      "sha": "309b41c9a4326675ad8b97bbefc6b5af18b49df4",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-15T12:06:18Z",
+      "message": "Merge pull request #12 from AricGamma/main"
+    },
+    {
+      "sha": "117ace4dba712907a086efeb1178cc8c5fb6453b",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-15T11:26:47Z",
+      "message": "merge from source main"
+    },
+    {
+      "sha": "bc7d4e37b32897214318a8c09d0fe36e9d6b9198",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-15T10:19:48Z",
+      "message": "Merge pull request #10 from fudan-generative-vision/AricGamma-patch-1"
+    },
+    {
+      "sha": "f55b40e659334cad05b1f3e844f4a34a31821b43",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-15T10:18:21Z",
+      "message": "Merge pull request #9 from crystallee-ai/main"
+    },
+    {
+      "sha": "bd3de7fcbb4ad721ae03339198d348cca62b7141",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-15T08:34:42Z",
+      "message": "docs: add ffmpeg dependency"
+    },
+    {
+      "sha": "91f7f800de95ecf45592f27a8fed3fd1a7e4904c",
+      "author_login": "AricGamma",
+      "authored_at": "2024-06-15T08:28:52Z",
+      "message": "docs: add inference samples"
+    },
+    {
+      "sha": "18d311648b2517571f70a4495addf356456f8cfc",
+      "author_login": null,
+      "authored_at": "2024-06-15T08:15:05Z",
+      "message": "docs: fix video subtitle"
+    },
+    {
+      "sha": "4402d5701b04b7c848f726d1fbe6e6e3c0001e2f",
+      "author_login": "crystallee-ai",
+      "authored_at": "2024-06-15T08:10:23Z",
+      "message": "docs & fix: update docs and modify requirements"
+    },
+    {
+      "sha": "a47b8d7a4d34cb9b9612793cd439f34d2570422e",
+      "author_login": "siyuzhu-fudan",
+      "authored_at": "2024-06-15T06:46:03Z",
+      "message": "Merge pull request #8 from subazinga/fix/wechat_qr_code"
+    },
+    {
+      "sha": "7a698faf7b8aa9b138ff897521da436508e43574",
+      "author_login": null,
+      "authored_at": "2024-06-15T06:29:22Z",
+      "message": "update the QR code of our wechat community"
+    },
+    {
+      "sha": "01adcde53d9641c63e39f9feba2553620fbcd16a",
+      "author_login": null,
+      "authored_at": "2024-06-15T01:57:11Z",
+      "message": "docs: Update head video (#5)"
+    },
+    {
+      "sha": "21e2ae16ca94df6ee389d1556454a406df2f83ee",
+      "author_login": null,
+      "authored_at": "2024-06-14T18:53:00Z",
+      "message": "docs: fix authors order (#4)"
+    },
+    {
+      "sha": "6a5fdb9da0242c5636be7eb22b8329df9793cb3d",
+      "author_login": null,
+      "authored_at": "2024-06-14T18:39:40Z",
+      "message": "docs: update README (#2)"
+    },
+    {
+      "sha": "6a3e6e355b4ad006d08ed78bdfe85493febe92d3",
+      "author_login": "crystallee-ai",
+      "authored_at": "2024-06-14T18:22:03Z",
+      "message": "feat: base inference code of hallo (#1)"
+    },
+    {
+      "sha": "db73b074ce387a5ee76a062541cbfe9acfb81132",
+      "author_login": null,
+      "authored_at": "2024-06-13T04:31:45Z",
+      "message": "Create README.md"
+    }
+  ],
+  "issues": [
+    {
+      "number": 228,
+      "title": "preprocessing #face is invalid: 0",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-03-26T10:30:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 227,
+      "title": "Loading weighs last very long",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-01-29T09:50:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 226,
+      "title": "Claude/understand eval framework 9 min8",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-01-26T05:16:48Z",
+      "closed_at": "2026-01-26T05:16:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 225,
+      "title": "New Leav",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-10-01T19:51:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 224,
+      "title": "我在train_stage这个过程中，一直显示nccl time out。请问能给出您的意见吗",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-05-10T23:25:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 223,
+      "title": "Is there a way to directly read frames from a video and feed them to the model for training, instead of processing the video into individual frames and storing them locally? Doing so poses a significa",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-05-05T08:15:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 222,
+      "title": "test checkpoint after training",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-05-04T09:04:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 221,
+      "title": "xFormers Module Not Found",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-04-25T23:54:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 220,
+      "title": "Hallo",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2025-04-14T03:45:31Z",
+      "closed_at": "2025-04-14T03:45:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 219,
+      "title": "ONNXRuntimeError",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-04-06T11:34:39Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 218,
+      "title": "ONNXRuntimeError",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-04-06T11:33:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 217,
+      "title": "torch.distributed.elastic.multiprocessing.errors.ChildFailedError:",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-04-02T12:04:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 216,
+      "title": "Get/Add german models?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-03-23T11:29:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 215,
+      "title": "hallo not working on Pinokio with Windows 11",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-02-08T06:32:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 214,
+      "title": "face embedding fail in stage1",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-01-07T06:45:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 213,
+      "title": "显卡是3060 12G，在wsl环境下，用首页中的推理总是Killed",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-29T13:17:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 212,
+      "title": "About  train stage1 step_loss=Nan",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-28T10:16:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 211,
+      "title": "Regarding the Reference Attention Issue",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-26T11:25:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 210,
+      "title": "参考图像选择",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-16T09:50:39Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 209,
+      "title": "cv2.error: OpenCV(4.9.0) :-1: error: (-5:Bad argument) in function 'cvtColor'",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-15T04:04:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 208,
+      "title": "关于测试代码中gradient_checkpointing问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-11-22T03:09:34Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 207,
+      "title": "The huggingface demo link is broken",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-11-14T00:00:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 206,
+      "title": "请问在resnet里面到底要不要motion模块",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-11-08T15:39:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 205,
+      "title": "Diffusers Issue",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-11-06T19:12:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 204,
+      "title": "fatal: unable to access 'https://huggingface.co/fudan-generative-ai/hallo2/': Failed to connect to huggingface.co port 443 after 132846 ms: Connection timed out",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-11-02T06:41:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 203,
+      "title": "libcublasLt.so.11: cannot open shared object file: No such file or directory",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-11-01T14:58:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 202,
+      "title": "图片与音频的对齐问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-10-30T03:09:45Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 201,
+      "title": "请问这几个weight参数具体影响什么呢，我看不太出来",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-10-22T07:54:19Z",
+      "closed_at": "2024-11-21T08:16:00Z",
+      "first_response_at": null
+    },
+    {
+      "number": 200,
+      "title": "Inquery of Fig.3 in paper",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-10-16T07:57:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 199,
+      "title": "ERROR - root - Failed to execute the training process:",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-10-10T11:17:11Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 198,
+      "title": "Differences in validation metrics",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-26T10:59:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 197,
+      "title": "train_stage2 meet problem:  index is out of bounds for dimension",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-26T00:07:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 196,
+      "title": "报错不能打开face_landmarker_v2_with_blendshapes.task",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-09-24T10:49:01Z",
+      "closed_at": "2024-09-29T10:20:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 195,
+      "title": "docs: Add the link of JoyHallo",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-09-14T12:47:53Z",
+      "closed_at": "2024-09-14T13:23:02Z",
+      "first_response_at": null
+    },
+    {
+      "number": 194,
+      "title": "Mandarin checkpoint released （中文权重开源）",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-14T11:36:47Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 193,
+      "title": "是否开源训练数据？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-10T01:33:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 192,
+      "title": "Inquiry about frame dim, 16 for inference and 14 for training? ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-09T07:30:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 191,
+      "title": "mask 类别问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-04T10:06:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 190,
+      "title": "Misalignment between motion module and AnimateDiff",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-03T04:07:45Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 189,
+      "title": "can I improve the quality of the resulting video? And how to do this?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-02T17:30:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 188,
+      "title": "nan loss occurred in training stage1",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-30T03:44:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 187,
+      "title": "Can not import hallo node \"failed import ModuleNotFoundError: No module named 'audio_separator' ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-29T09:26:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 186,
+      "title": "Audio embedding length",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-29T07:54:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 185,
+      "title": "训练数据集",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-27T07:30:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 184,
+      "title": "stage1和stage2有什么区别呢？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-22T06:24:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 183,
+      "title": "Inquiry Regarding Reference Net",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-16T10:01:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 182,
+      "title": "sync-c和sync-d评价指标如何计算",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-08-14T10:23:27Z",
+      "closed_at": "2024-08-19T09:03:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 181,
+      "title": "CUDNN failure 1: CUDNN_STATUS_NOT_INITIALIZED",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-14T01:40:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 180,
+      "title": "About ERROR:root:Failed to execute the training process: name 'str2optimizer8bit_blockwise' is not defined",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-10T02:11:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 179,
+      "title": "Link to hallo docker image is broken",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-08T16:04:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 178,
+      "title": "Could you please let me know when support for Japanese will be added?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-08-05T16:54:29Z",
+      "closed_at": "2024-09-30T13:18:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 177,
+      "title": "Any problem in improving the model's performance on Mandarin Chinese?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-30T06:50:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 176,
+      "title": "About the pretrained checkpoints of Reference Net",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-30T06:11:47Z",
+      "closed_at": "2024-07-31T01:45:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 175,
+      "title": "assert 'detection' in self.models",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-27T02:07:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 174,
+      "title": "about the data cleaning process",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-26T15:47:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 173,
+      "title": "insightface can not pip success",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-26T10:56:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 172,
+      "title": "Which reference picture yields best result?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-25T13:41:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 171,
+      "title": "Failed to execute the training process:",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-24T17:30:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 170,
+      "title": "Artifacts and Lip Sync Issues in Model Training - Seeking Advice from Authors \\n 模型训练中的伪影和嘴形同步问题 - 寻求作者建议",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-24T08:39:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 169,
+      "title": "Artifacts and Lip Sync Issues in Talking Face Model Training - Seeking Advice from Authors 谈话脸模型训练中的伪影和嘴形同步问题 - 寻求作者建议",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-24T08:33:45Z",
+      "closed_at": "2024-07-24T08:33:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 168,
+      "title": "How can this be run on CPU only?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-20T18:16:50Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 167,
+      "title": "why this hell error?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-20T17:54:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 165,
+      "title": "显存恒定9G左右",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-19T02:07:22Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 164,
+      "title": "Question about reduction=mean when computing loss in train stage 2 ?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-17T07:55:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 163,
+      "title": "Some errors in unconditional audio forward",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-17T06:46:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 162,
+      "title": "some bugs when gradient_checkpointing is set True",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-17T03:53:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 161,
+      "title": "how to keep the generated video the same size as the original image",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-17T01:23:39Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 160,
+      "title": "The original image had a green background, why did the background change after it was generated?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-17T00:41:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 159,
+      "title": "Please upload a Google Colab Link ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-16T09:15:27Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 158,
+      "title": "train stage1, not use audio feature, only learn the image generation?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-16T04:15:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 157,
+      "title": "How to change the parameters in the py file to train gpu?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-15T10:10:37Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 155,
+      "title": "Can it be used for task of Lip sync?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-11T04:23:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 154,
+      "title": "pip install -e ,",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-10T23:09:09Z",
+      "closed_at": "2024-07-10T23:27:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 152,
+      "title": "Read the checkpoint of the last training and continue training. The value predicted by the model is nan",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-10T07:54:26Z",
+      "closed_at": "2024-07-11T06:33:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 151,
+      "title": "After latest git pull, inference.py fails with \"cli_args = filter_non_none(vars(args)) NameError: name 'filter_non_none' is not defined\"",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-09T13:50:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 150,
+      "title": "Do you support cats?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-09T11:19:01Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 149,
+      "title": "Frame Count Mismatch Issue During VFHQ Data Preparation",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-09T10:08:01Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 148,
+      "title": "Invalid",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-09T08:54:49Z",
+      "closed_at": "2024-07-09T12:02:46Z",
+      "first_response_at": null
+    },
+    {
+      "number": 147,
+      "title": "Haramard product between two different spatial-sized matrices in Hierarchical Audio-Visual Cross Attention",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-08T08:28:13Z",
+      "closed_at": "2024-07-08T11:34:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 146,
+      "title": "add lora",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-08T07:22:16Z",
+      "closed_at": "2024-07-10T01:16:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 145,
+      "title": "AttributeError: 'tuple' object has no attribute 'shape'",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-06T21:25:50Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 144,
+      "title": "12 steps for no reason.",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-06T19:12:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 143,
+      "title": "torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 192.00 MiB. GPU",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-06T17:45:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 142,
+      "title": "Option without Insightface",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-05T18:02:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 141,
+      "title": "can hallo drive real video",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-05T02:19:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 140,
+      "title": "代码测试时，有些Block没有motion frame作为输入，和训练时不一致",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-04T13:37:31Z",
+      "closed_at": "2024-07-04T13:39:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 139,
+      "title": "scripts.train_stage1  FAILED",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-04T11:00:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 138,
+      "title": "Facial features get distort",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-04T09:28:24Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 137,
+      "title": "About Data Cleaning Process",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-04T08:39:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 136,
+      "title": "What's the significance of `n_motion_frames` and `n_sample_frames`?  How to choose the value?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-04T08:17:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 135,
+      "title": "I got Nan values during the training stage-1 ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-03T08:41:17Z",
+      "closed_at": "2024-07-03T20:54:08Z",
+      "first_response_at": null
+    },
+    {
+      "number": 134,
+      "title": "metrics calculating code",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-03T08:22:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 133,
+      "title": "fix bug #124, add temp net for validation, add face emb validation when extract meta",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-07-03T07:01:56Z",
+      "closed_at": "2024-07-04T03:21:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 132,
+      "title": "Data Preprocessing error: #face is invalid: 0",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-03T02:38:44Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 131,
+      "title": "Issue with xformers",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-02T15:52:42Z",
+      "closed_at": "2024-07-02T20:36:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 130,
+      "title": "Training Datasets",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-02T09:22:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 129,
+      "title": "For ultra long audio, we hope to add additional features",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-02T08:37:13Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 128,
+      "title": "除了头部，对其它部位（比如脖子、胸部、胳膊和手）有什么特殊处理吗？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-02T08:28:56Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 127,
+      "title": "docs: fix huggingface demo & model links",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-07-02T05:48:07Z",
+      "closed_at": "2024-07-02T06:15:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 126,
+      "title": "nevermind",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2024-07-01T17:16:07Z",
+      "closed_at": "2024-07-04T11:09:45Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "siyuzhu-fudan",
+      "contributions": 14
+    },
+    {
+      "login": "AricGamma",
+      "contributions": 8
+    },
+    {
+      "login": "crystallee-ai",
+      "contributions": 4
+    },
+    {
+      "login": "xumingw",
+      "contributions": 4
+    },
+    {
+      "login": "alexpvpmindustry",
+      "contributions": 2
+    },
+    {
+      "login": "ashleykleynhans",
+      "contributions": 1
+    },
+    {
+      "login": "danieldunderfelt",
+      "contributions": 1
+    },
+    {
+      "login": "eltociear",
+      "contributions": 1
+    },
+    {
+      "login": "EIFY",
+      "contributions": 1
+    },
+    {
+      "login": "cuijh26",
+      "contributions": 1
+    },
+    {
+      "login": "Samge0",
+      "contributions": 1
+    },
+    {
+      "login": "qingkunsu",
+      "contributions": 1
+    },
+    {
+      "login": "cocktailpeanut",
+      "contributions": 1
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v1.0.0",
+      "published_at": "2024-06-28T08:44:59Z"
+    }
+  ],
+  "collected_at": "2026-11-16T14:28:59.273302Z"
+}
