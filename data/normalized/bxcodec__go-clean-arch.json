@@ -1,0 +1,1404 @@
+{
+  "full_name": "bxcodec/go-clean-arch",
+  "owner": "bxcodec",
+  "name": "go-clean-arch",
+  "url": "https://github.com/bxcodec/go-clean-arch",
+  "description": "Go (Golang) Clean Architecture based on Reading Uncle Bob's Clean Architecture",
+  "primary_language": "Go",
+  "topics": [
+    "architecture",
+    "article",
+    "clean-architecture",
+    "database",
+    "go",
+    "golang",
+    "mysql",
+    "sql"
+  ],
+  "license_spdx": "MIT",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 10193,
+  "forks": 1317,
+  "open_issues": 37,
+  "created_at": "2017-06-09T02:04:22Z",
+  "pushed_at": "2024-04-24T04:15:38Z",
+  "updated_at": "2026-11-23T08:07:54Z",
+  "commits": [
+    {
+      "sha": "e06c6d0cb37069b0ef56e3df67f80ca130a1ab82",
+      "author_login": "dependabot[bot]",
+      "authored_at": "2024-03-08T06:46:50Z",
+      "message": "chore(deps): bump github.com/stretchr/testify from 1.8.4 to 1.9.0 (#94)"
+    },
+    {
+      "sha": "7347d9a0d11f3b42c1aab318b0a33ced70c50073",
+      "author_login": "bxcodec",
+      "authored_at": "2024-03-08T06:44:52Z",
+      "message": "chore: add dependabot (#93)"
+    },
+    {
+      "sha": "76991876e8c23b45dbac338f0b0a1312783181b7",
+      "author_login": "IvanReyesO7",
+      "authored_at": "2024-03-08T06:41:51Z",
+      "message": "fix: Update Variable Name for Server Address in main.go (#92)"
+    },
+    {
+      "sha": "beb599f3493dd257356f656474e315fa1fff5b97",
+      "author_login": "bxcodec",
+      "authored_at": "2024-02-18T13:15:49Z",
+      "message": "feat: introduce v4 (#88)"
+    },
+    {
+      "sha": "d5d2bac0a4405ae2b651def6642c138794a6d42a",
+      "author_login": "bxcodec",
+      "authored_at": "2022-12-09T16:03:14Z",
+      "message": "chore: fix typo"
+    },
+    {
+      "sha": "4f7f659c330b3de2c44cbb11e5427b7c26a40993",
+      "author_login": "bxcodec",
+      "authored_at": "2022-12-09T16:02:19Z",
+      "message": "chore: fix typo readme"
+    },
+    {
+      "sha": "7b8cd9b5b981f348cf3260a72ea13bc92657d8c8",
+      "author_login": "bxcodec",
+      "authored_at": "2022-12-09T15:57:18Z",
+      "message": "chore: linting and cleanup (#70)"
+    },
+    {
+      "sha": "4cbd13bf0726ce654dce4ed0aee7bd0854511223",
+      "author_login": "bxcodec",
+      "authored_at": "2022-08-24T01:34:58Z",
+      "message": "chore: add sponsor button"
+    },
+    {
+      "sha": "2d4f0da5a4bad0f07363c1968ed638169ae4317b",
+      "author_login": "Bogdaan",
+      "authored_at": "2022-08-04T01:37:48Z",
+      "message": "chore:  fix error style https://github.com/golang/go/wiki/CodeReviewComments#error-strings (#49)"
+    },
+    {
+      "sha": "9e174b8b0bbdfbab69bc293bb2905b2bb622155c",
+      "author_login": "bxcodec",
+      "authored_at": "2020-06-09T03:32:16Z",
+      "message": "docs: remove unused information in Readme"
+    },
+    {
+      "sha": "36ca1e89664a75e2ca8e8d2f72aa7e17d367b968",
+      "author_login": "bxcodec",
+      "authored_at": "2020-04-18T06:09:01Z",
+      "message": "chore: update readme styling"
+    },
+    {
+      "sha": "9b4afdfe19d8344c331a182c1576f1f8223171c5",
+      "author_login": "bxcodec",
+      "authored_at": "2020-04-18T06:08:03Z",
+      "message": "chore: change URL on the article for V2"
+    },
+    {
+      "sha": "d4528580e6db2546a79fbeac0388258e7c184545",
+      "author_login": "bxcodec",
+      "authored_at": "2020-04-18T06:05:44Z",
+      "message": "feat: Introduce domain package (#21)"
+    },
+    {
+      "sha": "0e2d18a7c490e1b0332a15b9f23d620bcadbf932",
+      "author_login": "bxcodec",
+      "authored_at": "2020-04-18T05:47:55Z",
+      "message": "chore: add linter (#44)"
+    },
+    {
+      "sha": "c8b6b9b4644851296111fd03f286dcec1c297ee2",
+      "author_login": "h4yfans",
+      "authored_at": "2020-04-18T05:07:27Z",
+      "message": "chore: Unreachable  code removed (#42)"
+    },
+    {
+      "sha": "7408b3096bffa8cf3bb31c27f5c6f50fe2957f4f",
+      "author_login": "bxcodec",
+      "authored_at": "2020-01-14T02:57:33Z",
+      "message": "fix(clean-arch.png): update the diagram"
+    },
+    {
+      "sha": "77294cee85689aae8b0f57cc992a122609a51dfd",
+      "author_login": "sempr",
+      "authored_at": "2019-09-30T02:23:09Z",
+      "message": "chore(Dockerfile): gcc and dep are not used now (#32)"
+    },
+    {
+      "sha": "40aaa837a75070d8336b29282257bb7e44951b1b",
+      "author_login": "bxcodec",
+      "authored_at": "2019-09-30T02:16:26Z",
+      "message": "chore(sql): reduce the sql script length to fix the programming language identifier from Github (#34)"
+    },
+    {
+      "sha": "3b004740d465902f99545f090c0e88e8c3aa649b",
+      "author_login": "bxcodec",
+      "authored_at": "2019-08-15T03:26:03Z",
+      "message": "chore(readme.md): update how to run projects and test (#29)"
+    },
+    {
+      "sha": "60a2d43d61668c33a56083b20927b0a3628718c2",
+      "author_login": "bxcodec",
+      "authored_at": "2019-08-15T03:11:52Z",
+      "message": "chore(go.mod) migrate to go module (#28)"
+    },
+    {
+      "sha": "a757f553cd261479cecfa79d2885e9390cd041db",
+      "author_login": "bxcodec",
+      "authored_at": "2019-06-12T07:43:51Z",
+      "message": "chore(License): Add MIT License"
+    },
+    {
+      "sha": "c56264300bf8562d9522c74e53c5cbcb08fd7ec4",
+      "author_login": "riuvshin",
+      "authored_at": "2019-06-01T03:13:31Z",
+      "message": "chore: makes command make run reliable (#24)"
+    },
+    {
+      "sha": "f874559e929cbc74823d52a0b65b8241da398a22",
+      "author_login": "bxcodec",
+      "authored_at": "2019-04-30T04:52:19Z",
+      "message": "chore(makefile): update make-file build (#23)"
+    },
+    {
+      "sha": "ffdaa8af617d0fd3f9273513e08cfde48fe20e5f",
+      "author_login": "bxcodec",
+      "authored_at": "2019-04-30T03:33:06Z",
+      "message": "chore: apply linter and clean dirty codes (#22)"
+    },
+    {
+      "sha": "b1e30315d2edccfe33622b0a2163350b4cbdc2b7",
+      "author_login": "bxcodec",
+      "authored_at": "2019-01-14T07:05:05Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "a275d195e721ef130e1be0d52c3fe3f41f00e0a4",
+      "author_login": "bxcodec",
+      "authored_at": "2018-12-23T06:30:50Z",
+      "message": "chore: add dockerfile and docker-compose (#20)"
+    },
+    {
+      "sha": "808ff086cf59ec3f7a570aeba893e1057ff3d9a9",
+      "author_login": "bxcodec",
+      "authored_at": "2018-12-19T07:08:35Z",
+      "message": "chore: update diagram"
+    },
+    {
+      "sha": "ac63a89f9c0607aa72a12fae93b007d821f094d4",
+      "author_login": "bxcodec",
+      "authored_at": "2018-12-19T06:23:33Z",
+      "message": "chore: add diagram"
+    },
+    {
+      "sha": "3a5badcf0ab573ab613abf4e70f0e8c9ac1eccdb",
+      "author_login": "bxcodec",
+      "authored_at": "2018-12-19T06:21:08Z",
+      "message": "add diagram"
+    },
+    {
+      "sha": "ec0848dccd89c4740e8e44366aac5c63ebaf7740",
+      "author_login": "bxcodec",
+      "authored_at": "2018-11-25T07:36:28Z",
+      "message": "chore: Fix typo and a few maintenance stuff  (#15)"
+    },
+    {
+      "sha": "f7eab0b92141e01e711a19b0d27676c07316b913",
+      "author_login": "baorv",
+      "authored_at": "2018-11-10T11:55:12Z",
+      "message": "Fix: typo (#14)"
+    },
+    {
+      "sha": "fc34d41b93696dc6c80d1483f13e74c6d9dea392",
+      "author_login": "notsu",
+      "authored_at": "2018-10-18T08:54:43Z",
+      "message": "fix: filename correctness (#12)"
+    },
+    {
+      "sha": "657bf5e22100a3518b481b00460bc966b3888bee",
+      "author_login": "bxcodec",
+      "authored_at": "2018-05-12T07:40:44Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "020a1b60e08f1321e988f3fabfcba29cbb604cdc",
+      "author_login": "bxcodec",
+      "authored_at": "2018-05-12T07:39:41Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "0f43de768c2897a3a79f9235dc444e048b4328eb",
+      "author_login": "bxcodec",
+      "authored_at": "2018-05-12T07:38:49Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "ca3081a912c3bc631bd071d0e4bfb9b200b8a00a",
+      "author_login": "bxcodec",
+      "authored_at": "2018-05-09T03:11:46Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "e75a240f9543edd16378b6fe193d4b95ef82933a",
+      "author_login": "bxcodec",
+      "authored_at": "2018-05-09T03:10:36Z",
+      "message": "feat: add context (#9)"
+    },
+    {
+      "sha": "7e2d3a2b40bee32197ba783baa8e30d1b8036004",
+      "author_login": "bxcodec",
+      "authored_at": "2018-04-30T04:30:38Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "b50f0fbcdc14fc8d66e40f5d0c90f4a7fca44258",
+      "author_login": "bxcodec",
+      "authored_at": "2018-04-30T04:10:14Z",
+      "message": "V2 (#8)"
+    },
+    {
+      "sha": "0d0db7091a4682a462098c80a183b7a98ac3b8d9",
+      "author_login": "bxcodec",
+      "authored_at": "2018-02-01T00:58:32Z",
+      "message": "update dependencies and refactor (#6)"
+    },
+    {
+      "sha": "1000685aab15e586df28b0feed51fd9d97ce297a",
+      "author_login": "bxcodec",
+      "authored_at": "2017-12-13T10:19:33Z",
+      "message": ":sparkles: Add Author (#4)"
+    },
+    {
+      "sha": "e5bf0da1b73c7d0207c237a4800b950333dd90b9",
+      "author_login": "bxcodec",
+      "authored_at": "2017-12-13T08:16:30Z",
+      "message": ":bug: Fix missing import (#3)"
+    },
+    {
+      "sha": "7ea48da0bc3bb528ad28055c90b6af47acbab5c8",
+      "author_login": "bxcodec",
+      "authored_at": "2017-12-13T08:13:33Z",
+      "message": ":sparkles: Refactor Repository to one package (#2)"
+    },
+    {
+      "sha": "bfea8c0c21e958c3361f83139378631da5ee6ae3",
+      "author_login": "bxcodec",
+      "authored_at": "2017-11-09T10:22:56Z",
+      "message": "update some error"
+    },
+    {
+      "sha": "96cc39f49125409b89e8bac6e06f7c875b2f0d8f",
+      "author_login": "bxcodec",
+      "authored_at": "2017-10-10T15:48:29Z",
+      "message": "refixing imporst"
+    },
+    {
+      "sha": "2eb1bd3f6b0a69f00378fb7775a23460ed2907c7",
+      "author_login": "bxcodec",
+      "authored_at": "2017-10-05T14:24:46Z",
+      "message": "breaking changes into domain driven"
+    },
+    {
+      "sha": "86eba66840476d37539fe15758f909526f19362d",
+      "author_login": "bxcodec",
+      "authored_at": "2017-08-10T13:57:12Z",
+      "message": "add update"
+    },
+    {
+      "sha": "ea8d2e8437531a22a54faa8f76d56645c6f515e9",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-18T09:58:25Z",
+      "message": "add middleware"
+    },
+    {
+      "sha": "df1e86e84064a753dae82c025116257fbc7cc4dc",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-18T09:57:43Z",
+      "message": "add middleware"
+    },
+    {
+      "sha": "59d90ffa967129d1f43bc4b2b88e897739476a7e",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-14T08:11:01Z",
+      "message": "update readme"
+    },
+    {
+      "sha": "a8d771a84c307e7bbdde38c307bf08a039b4be6c",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-14T07:27:39Z",
+      "message": "change to golang dep"
+    },
+    {
+      "sha": "96b961b92ec314f6f97a17224c8344338fbb339c",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-14T07:02:44Z",
+      "message": "update glide"
+    },
+    {
+      "sha": "0fba9b7a2b721e040cb52425d1a1d7ac4f9f2c00",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-12T03:49:21Z",
+      "message": "add mysql query for database"
+    },
+    {
+      "sha": "beb09b98a51b77894e09fcf05e588145bf680c6a",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-11T12:26:03Z",
+      "message": "change import"
+    },
+    {
+      "sha": "92abce522ab14813fd444438cce71a90f750f890",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-11T12:24:32Z",
+      "message": "merged"
+    },
+    {
+      "sha": "896780415ce07facbbf111842321e16cb20c8724",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-11T12:22:37Z",
+      "message": "add another resources"
+    },
+    {
+      "sha": "e7c503b3e539cb0c96bdddb0f2e742370705b245",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T13:36:03Z",
+      "message": "Update errors.go"
+    },
+    {
+      "sha": "d6ae4d8d687ac2fe52b4a681fedc78acdca39ca6",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T11:04:38Z",
+      "message": "repairing dependencies"
+    },
+    {
+      "sha": "8222e49536a590d602bfe23ca2cddedbec307a13",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T10:58:19Z",
+      "message": "remove unnecessary field"
+    },
+    {
+      "sha": "c1d56c669c18a5002124113a352b45ce4f322fad",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T09:51:54Z",
+      "message": "change something"
+    },
+    {
+      "sha": "2777aaa053b9e46085efad9300708c68419eb040",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T09:49:40Z",
+      "message": "update readme"
+    },
+    {
+      "sha": "dc3fd4683a9c156940ffbe8e9898f7fd5d7f2e14",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T09:39:35Z",
+      "message": "remove unnecessary field"
+    },
+    {
+      "sha": "4f9b3852ba8ef0bf8043eca1c9e1c304a3f5467d",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T09:36:09Z",
+      "message": "add middleware"
+    },
+    {
+      "sha": "8873dfc7ab0e30e4781813faf7a85ed002a4fe72",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T09:21:31Z",
+      "message": "add Delete"
+    },
+    {
+      "sha": "4403e287cf6f62a9be806365f2305d7053dcb7e2",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-07T08:12:24Z",
+      "message": "add Store method"
+    },
+    {
+      "sha": "7294a3f17ca85088e14c47016a0acc1e54ce75a2",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-06T17:20:32Z",
+      "message": "add make file"
+    },
+    {
+      "sha": "1817688a5628f2231e88e6efac9616704dd941de",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-06T17:10:10Z",
+      "message": "finish get by id"
+    },
+    {
+      "sha": "9a34fd578aac0d170820ca04e7df277b7100789e",
+      "author_login": "bxcodec",
+      "authored_at": "2017-07-06T12:23:09Z",
+      "message": "add repository test"
+    },
+    {
+      "sha": "3af21e1beb8d9e7ff658ff5b971bf8c0b27f0043",
+      "author_login": null,
+      "authored_at": "2017-06-09T02:14:56Z",
+      "message": "initial commit"
+    },
+    {
+      "sha": "d257fa7d8daf95715d42720cb84304ec3ed58080",
+      "author_login": "bxcodec",
+      "authored_at": "2017-06-09T02:04:23Z",
+      "message": "Initial commit"
+    }
+  ],
+  "issues": [
+    {
+      "number": 113,
+      "title": "Update diagram and README to reflect the changes made in v4",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-06-03T10:39:20Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 112,
+      "title": "Update diagram and README to reflect the changes made in v4",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-06-03T10:23:32Z",
+      "closed_at": "2026-06-03T10:38:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 111,
+      "title": "Update diagram and README to reflect the changes made in v4",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-06-03T10:16:18Z",
+      "closed_at": "2026-06-03T10:22:03Z",
+      "first_response_at": null
+    },
+    {
+      "number": 110,
+      "title": "Why stmt is not closed？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-12-01T09:46:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 109,
+      "title": "feat: add user api",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2025-10-09T04:27:13Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 108,
+      "title": "Finalized and ready for delivery",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-11-01T14:24:28Z",
+      "closed_at": "2024-11-01T14:45:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 107,
+      "title": "chore: Remove unused files and directories",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-08-29T18:34:07Z",
+      "closed_at": "2024-08-29T18:36:11Z",
+      "first_response_at": null
+    },
+    {
+      "number": 106,
+      "title": "question: combine all ids into one row and execute as one query it's better way? ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-06-23T18:26:26Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 105,
+      "title": "Definition of domain",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-05-13T09:12:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 104,
+      "title": "chore(deps): bump github.com/labstack/echo/v4 from 4.11.4 to 4.12.0",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-04-22T11:54:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 103,
+      "title": "Error Encountered with $ make up Command Leading to MySQL Connection Panic",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-04-22T11:05:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 102,
+      "title": "Golang MySQL error - packets.go:33: unexpected EOF",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-04-22T10:57:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 101,
+      "title": "chore(deps): bump golang.org/x/net from 0.21.0 to 0.23.0",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-04-19T13:09:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 100,
+      "title": "chore(deps): bump golang.org/x/sync from 0.6.0 to 0.7.0",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-04-08T11:53:44Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 99,
+      "title": "chore(deps): bump github.com/go-faker/faker/v4 from 4.3.0 to 4.4.1",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-04-08T11:53:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 98,
+      "title": "add bmi calculate",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-04-05T10:46:47Z",
+      "closed_at": "2024-04-05T10:47:24Z",
+      "first_response_at": null
+    },
+    {
+      "number": 97,
+      "title": "chore(deps): bump github.com/go-sql-driver/mysql from 1.7.1 to 1.8.1",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-04-01T12:00:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 96,
+      "title": "chore(deps): bump github.com/go-faker/faker/v4 from 4.3.0 to 4.4.0",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-04-01T12:00:42Z",
+      "closed_at": "2024-04-08T11:53:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 95,
+      "title": "chore(deps): bump github.com/go-sql-driver/mysql from 1.7.1 to 1.8.0",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-03-11T11:21:11Z",
+      "closed_at": "2024-04-01T12:00:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 94,
+      "title": "chore(deps): bump github.com/stretchr/testify from 1.8.4 to 1.9.0",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-03-08T06:46:14Z",
+      "closed_at": "2024-03-08T06:46:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 93,
+      "title": "chore: add dependabot",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-03-08T06:44:04Z",
+      "closed_at": "2024-03-08T06:44:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 92,
+      "title": "Fix Typo: Update Variable Name for Server Address in main.go",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-03-04T11:46:58Z",
+      "closed_at": "2024-03-08T06:41:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 91,
+      "title": "fix: similar typo",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-02-20T02:55:12Z",
+      "closed_at": "2024-03-08T06:46:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 90,
+      "title": "fix: typo on README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-02-19T16:21:03Z",
+      "closed_at": "2024-03-08T06:47:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 89,
+      "title": "fix article_ucase fillAuthorDetails method would be blocked by chanAuthor when GetByID return error",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-02-19T01:47:35Z",
+      "closed_at": "2024-02-19T01:48:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 88,
+      "title": "feat: introduce v4",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-02-17T15:51:20Z",
+      "closed_at": "2024-02-18T13:15:49Z",
+      "first_response_at": null
+    },
+    {
+      "number": 87,
+      "title": "init setup repo for twitter clone and add 1 new endpoint /sign-up to create twitter account",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-12-28T05:44:07Z",
+      "closed_at": "2023-12-28T05:45:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 86,
+      "title": "fix: typo on README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-11-20T16:48:37Z",
+      "closed_at": "2024-02-17T16:11:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 85,
+      "title": "How to organize another domain？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-10-24T10:26:15Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 84,
+      "title": "Enhance & Feat: Database connection with go wire dependency injection",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2023-10-02T08:05:51Z",
+      "closed_at": "2023-10-02T08:05:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 83,
+      "title": "fix: similar typo",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-08-26T04:24:17Z",
+      "closed_at": "2024-02-17T16:10:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 82,
+      "title": "Database Connection Error",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-08-19T16:26:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 81,
+      "title": "If domain struct does not equal to database's schema, what should be done regarding repository's interface?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-08-06T14:09:59Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 80,
+      "title": "fix article_ucase fillAuthorDetails method would be blocked by chanAuthor when GetByID return error",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-07-20T07:45:24Z",
+      "closed_at": "2024-02-17T16:12:02Z",
+      "first_response_at": null
+    },
+    {
+      "number": 79,
+      "title": "Vulnerability of dependency \"golang.org/x/net\"",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-13T12:08:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 78,
+      "title": "Cyclic Dependence",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2023-06-06T20:20:35Z",
+      "closed_at": "2023-06-18T00:33:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 77,
+      "title": "Repository should be Unexported except by UseCase",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-05-17T20:17:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 76,
+      "title": "How to support transaction?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-05-14T12:27:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 75,
+      "title": "accept interface, return pointer struct",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-04-24T09:22:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 74,
+      "title": "Add correct url path name in article http mock testing",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-04-13T19:25:39Z",
+      "closed_at": "2023-05-14T14:21:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 73,
+      "title": "chore(deps): bump golang.org/x/crypto from 0.0.0-20180426230345-b49d69b5da94 to 0.1.0",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-02-24T17:26:25Z",
+      "closed_at": "2024-02-18T13:16:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 72,
+      "title": "Question about manage 3rd service",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2023-01-25T10:57:16Z",
+      "closed_at": "2023-02-04T03:15:47Z",
+      "first_response_at": null
+    },
+    {
+      "number": 71,
+      "title": "Circleci project setup",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-12-13T22:04:36Z",
+      "closed_at": "2022-12-13T22:07:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 70,
+      "title": "chore: linting and cleanup",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-12-09T15:21:29Z",
+      "closed_at": "2022-12-09T15:57:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 69,
+      "title": "Question about directory layer",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-10-28T00:58:09Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 68,
+      "title": "refactor: The main function and some writes what I think is a better practice ",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2022-10-09T08:11:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 67,
+      "title": "More than one repository files?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-09-16T04:45:30Z",
+      "closed_at": "2022-09-16T07:38:14Z",
+      "first_response_at": null
+    },
+    {
+      "number": 66,
+      "title": "Question About Layers",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-26T18:34:50Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 65,
+      "title": "Questions About Whether Necessary To Use Pointer For Usecase",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-06-18T04:39:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 64,
+      "title": "Added variable name ata line 24 in Store() method",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-06-16T09:25:53Z",
+      "closed_at": "2022-12-09T14:22:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 63,
+      "title": "why you had put uc with business logic  nearly infrastructure details like a sql queries?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-04-10T10:14:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 62,
+      "title": "How do you reference ID's ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-01-28T09:25:51Z",
+      "closed_at": "2022-01-28T11:16:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 60,
+      "title": "What is the entity, is it swollen in the domain?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-05-08T14:46:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 59,
+      "title": "How to handle multiple Repository transactions",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-07T01:50:18Z",
+      "closed_at": "2022-08-04T01:11:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 58,
+      "title": "Implementation Basic Auth or Oauth 2.0 in go clean arch",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-01-23T15:43:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 57,
+      "title": "Question: Should we use a pointer as a return type of NewUsecase, NewRepository?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-11-11T07:35:57Z",
+      "closed_at": "2020-11-12T10:03:11Z",
+      "first_response_at": null
+    },
+    {
+      "number": 56,
+      "title": "Creating different insert operation method vs creating single insert method and reuse in usecase?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-10-27T11:09:56Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 55,
+      "title": "How do we implement Bulk Update in this design pattern?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-10-21T11:20:16Z",
+      "closed_at": "2020-10-26T13:58:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 54,
+      "title": "How to implement method on domain",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-10-21T05:17:05Z",
+      "closed_at": "2020-10-26T14:00:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 53,
+      "title": "How to handle shared middleware and support functions?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-03T01:51:34Z",
+      "closed_at": "2021-12-22T04:29:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 52,
+      "title": "Why Repository is the second inner layer？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-05T08:31:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 51,
+      "title": "Remove not informative comments",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-05-30T16:43:33Z",
+      "closed_at": "2022-12-09T15:57:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 50,
+      "title": "Why domain model know about json?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-05-30T16:36:34Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 49,
+      "title": "fix errors style ",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-05-30T16:34:51Z",
+      "closed_at": "2022-08-04T01:37:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 48,
+      "title": "more simple clean arch",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-05-29T07:15:44Z",
+      "closed_at": "2022-08-04T01:22:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 47,
+      "title": "[enhancement] Model directory under the domain directory",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-05-26T00:19:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 46,
+      "title": "Shared functionality between two or more use cases",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-05-18T17:17:26Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 45,
+      "title": "How to use transactions in the Service layer to wrap different Repository methods?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-05-06T08:53:06Z",
+      "closed_at": "2020-05-16T13:25:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 44,
+      "title": "chore: add linter",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-04-18T05:47:49Z",
+      "closed_at": "2020-04-18T05:47:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 43,
+      "title": "this authentication plugin is not supported",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-04-13T20:01:29Z",
+      "closed_at": "2020-04-13T20:29:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 42,
+      "title": "Unreachable  code removed",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-03-12T18:17:56Z",
+      "closed_at": "2020-04-18T05:07:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 41,
+      "title": "Need sample to replace Delivery layer",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-03-02T03:37:04Z",
+      "closed_at": "2020-12-23T09:28:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 40,
+      "title": "Doubts using gqlgen for graphql endpoint",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-02-14T17:47:15Z",
+      "closed_at": "2022-08-04T01:26:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 39,
+      "title": "add gqlgen for graphql endpoint",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-02-14T17:30:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 38,
+      "title": "Multi-tenancy logic related to repository, usecase or handler layer?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-02-14T12:16:56Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 37,
+      "title": "Usage of one usecase into another",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-01-26T02:00:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 36,
+      "title": "[feature]:implement transaction",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-01-14T09:30:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 35,
+      "title": "How to manage dependency will be more elegant?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-12-02T07:17:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 34,
+      "title": "chore(sql): reduce the sql script length to fix the programming language identifier from Github",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-09-30T02:15:49Z",
+      "closed_at": "2019-09-30T02:16:27Z",
+      "first_response_at": null
+    },
+    {
+      "number": 33,
+      "title": "Question: Why use cases are  interface?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-09-18T06:05:30Z",
+      "closed_at": "2019-09-18T07:55:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 32,
+      "title": "chore(Dockerfile): gcc and dep are not used now",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-09-15T09:24:17Z",
+      "closed_at": "2019-09-30T02:23:10Z",
+      "first_response_at": null
+    },
+    {
+      "number": 31,
+      "title": "Add gateway specific",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-09-08T10:24:24Z",
+      "closed_at": "2019-09-08T17:09:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 30,
+      "title": "Directory Setup Questions",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-09-04T19:34:51Z",
+      "closed_at": "2019-09-05T19:46:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 29,
+      "title": "chore(readme.md): update how to run projects and test",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-08-15T03:23:43Z",
+      "closed_at": "2019-08-15T03:26:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 28,
+      "title": "chore(go.mod) migrate to go module",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-08-15T03:11:25Z",
+      "closed_at": "2019-08-15T03:11:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 27,
+      "title": "Transaction",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-07-12T10:20:00Z",
+      "closed_at": "2019-09-06T00:57:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 26,
+      "title": "Problem Running with docker",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-07-05T10:53:08Z",
+      "closed_at": "2019-07-06T09:55:00Z",
+      "first_response_at": null
+    },
+    {
+      "number": 25,
+      "title": "Sample for caching layer",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-06-03T20:11:43Z",
+      "closed_at": "2019-09-06T00:58:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 24,
+      "title": "chore: makes command make run reliable",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-05-31T12:58:08Z",
+      "closed_at": "2019-06-01T03:13:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 23,
+      "title": "chore(makefile): update make-file build",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-04-30T04:52:10Z",
+      "closed_at": "2019-04-30T04:52:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 22,
+      "title": "chore: apply linter and clean dirty codes",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-04-30T03:31:35Z",
+      "closed_at": "2019-04-30T03:33:07Z",
+      "first_response_at": null
+    },
+    {
+      "number": 21,
+      "title": "feat: Introduce domain package",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-12-23T07:49:49Z",
+      "closed_at": "2020-04-18T06:05:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 20,
+      "title": "chore: add dockerfile",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-12-23T06:26:23Z",
+      "closed_at": "2018-12-23T06:30:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 19,
+      "title": "How to deal with circular dependency problems in the Usecase Layer?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-12-12T11:26:22Z",
+      "closed_at": "2018-12-12T12:21:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 18,
+      "title": "Some questions about naming convention.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-12-05T16:49:27Z",
+      "closed_at": "2018-12-06T04:38:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 17,
+      "title": "How to use a different routing library?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-12-01T18:35:33Z",
+      "closed_at": "2019-09-06T00:56:24Z",
+      "first_response_at": null
+    },
+    {
+      "number": 16,
+      "title": "Dependency Rule Followed?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-12-01T18:08:46Z",
+      "closed_at": "2019-09-06T00:58:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 15,
+      "title": "chore: Fix typo and a few maintenance stuff ",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-11-25T07:27:58Z",
+      "closed_at": "2018-11-25T07:36:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 14,
+      "title": "Fix typo",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-11-10T11:03:32Z",
+      "closed_at": "2018-11-10T11:55:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 13,
+      "title": "chore: move to go-module",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-30T10:16:50Z",
+      "closed_at": "2018-12-23T07:50:57Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "bxcodec",
+      "contributions": 61
+    },
+    {
+      "login": "IvanReyesO7",
+      "contributions": 1
+    },
+    {
+      "login": "h4yfans",
+      "contributions": 1
+    },
+    {
+      "login": "Bogdaan",
+      "contributions": 1
+    },
+    {
+      "login": "notsu",
+      "contributions": 1
+    },
+    {
+      "login": "riuvshin",
+      "contributions": 1
+    },
+    {
+      "login": "sempr",
+      "contributions": 1
+    },
+    {
+      "login": "baorv",
+      "contributions": 1
+    },
+    {
+      "login": "dependabot[bot]",
+      "contributions": 1
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v2.0.1",
+      "published_at": "2019-04-30T06:53:03Z"
+    },
+    {
+      "tag": "v2.0.0",
+      "published_at": "2018-10-30T10:30:48Z"
+    },
+    {
+      "tag": "v1.0.0",
+      "published_at": "2018-10-30T10:30:29Z"
+    }
+  ],
+  "collected_at": "2026-11-23T17:02:57.529660Z"
+}

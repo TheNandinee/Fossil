@@ -1,0 +1,1720 @@
+{
+  "full_name": "mozilla/TTS",
+  "owner": "mozilla",
+  "name": "TTS",
+  "url": "https://github.com/mozilla/TTS",
+  "description": ":robot: :speech_balloon: Deep learning for Text to Speech  (Discussion forum: https://discourse.mozilla.org/c/tts)",
+  "primary_language": "Jupyter Notebook",
+  "topics": [
+    "dataset-analysis",
+    "deep-learning",
+    "gantts",
+    "glow-tts",
+    "melgan",
+    "multiband-melgan",
+    "python",
+    "pytorch",
+    "speaker-encoder",
+    "speech",
+    "tacotron",
+    "tacotron2",
+    "tensorflow2",
+    "text-to-speech",
+    "tts",
+    "vocoder"
+  ],
+  "license_spdx": "MPL-2.0",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 10189,
+  "forks": 1315,
+  "open_issues": 37,
+  "created_at": "2018-01-23T14:22:06Z",
+  "pushed_at": "2023-11-09T15:37:59Z",
+  "updated_at": "2026-11-23T13:11:04Z",
+  "commits": [
+    {
+      "sha": "e9e07844b77a43fb0864354791fb4cf72ffded11",
+      "author_login": null,
+      "authored_at": "2021-02-12T10:36:31Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "5dbb48daf52d27b67b6ed5bfaad57555d70ad170",
+      "author_login": null,
+      "authored_at": "2021-02-04T21:56:45Z",
+      "message": "Merge pull request #640 from seungwonpark/master"
+    },
+    {
+      "sha": "22173c3f3f177080e5a7a90c22583ec9be0a0593",
+      "author_login": "seungwonpark",
+      "authored_at": "2021-02-04T05:06:39Z",
+      "message": "Fix URL of MelGAN paper"
+    },
+    {
+      "sha": "cb9c3caed212fd8f592fb1c22e2f4b392f92bc44",
+      "author_login": "erogol",
+      "authored_at": "2021-02-01T17:23:55Z",
+      "message": "Merge branch 'master' of https://github.com/mozilla/TTS"
+    },
+    {
+      "sha": "2edab4b3f9b5ad4352126ba6d52878b71d8e2cb3",
+      "author_login": "erogol",
+      "authored_at": "2021-02-01T17:05:03Z",
+      "message": "disable pw in audio that causes numpy issue"
+    },
+    {
+      "sha": "2cd44cbc9d1637c9c49ca0a5658dfca7b71f30de",
+      "author_login": "erogol",
+      "authored_at": "2021-02-01T16:36:22Z",
+      "message": "pin numpy v0.0.9.1"
+    },
+    {
+      "sha": "e768fb9a8e82802a8e045b6365980a607695a117",
+      "author_login": "erogol",
+      "authored_at": "2021-02-01T16:36:22Z",
+      "message": "pin numpy v0.0.9.1"
+    },
+    {
+      "sha": "54139f6333194330b1efbda9c6c78f82e14a0d60",
+      "author_login": null,
+      "authored_at": "2021-01-27T10:26:38Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "71e24f422271025872ed313fb27fecd323dc4342",
+      "author_login": null,
+      "authored_at": "2021-01-27T10:21:50Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "df5899daf4ba4ec89544edf94f9c2e105c544461",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T16:39:22Z",
+      "message": "Merge branch 'dev'"
+    },
+    {
+      "sha": "6c8d943ea87315ad600a5a6f58dd12d5cbcd8c6c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T16:38:11Z",
+      "message": "version update"
+    },
+    {
+      "sha": "4f32e77006ecee8920aaa679f962e40f7857fe4c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T16:32:43Z",
+      "message": "platform indep. way to fetch user data folder"
+    },
+    {
+      "sha": "0117c811a950480035fd8e2974cd8dae3fd42184",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T11:33:27Z",
+      "message": "add a button to index.html to see the model details"
+    },
+    {
+      "sha": "a3adcaccdb9bcef8f0dd1805482721d2fe6c7def",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T11:19:39Z",
+      "message": "Merge branch 'pr/thorstenMueller/623' into dev"
+    },
+    {
+      "sha": "294c26efd451ba9565e4fafa27c3065dd5c86e6e",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T11:07:36Z",
+      "message": "Merge branch 'dev' of https://github.com/mozilla/TTS into dev"
+    },
+    {
+      "sha": "c3f7bf2b954542c85bf97ffb77b89672ce6eff07",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T11:07:18Z",
+      "message": "remove python 3.9"
+    },
+    {
+      "sha": "e80b1556df8a32a879e6464870d50544cefcabf9",
+      "author_login": null,
+      "authored_at": "2021-01-26T10:59:11Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "3c2cfb48f17c90e6546e54c1e22e1ac63f301cc5",
+      "author_login": null,
+      "authored_at": "2021-01-26T10:58:39Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "5c730aca9f116a64c2cd4558eebe52e32e742f35",
+      "author_login": null,
+      "authored_at": "2021-01-26T02:33:12Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "8c562287e2a8eae32c82061f630a2a857aee1da1",
+      "author_login": null,
+      "authored_at": "2021-01-26T02:20:24Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "9a865c8f281c25375393152bd1c580b3a973a5ef",
+      "author_login": null,
+      "authored_at": "2021-01-26T02:08:45Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "1358e1a3686a5b14bf289c478e8d44c1ccf55fb2",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T02:06:58Z",
+      "message": "README.md update"
+    },
+    {
+      "sha": "b464cab9b8a6a6d8fa7d320affc323f4736fbb44",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T01:57:50Z",
+      "message": "setup.py update and pylint fixes"
+    },
+    {
+      "sha": "660d61aeebb0a28e89b2e485a61f8949407e2e88",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T01:57:07Z",
+      "message": "maximum_path_numpy and CYTHON adabtable import"
+    },
+    {
+      "sha": "877f0bbfba9c376a380cbfc38f8682d63ece8453",
+      "author_login": "erogol",
+      "authored_at": "2021-01-26T01:56:55Z",
+      "message": "manifest.in update"
+    },
+    {
+      "sha": "82e029529e2a514ebfef249b6e0aee87d825eff1",
+      "author_login": "erogol",
+      "authored_at": "2021-01-25T12:27:54Z",
+      "message": "fix manifest file"
+    },
+    {
+      "sha": "57b668fd869c15395f0172c2dca972e3703afc69",
+      "author_login": "erogol",
+      "authored_at": "2021-01-25T12:06:12Z",
+      "message": "fixing dome pypi issues"
+    },
+    {
+      "sha": "60c1bb93d9a424ab4881de9f2afc4edb848d4fc7",
+      "author_login": "erogol",
+      "authored_at": "2021-01-25T10:16:20Z",
+      "message": "fixes before first PyPI release"
+    },
+    {
+      "sha": "afb7db2a1dec6d7a135e94a808e73b04f6135e7e",
+      "author_login": "thorstenMueller",
+      "authored_at": "2021-01-22T15:22:50Z",
+      "message": "Removed unneeded check and removed specific taco2 model name."
+    },
+    {
+      "sha": "58f6b34f8bbec7e3b976bd634eee3c6d9109aa7d",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T13:50:20Z",
+      "message": "config update"
+    },
+    {
+      "sha": "d6f6d24fa6211c86713fd41fd498b728af010c67",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T13:24:50Z",
+      "message": "config fix"
+    },
+    {
+      "sha": "503ae3ee765605fe73a4f32f6729b5b10f5cbb20",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T12:57:57Z",
+      "message": "Merge branch 'dev' of https://github.com/mozilla/TTS into dev"
+    },
+    {
+      "sha": "1d3de15b163a27a11c19f8115de04e9143b61f82",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T12:57:36Z",
+      "message": "circleCI update"
+    },
+    {
+      "sha": "fae10309e4d172831997e08d5ce5ee22774a67ec",
+      "author_login": null,
+      "authored_at": "2021-01-22T12:29:09Z",
+      "message": "Merge pull request #624 from SanjaESC/patch-3"
+    },
+    {
+      "sha": "5ee73c2bae1949da4e2f0ea4e8ffc127e8172e70",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T12:26:27Z",
+      "message": "Merge branch 'dev' of https://github.com/mozilla/TTS into dev"
+    },
+    {
+      "sha": "9c1b3226f5745e52bb9883dade23f36f3b562882",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T02:26:25Z",
+      "message": "update version"
+    },
+    {
+      "sha": "5fb611ef40256e1cc441a1a2c7969fae0755cb33",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T02:01:53Z",
+      "message": "static image for server index.html"
+    },
+    {
+      "sha": "ca647cf222b071483145e2e2504350780a3e9173",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T01:35:43Z",
+      "message": "Model Manager to download released models"
+    },
+    {
+      "sha": "ca8ad9c21eafa39bfbba5aaf3540c841f67a5583",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T01:33:19Z",
+      "message": "rename audio._normalize to audio.normalize"
+    },
+    {
+      "sha": "c990b3a59c4731cbde3b9fdd95e987ceb3051745",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T01:32:35Z",
+      "message": "linter fixes and test fixes"
+    },
+    {
+      "sha": "32d21545ace69def11b013a5332cad013508b6eb",
+      "author_login": "erogol",
+      "authored_at": "2021-01-22T01:30:32Z",
+      "message": "README update"
+    },
+    {
+      "sha": "f251dc8c0e6a0e6cdcacaca17c5590726d29b59a",
+      "author_login": "sanjaesc",
+      "authored_at": "2021-01-21T20:16:30Z",
+      "message": "Update train_tacotron.py"
+    },
+    {
+      "sha": "26540d507db03d29acd686fa64159d52c4070d0c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:57:49Z",
+      "message": "add pyproject.toml"
+    },
+    {
+      "sha": "0ab2eb26648ed8f672051e6983ac3c32d20bb202",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:54:33Z",
+      "message": "use synthesizer in both synthesize.py and server.pu"
+    },
+    {
+      "sha": "9addfabc430ba6956d4f796d08fc2bd6fd10eac5",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:31:13Z",
+      "message": "wavernn load_checkpoint function"
+    },
+    {
+      "sha": "50fee59a2c60ca711b7959baa1711d586aa49758",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:30:49Z",
+      "message": "update synthesizer.py for better interfacing to different models"
+    },
+    {
+      "sha": "007a4d7139a378d752eadfcc284278c0dc65c5e8",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:30:16Z",
+      "message": "remove 3rd paty wavernn support from server.py and add ModelManager arguments"
+    },
+    {
+      "sha": "6b6e989fd2d11df5644d86141e558bb44b06e61c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:29:46Z",
+      "message": "update server readme"
+    },
+    {
+      "sha": "8cfed633981a8687838d5060513e5e37c54c36da",
+      "author_login": "erogol",
+      "authored_at": "2021-01-21T14:29:21Z",
+      "message": "update install instructions"
+    },
+    {
+      "sha": "e414582be658778861b37f55f9c1bdc57d7a8651",
+      "author_login": "thorstenMueller",
+      "authored_at": "2021-01-20T20:56:40Z",
+      "message": "Added option for server ui details page."
+    },
+    {
+      "sha": "1bc8fbbd3cb95941e15c5006f78f0f985cc48ce2",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:14:18Z",
+      "message": "set eval mode whe nloading models"
+    },
+    {
+      "sha": "5bd7238153c67aa79a51a7353fb7acce06c80f88",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:13:01Z",
+      "message": "interpolate spectrogram in vocoder generic utils for matching sample"
+    },
+    {
+      "sha": "ca3743539a85f753f64405ba77179ee2047297df",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:12:29Z",
+      "message": "load_checkpoint func for vocoder models"
+    },
+    {
+      "sha": "ea39715305b2b835757bc45b7bc1e64d82516a48",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:11:55Z",
+      "message": "read_json_with_comments"
+    },
+    {
+      "sha": "563bc921d884996113d4311b040e2ff5f93dec87",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:11:24Z",
+      "message": "optional verbose for audio.py init"
+    },
+    {
+      "sha": "1faf565e3ae2270e7c603368afa7e2234a5877f2",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:10:56Z",
+      "message": "add load_checkpoint func to tts models"
+    },
+    {
+      "sha": "5c87753e88b681ef71688b73c68f84eea456d53c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:09:42Z",
+      "message": "glow-tts fix for saving inverse weight"
+    },
+    {
+      "sha": "3d30dae8f32c2631af60ccd57afb00b2e6e8e84d",
+      "author_login": "erogol",
+      "authored_at": "2021-01-20T02:08:58Z",
+      "message": ".models.json and synthesize.py update for interfacing with model manager"
+    },
+    {
+      "sha": "b70bef579a3953210dde51f73be7c95d97f914ab",
+      "author_login": null,
+      "authored_at": "2021-01-18T10:19:45Z",
+      "message": "Merge pull request #620 from gerazov/dev"
+    },
+    {
+      "sha": "77b61455f87c26c27450b99344c365aa34d19f64",
+      "author_login": null,
+      "authored_at": "2021-01-18T10:01:03Z",
+      "message": "Merge pull request #621 from KathyReid/patch-1"
+    },
+    {
+      "sha": "23edc0533ff32c5699e7e5d3be36d4c385e0f2c6",
+      "author_login": "KathyReid",
+      "authored_at": "2021-01-18T06:51:19Z",
+      "message": "Fix minor typo in README.md"
+    },
+    {
+      "sha": "b2b4828f17f745856d6abb642f5cb8991da0edfe",
+      "author_login": "gerazov",
+      "authored_at": "2021-01-16T18:46:04Z",
+      "message": "set requires_grad=False"
+    },
+    {
+      "sha": "c96f7a2614ae336ac8b4c1657af444846719cd83",
+      "author_login": "gerazov",
+      "authored_at": "2021-01-16T11:21:16Z",
+      "message": "TorchSTFT to device fix"
+    },
+    {
+      "sha": "435943ba39379d0d954d8b003f0ca1389542d549",
+      "author_login": "erogol",
+      "authored_at": "2021-01-15T16:57:52Z",
+      "message": "update issue template"
+    },
+    {
+      "sha": "907cb9848ba7c6b7e6bb8f42c68928d44dedb999",
+      "author_login": "erogol",
+      "authored_at": "2021-01-13T10:14:59Z",
+      "message": "README update"
+    },
+    {
+      "sha": "20d3bc5e0d54a953a945bbed4cbed7b9aae4000d",
+      "author_login": "erogol",
+      "authored_at": "2021-01-13T10:11:23Z",
+      "message": "fix README"
+    },
+    {
+      "sha": "d320ccf6c66671087ee69561b651f7f877a584af",
+      "author_login": "erogol",
+      "authored_at": "2021-01-13T10:09:07Z",
+      "message": "Merge branch 'dev'"
+    },
+    {
+      "sha": "7beaacc55bc1e57c7d56c3d6837a3072dbd19462",
+      "author_login": null,
+      "authored_at": "2021-01-13T10:03:57Z",
+      "message": "update compute_attention_masks.py"
+    },
+    {
+      "sha": "0a9767afd75785abb402b4cadb147b6152d7942d",
+      "author_login": "erogol",
+      "authored_at": "2021-01-12T16:32:36Z",
+      "message": "remove travis.yml"
+    },
+    {
+      "sha": "428c224b8894edb75eff74f3daaf9a9e51a6dd83",
+      "author_login": "erogol",
+      "authored_at": "2021-01-12T16:31:04Z",
+      "message": "commet update"
+    },
+    {
+      "sha": "c36b46ee2529b27e88a3ec2b7f0baf0c5ad4628e",
+      "author_login": null,
+      "authored_at": "2021-01-12T15:32:15Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "41322408331207093538c473891d1306785dc923",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:28:58Z",
+      "message": "Merge branch 'dev' of https://github.com/mozilla/TTS into dev"
+    },
+    {
+      "sha": "bbc8d665a15057a9010e7b77286259ca1bf622b2",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:27:30Z",
+      "message": "move attention layers to a sperate file"
+    },
+    {
+      "sha": "79c841ccd39c04e1db2d9f40e2b1e5eb15480760",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:26:58Z",
+      "message": "mass refactoring and update"
+    },
+    {
+      "sha": "1d961d6f8a134c5bbb40ffeb6d79b6929737474c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:26:11Z",
+      "message": "cladd renaming"
+    },
+    {
+      "sha": "c0a2aa68d3f0d4e5ce039de3902a40497d13e8e5",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:25:39Z",
+      "message": "formatting"
+    },
+    {
+      "sha": "b206162d116c4a6f092d3ae8a462941815d8536d",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:25:04Z",
+      "message": "more docstrings"
+    },
+    {
+      "sha": "6e9043c5d2fb032ac970388bef9adbb7440d4f8e",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T16:22:34Z",
+      "message": "rename convbnblocks and handle none mask"
+    },
+    {
+      "sha": "921fa5db92c6041cd514ce2c3b7efcede54349fb",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T14:06:42Z",
+      "message": "remove attentions from common layers"
+    },
+    {
+      "sha": "cc2b1e043d44d761cf4b53530609c0b70724b6ca",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T14:06:12Z",
+      "message": "docstrings for common layers"
+    },
+    {
+      "sha": "a70917a030ca13d9eedc760d2cd75ce2d2cc999c",
+      "author_login": "erogol",
+      "authored_at": "2021-01-11T14:05:51Z",
+      "message": "update readme"
+    },
+    {
+      "sha": "313e017fdea027f781a71c30c7b3448cbf452a06",
+      "author_login": null,
+      "authored_at": "2021-01-11T01:12:08Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "58f04f2b873831f8b40ff3d181fc5ec2a720e327",
+      "author_login": null,
+      "authored_at": "2021-01-11T00:52:35Z",
+      "message": "logo update"
+    },
+    {
+      "sha": "a6f40fef2e2f4e9aa23f4609194d3ff9a55770a7",
+      "author_login": "erogol",
+      "authored_at": "2021-01-08T15:02:56Z",
+      "message": "stage missing files"
+    },
+    {
+      "sha": "d382d759b37d1f8247906cbfe3391ac9ff66f7a8",
+      "author_login": "erogol",
+      "authored_at": "2021-01-08T14:48:40Z",
+      "message": "small fixes and test fixes"
+    },
+    {
+      "sha": "a6259041d3a0d7511df568474780ffb465462640",
+      "author_login": "erogol",
+      "authored_at": "2021-01-07T13:35:22Z",
+      "message": "docstring for speedyspeech"
+    },
+    {
+      "sha": "de2a542f8369c488c3cc6672be4307711a61cbc5",
+      "author_login": "erogol",
+      "authored_at": "2021-01-07T12:40:32Z",
+      "message": "glow-tts bug fix"
+    },
+    {
+      "sha": "b78aa5d322352a873a406fc2006be013eb8ba68f",
+      "author_login": "erogol",
+      "authored_at": "2021-01-06T13:46:28Z",
+      "message": "README update"
+    },
+    {
+      "sha": "14d33662ea7ec00da942bef53d571a20dac63804",
+      "author_login": "erogol",
+      "authored_at": "2021-01-06T12:15:56Z",
+      "message": "input shapes for tacotron models"
+    },
+    {
+      "sha": "f288e9a260249c5cb50f1805dc90137ff9422918",
+      "author_login": "erogol",
+      "authored_at": "2021-01-06T12:12:33Z",
+      "message": "docstrings for taoctron models"
+    },
+    {
+      "sha": "5a45af48f1fcf03482943e33bd36a3b9cc36c7cc",
+      "author_login": "erogol",
+      "authored_at": "2021-01-06T11:37:47Z",
+      "message": "fix"
+    },
+    {
+      "sha": "e7fad928e7f81b00af8ec93dfe1b117795edab34",
+      "author_login": "erogol",
+      "authored_at": "2021-01-06T11:36:52Z",
+      "message": "doc strings for the all glow-tts layers"
+    },
+    {
+      "sha": "d3b7284be49551db1f1a8726b3974815573f1d7b",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T14:31:46Z",
+      "message": "glow-tts comments and refactoring"
+    },
+    {
+      "sha": "7586fbc4dec8cf68118e1d79c14da86664159206",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T13:31:11Z",
+      "message": "SS refactoring"
+    },
+    {
+      "sha": "e82d31b6ac03f20119495559ea09a5a4ed9d7f7e",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T13:29:45Z",
+      "message": "glow ttss  refactoring"
+    },
+    {
+      "sha": "29f4329d7f565d730a4207cee0c119d8b894f02e",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T13:25:12Z",
+      "message": "update glow-tts layers and add some comments"
+    },
+    {
+      "sha": "29cf9338310f4e77b8598ed011aa6234ee25be06",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T13:22:03Z",
+      "message": "update SS condif"
+    },
+    {
+      "sha": "228ada04b5e551939da8019d7d43a32dbbd7ca36",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T13:21:12Z",
+      "message": "update glow-tts ljspeech config"
+    },
+    {
+      "sha": "f352b3534cc71d2a5744bf58d013f0f160b529af",
+      "author_login": "erogol",
+      "authored_at": "2021-01-05T13:16:02Z",
+      "message": "make noise augmentation optional"
+    },
+    {
+      "sha": "ad3863df3cb84b201befd7bc09a1dcf931482a61",
+      "author_login": "erogol",
+      "authored_at": "2020-12-30T13:24:04Z",
+      "message": "update SS tests for multi-speaker case"
+    }
+  ],
+  "issues": [
+    {
+      "number": 799,
+      "title": "Security fix: Update MD5 usage with usedforsecurity=False",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-08-29T21:44:49Z",
+      "closed_at": "2026-10-13T22:02:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 798,
+      "title": "Speaker Identification not working: Error - t != <star>",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2026-08-12T16:07:15Z",
+      "closed_at": "2026-08-13T07:51:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 797,
+      "title": "Fix three bugs in vocoder loss computation",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-02-11T18:45:07Z",
+      "closed_at": "2026-07-28T04:09:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 795,
+      "title": "WaveGrad Finetuning Fails – Only 54/162 Layers Restored (Universal LibriTTS  WaveGrad Vocoder)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-09-23T04:11:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 794,
+      "title": "No available TTS release supports Python 3.12",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-08-11T14:18:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 793,
+      "title": "Bugware",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2025-07-28T22:56:57Z",
+      "closed_at": "2025-07-28T22:58:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 792,
+      "title": "parallel wavegan implemented in tensorflow",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2025-07-05T10:00:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 791,
+      "title": "How to prevent this weird sounding output?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-21T12:14:56Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 790,
+      "title": "porblem execute :pip install -e .",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-10-25T19:39:50Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 789,
+      "title": "Versus Mozilla Ocho LlamaFile Whisper",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-27T15:15:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 788,
+      "title": "Illegal Instruction (core dumped) Fedora 35",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-10T01:00:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 787,
+      "title": "how do you synthesize speech with already trained model?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-31T14:13:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 786,
+      "title": "Hello, can you make an app for android?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-08-26T22:00:29Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 785,
+      "title": "unable to generate anything",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-26T16:13:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 784,
+      "title": "TTS seems incompatible with python 3.12",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-14T19:02:01Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 783,
+      "title": "Processing text leads to looped speech output",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-05-30T12:00:13Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 782,
+      "title": "any directml support?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-01-29T16:49:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 781,
+      "title": "      Failed to build numpy",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-12-30T11:26:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 780,
+      "title": "The path where the model saved in windows 11 is different from what it was showing in the terminal",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-12-27T08:49:25Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 779,
+      "title": "TypeError: BaseDatasetConfig.init() got an unexpected keyword argument 'name'",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-12-14T09:01:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 778,
+      "title": "Columns and DataType Not Explicitly Set on line 196 of prepare_voxceleb.py\n",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-11-21T14:32:30Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 777,
+      "title": "Update README.md",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-11-09T15:37:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 776,
+      "title": "bring bark back",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-10-13T16:22:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 775,
+      "title": "AttributeError: module 'TTS.tts.datasets' has no attribute ''",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-09-25T11:43:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 774,
+      "title": "我想訓練人工智慧機械人的声音, 模仿我的声音, 請問 Mozilla TTS 能幫到我嗎？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-08-19T10:09:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 773,
+      "title": "Numpy Version Incompatability",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-08-07T02:06:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 770,
+      "title": "Cannot install on Macbook Pro M1 max",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-22T23:11:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 769,
+      "title": "Instructions in Readme produce buzzing sound",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-01T11:26:20Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 768,
+      "title": "ModuleNotFoundError: No module named 'TTS.tts.datasets.preprocess'",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2023-06-10T09:23:45Z",
+      "closed_at": "2024-03-09T19:11:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 767,
+      "title": "Okay since this package is clearly inactive please archive this repository or else I will report your organization to Github's Code Safety Team",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-05-19T14:08:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 766,
+      "title": "I believe that I most make a point of privileged revival and state that my computer is giving me this odd error as well. Mozilla team? I guess now that it has[ been nine years since I have last used](",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-05-19T10:00:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 765,
+      "title": "I don't know how to measure dataset quality, asking for help",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-05-17T02:54:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 764,
+      "title": "speaker_encoder module is missing the train.py file",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-05-09T07:13:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 763,
+      "title": "Now i'm using tflite model for iOS. Can anyone help me?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-04-06T12:31:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 762,
+      "title": "Run tts error: 'utf-8' codec can't decode byte 0x80",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-03-31T03:42:30Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 761,
+      "title": "Fix: Typo multiband",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-01-09T00:12:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 760,
+      "title": "error in --list_speaker_idxs",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-12-26T21:16:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 759,
+      "title": "Error in conversion from Torch to TF model",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-12-21T08:05:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 758,
+      "title": "Website",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-12-09T16:27:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 757,
+      "title": "short word   with server  no finish",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-10-28T11:58:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 756,
+      "title": "version 0.6.1",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-08-24T14:08:30Z",
+      "closed_at": "2022-08-24T15:03:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 755,
+      "title": "how to run tts after I installed tts through 'pip install tts'",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-16T13:00:44Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 754,
+      "title": "Trainer stops working without error messages",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-06-28T05:21:37Z",
+      "closed_at": "2022-11-02T02:08:02Z",
+      "first_response_at": null
+    },
+    {
+      "number": 752,
+      "title": "hangup. server crash",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-06-01T13:44:51Z",
+      "closed_at": "2022-06-01T16:15:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 751,
+      "title": "Installation in python venv fails armx64",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-04-24T12:41:39Z",
+      "closed_at": "2022-08-13T08:31:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 750,
+      "title": "Missing `f` prefix on f-strings fix",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-04-23T22:56:37Z",
+      "closed_at": "2022-07-31T04:37:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 749,
+      "title": "Missing `f` prefix on f-strings",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-04-23T22:11:04Z",
+      "closed_at": "2022-08-13T08:31:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 748,
+      "title": "THIS REPO IS NOT MAINTAINED - PLS USE https://github.com/coqui-ai/TTS",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-04-01T08:01:44Z",
+      "closed_at": "2022-07-10T13:53:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 747,
+      "title": "THIS REPO IS NOT MAINTAINED -- USE https://github.com/coqui-ai/TTS ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-04-01T07:59:44Z",
+      "closed_at": "2022-08-13T08:31:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 746,
+      "title": "Garbage Collection issue",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-02-26T14:56:32Z",
+      "closed_at": "2022-07-31T13:01:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 745,
+      "title": "Archive unmaintained TTS repo",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-02-25T23:29:25Z",
+      "closed_at": "2022-08-13T08:31:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 744,
+      "title": "Resource temporarily unavailable",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-02-15T10:04:04Z",
+      "closed_at": "2022-04-25T14:09:10Z",
+      "first_response_at": null
+    },
+    {
+      "number": 743,
+      "title": "The boy Model",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-01-25T02:49:30Z",
+      "closed_at": "2022-04-25T14:14:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 742,
+      "title": "RuntimeError: failed to find espeak library",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-01-14T14:36:01Z",
+      "closed_at": "2022-01-17T12:15:47Z",
+      "first_response_at": null
+    },
+    {
+      "number": 741,
+      "title": "How can we don't save test_audios in any directory? where is the config related to saving test_audios?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-01-10T06:52:49Z",
+      "closed_at": "2022-04-25T14:11:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 740,
+      "title": "Reformat Directory Structure",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-01-06T13:56:02Z",
+      "closed_at": "2022-04-25T13:56:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 739,
+      "title": "Tacotron (2?) based models appear to be limited to rather short input",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-12-26T22:09:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 738,
+      "title": "Readme shows how to get program, but not which models correspond to advertisement at top",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-12-26T20:17:32Z",
+      "closed_at": "2022-04-25T14:11:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 737,
+      "title": "synthesize more than one audio simultaneously on the same GPU ?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-12-14T00:19:02Z",
+      "closed_at": "2022-04-25T14:09:46Z",
+      "first_response_at": null
+    },
+    {
+      "number": 736,
+      "title": "AttributeError: 'AttrDict' object has no attribute 'gst'",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-12-06T05:37:09Z",
+      "closed_at": "2022-04-25T14:10:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 735,
+      "title": "Windows 10 RuntimeError: failed to load espeak library [WinError 193] during training",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-11-18T04:07:22Z",
+      "closed_at": "2022-04-25T14:13:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 734,
+      "title": "> Decoder stopped with `max_decoder_steps` 500",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-10-31T14:35:08Z",
+      "closed_at": "2021-11-24T23:53:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 733,
+      "title": "ModuleNotFoundError: TTS.tts.datasets.preprocess",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-10-28T17:01:39Z",
+      "closed_at": "2022-04-16T06:52:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 732,
+      "title": "Timeout when I try to start training",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-10-28T16:51:30Z",
+      "closed_at": "2022-04-16T06:52:39Z",
+      "first_response_at": null
+    },
+    {
+      "number": 731,
+      "title": "TTS synthesis via pip module throws torch exception for short phrases",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-10-27T01:17:35Z",
+      "closed_at": "2022-04-16T06:52:38Z",
+      "first_response_at": null
+    },
+    {
+      "number": 730,
+      "title": "Avoid robotisation on Multi Speaker TTS ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-10-22T12:17:42Z",
+      "closed_at": "2022-04-16T06:52:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 729,
+      "title": "Wrong pronunciation of short forms words like 'USA', 'UN' , 'MSN'",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-09-23T12:17:02Z",
+      "closed_at": "2022-04-16T06:52:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 728,
+      "title": "Fixed installation instructions for fresh Ubuntu 18",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-09-21T13:23:21Z",
+      "closed_at": "2022-04-16T06:52:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 727,
+      "title": "WINDOWS: returns FALSE, when I test my cuda through the \"test_cude.py\" file that was instructed to create (the SOF post to how to download this library onto windows), Plus, a question about the GPU re",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-09-07T21:08:17Z",
+      "closed_at": "2022-04-16T06:52:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 726,
+      "title": "Why has this not been ported to MacOS? Could you please add this capability ASAP because I would like to use TTS in my repository very soon?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-09-01T19:12:27Z",
+      "closed_at": "2022-04-16T06:52:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 725,
+      "title": "ValueError: not enough values to unpack (expected 4, got 1)",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-08-27T01:12:16Z",
+      "closed_at": "2022-01-09T06:35:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 724,
+      "title": "SyntaxError: Non-ASCII character '\\xc3' in file setup.py",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-08-20T13:31:06Z",
+      "closed_at": "2022-04-16T06:52:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 723,
+      "title": "Evlaution Stats are going up while the Training Stats decreasing",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-08-15T12:56:02Z",
+      "closed_at": "2022-01-09T06:35:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 722,
+      "title": "Fix comment mistake",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-08-10T18:22:41Z",
+      "closed_at": "2021-10-30T06:31:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 721,
+      "title": "configure initial and final silence in the synthesized audio file",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-26T17:04:23Z",
+      "closed_at": "2021-10-11T06:35:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 720,
+      "title": "ruslan tacotron2-DDC download link is broken",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-22T22:04:09Z",
+      "closed_at": "2022-01-09T06:35:14Z",
+      "first_response_at": null
+    },
+    {
+      "number": 719,
+      "title": "Centos7 Error during MozillaTTS installation",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-09T14:20:13Z",
+      "closed_at": "2021-10-02T01:20:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 718,
+      "title": "  ERROR: Command errored out with exit status 1: OSError: [WinError 193] %1 is not a valid Win32 application",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-06T11:13:03Z",
+      "closed_at": "2021-10-02T01:20:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 717,
+      "title": "Emotional text to speech",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-04T19:46:16Z",
+      "closed_at": "2021-09-19T20:08:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 716,
+      "title": "RuntimeError: size mismatch for embedding.weight",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T17:58:49Z",
+      "closed_at": "2021-09-19T20:08:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 715,
+      "title": "Can it be trained for Bengali language",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-06-28T10:50:31Z",
+      "closed_at": "2021-09-19T20:08:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 714,
+      "title": "Empty .wav files",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-06-22T09:25:49Z",
+      "closed_at": "2021-09-03T02:20:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 713,
+      "title": "Can't run on Windows",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-06-19T04:18:36Z",
+      "closed_at": "2021-09-03T02:20:33Z",
+      "first_response_at": null
+    },
+    {
+      "number": 712,
+      "title": "'numpy/arrayobject.h' file not found",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-06-16T03:27:17Z",
+      "closed_at": "2021-06-16T03:27:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 711,
+      "title": "add --in_path for input files",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-06-10T11:11:38Z",
+      "closed_at": "2021-08-28T17:06:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 710,
+      "title": "Add simple usage example",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-06-06T18:13:47Z",
+      "closed_at": "2021-08-18T02:14:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 709,
+      "title": "Demo server link on https://github.com/mozilla/TTS/wiki/FAQ is broken",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-31T03:18:13Z",
+      "closed_at": "2021-09-03T02:20:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 708,
+      "title": "support chinese language",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-25T03:54:17Z",
+      "closed_at": "2021-09-03T02:20:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 707,
+      "title": "utils/io.py cannot load config.json due to encoding error (and 1 more)",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-23T02:53:02Z",
+      "closed_at": "2021-09-03T02:20:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 706,
+      "title": "RuntimeError: CUDA error: unspecified launch failure",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-19T13:10:53Z",
+      "closed_at": "2021-07-29T04:14:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 705,
+      "title": "ZeroDivisionError on empty text",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-17T16:34:08Z",
+      "closed_at": "2021-08-18T17:17:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 704,
+      "title": "Input from file",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-17T16:08:48Z",
+      "closed_at": "2021-08-18T17:12:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 703,
+      "title": "UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 3230: character maps to <undefined>",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-17T12:58:23Z",
+      "closed_at": "2021-06-19T16:33:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 702,
+      "title": "Strange voice end of 'hello'.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-29T10:37:28Z",
+      "closed_at": "2021-04-30T03:55:24Z",
+      "first_response_at": null
+    },
+    {
+      "number": 701,
+      "title": "Wavegrad training on Arabic data set Bug report. ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-28T09:27:58Z",
+      "closed_at": "2021-07-08T01:00:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 700,
+      "title": "about hinge loss",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-26T08:20:06Z",
+      "closed_at": "2021-07-08T01:00:02Z",
+      "first_response_at": null
+    },
+    {
+      "number": 699,
+      "title": "fix(docs): corrects typo in project README",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-04-24T06:44:07Z",
+      "closed_at": "2021-07-01T02:53:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 698,
+      "title": "Models saved twice on Windows",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-23T22:06:48Z",
+      "closed_at": "2021-04-27T02:55:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 697,
+      "title": "Reduce processing time",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-23T06:24:05Z",
+      "closed_at": "2021-04-23T16:39:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 696,
+      "title": "Tacotron2 decoder input size when using speaker embedding and GST embedding",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-21T15:08:38Z",
+      "closed_at": "2021-06-30T08:01:34Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "erogol",
+      "contributions": 735
+    },
+    {
+      "login": "Edresson",
+      "contributions": 53
+    },
+    {
+      "login": "lexkoro",
+      "contributions": 48
+    },
+    {
+      "login": "twerkmeister",
+      "contributions": 41
+    },
+    {
+      "login": "reuben",
+      "contributions": 29
+    },
+    {
+      "login": "thorstenMueller",
+      "contributions": 20
+    },
+    {
+      "login": "thllwg",
+      "contributions": 18
+    },
+    {
+      "login": "Mic92",
+      "contributions": 10
+    },
+    {
+      "login": "nmstoker",
+      "contributions": 10
+    },
+    {
+      "login": "nmuellerFHG",
+      "contributions": 7
+    },
+    {
+      "login": "WeberJulian",
+      "contributions": 5
+    },
+    {
+      "login": "mittimithai",
+      "contributions": 5
+    },
+    {
+      "login": "sanjaesc",
+      "contributions": 5
+    },
+    {
+      "login": "m-toman",
+      "contributions": 4
+    },
+    {
+      "login": "geneing",
+      "contributions": 4
+    },
+    {
+      "login": "mweinelt",
+      "contributions": 3
+    },
+    {
+      "login": "dependabot[bot]",
+      "contributions": 3
+    },
+    {
+      "login": "jyegerlehner",
+      "contributions": 3
+    },
+    {
+      "login": "luhavis",
+      "contributions": 2
+    },
+    {
+      "login": "gerazov",
+      "contributions": 2
+    },
+    {
+      "login": "fatihkiralioglu",
+      "contributions": 2
+    },
+    {
+      "login": "yweweler",
+      "contributions": 2
+    },
+    {
+      "login": "tomzx",
+      "contributions": 2
+    },
+    {
+      "login": "forcecore",
+      "contributions": 2
+    },
+    {
+      "login": "bajibabu",
+      "contributions": 2
+    },
+    {
+      "login": "anand-371",
+      "contributions": 2
+    },
+    {
+      "login": "lstolcman",
+      "contributions": 1
+    },
+    {
+      "login": "tset-tset-tset",
+      "contributions": 1
+    },
+    {
+      "login": "richardburleigh",
+      "contributions": 1
+    },
+    {
+      "login": "repodiac",
+      "contributions": 1
+    },
+    {
+      "login": "maxbachmann",
+      "contributions": 1
+    },
+    {
+      "login": "lokkelvin2",
+      "contributions": 1
+    },
+    {
+      "login": "krzim",
+      "contributions": 1
+    },
+    {
+      "login": "gnosly",
+      "contributions": 1
+    },
+    {
+      "login": "ashridh",
+      "contributions": 1
+    },
+    {
+      "login": "Yorwba",
+      "contributions": 1
+    },
+    {
+      "login": "Vproject",
+      "contributions": 1
+    },
+    {
+      "login": "seungwonpark",
+      "contributions": 1
+    },
+    {
+      "login": "cuuupid",
+      "contributions": 1
+    },
+    {
+      "login": "PNRxA",
+      "contributions": 1
+    },
+    {
+      "login": "0xMilly",
+      "contributions": 1
+    },
+    {
+      "login": "xeb",
+      "contributions": 1
+    },
+    {
+      "login": "KathyReid",
+      "contributions": 1
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v0.0.9",
+      "published_at": "2021-01-29T00:03:56Z"
+    }
+  ],
+  "collected_at": "2026-11-23T17:02:59.803412Z"
+}

@@ -1,0 +1,1946 @@
+{
+  "full_name": "PatrickJS/angular-webpack-starter",
+  "owner": "PatrickJS",
+  "name": "angular-webpack-starter",
+  "url": "https://github.com/PatrickJS/angular-webpack-starter",
+  "description": "Angular Webpack Starter",
+  "primary_language": "JavaScript",
+  "topics": [
+    "angular",
+    "mfe",
+    "microfrontend",
+    "microfrontends",
+    "typescript",
+    "webpack"
+  ],
+  "license_spdx": "MIT",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 10207,
+  "forks": 4673,
+  "open_issues": 0,
+  "created_at": "2015-03-07T22:25:10Z",
+  "pushed_at": "2023-10-07T21:13:11Z",
+  "updated_at": "2026-11-21T15:19:02Z",
+  "commits": [
+    {
+      "sha": "23ef49ac3f5dcebde5845a68b62b3d000ade72d0",
+      "author_login": "cclauss",
+      "authored_at": "2023-10-07T21:13:11Z",
+      "message": "README.md: Upgrade Python (#2106)"
+    },
+    {
+      "sha": "4fc50ab384823b52004c4de372e78a418ed37701",
+      "author_login": "PatrickJS",
+      "authored_at": "2023-03-10T23:57:46Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "29056ae653f31a293cb5a02a56769a0611b430f9",
+      "author_login": "iKnowJavaScript",
+      "authored_at": "2022-08-15T16:49:20Z",
+      "message": "Update README.md (#2103)"
+    },
+    {
+      "sha": "0006b2b5a7f8b558c8cf4b1c6e490ae667bca996",
+      "author_login": "pranali27-web",
+      "authored_at": "2022-04-04T15:36:02Z",
+      "message": "docs: hacktoberfest README.md (#2069)"
+    },
+    {
+      "sha": "610df4725415c9826df81eb36f68765013f0cdcb",
+      "author_login": "PatrickJS",
+      "authored_at": "2020-08-08T07:24:18Z",
+      "message": "Update ISSUE_TEMPLATE.md"
+    },
+    {
+      "sha": "654d6e7612ac09f8dc10477b47f50533e67f9274",
+      "author_login": "PatrickJS",
+      "authored_at": "2020-08-08T07:19:28Z",
+      "message": "Create FUNDING.yml"
+    },
+    {
+      "sha": "a96bdfec9244ed308ab9bf4ecdc2d69ab11370ea",
+      "author_login": "danny00747",
+      "authored_at": "2020-02-22T18:18:37Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "0d2b3bdf18aa0673364ac8c6541b0abf6cf36efa",
+      "author_login": "PatrickJS",
+      "authored_at": "2019-08-22T00:03:54Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "41f3378951f2ef9e56e615ddbbf95fbd5b3a3989",
+      "author_login": "PatrickJS",
+      "authored_at": "2019-05-06T22:07:25Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "76e06719998e47ed33dc9535e4a7bdae822fe22b",
+      "author_login": "PatrickJS",
+      "authored_at": "2018-08-23T19:25:52Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "3c2212fcb03ce59c4597d1ec248e39011003ed13",
+      "author_login": "PatrickJS",
+      "authored_at": "2018-07-31T17:29:02Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "52b6cfdcd7a82bdb99694dbdfb69fcfcd5f2674d",
+      "author_login": null,
+      "authored_at": "2018-07-19T04:35:13Z",
+      "message": "Fixed docker-compose"
+    },
+    {
+      "sha": "b4eb96b2d3344a48f67e7d0f050c5aad74fc0948",
+      "author_login": "PatrickJS",
+      "authored_at": "2018-07-11T19:42:30Z",
+      "message": "Delete package-lock.json"
+    },
+    {
+      "sha": "8ba05f7f3b4150154c0a94f694cae483ced78954",
+      "author_login": "lanovoy",
+      "authored_at": "2018-07-09T20:37:04Z",
+      "message": "Migration to Angular 6, RxJs 6 and Webpack 4 (#2019)"
+    },
+    {
+      "sha": "8936c616bf6096c41e90223f5b78794b816db804",
+      "author_login": "almothafar",
+      "authored_at": "2018-04-19T06:03:45Z",
+      "message": "Improve production build speed (#2004)"
+    },
+    {
+      "sha": "f83387310bcf29249da13bb98cedb3e13591e44f",
+      "author_login": "almothafar",
+      "authored_at": "2018-04-02T07:53:36Z",
+      "message": "Minor updates for package dependencies"
+    },
+    {
+      "sha": "78d43cfb912599f44f5a04568be7c70f48b76577",
+      "author_login": "almothafar",
+      "authored_at": "2018-04-02T07:40:46Z",
+      "message": "Minor updates for package dependencies"
+    },
+    {
+      "sha": "6f25e0feb06ce2eba69a673a701d586d25b616e8",
+      "author_login": "almothafar",
+      "authored_at": "2018-04-02T07:40:25Z",
+      "message": "Replace inactive `inline-manifest-webpack-plugin` with the maintained fork `webpack-inline-manifest-plugin`, version 4.0.0 is for webpack 3, version 4.0.1+ for webpack 4+"
+    },
+    {
+      "sha": "fc78b44c4923c31f5ca3626399103b23817a3519",
+      "author_login": "almothafar",
+      "authored_at": "2018-04-02T07:38:22Z",
+      "message": "Update readme to reflect the latest updates of project"
+    },
+    {
+      "sha": "9347a6f99a0b7ca7856ce0ba79ed09968e837d1a",
+      "author_login": "lanovoy",
+      "authored_at": "2018-03-20T10:44:36Z",
+      "message": "Fix to karma reporter reporting twice amount of executed tests (#1996)"
+    },
+    {
+      "sha": "9c78ec398a3bf9042558c702bf1de269a296faec",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:24:00Z",
+      "message": "gzip_comp_level 9 is over kill, values from 4 - 6 is the optimal, see https://serverfault.com/questions/253074/what-is-the-best-nginx-compression-gzip-level"
+    },
+    {
+      "sha": "a22e716e3c06377207000bce35fca676eba828fb",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:13:07Z",
+      "message": "**Breaking** Drop the support of node 4 and npm 3, using node 8 as it is LTS, and since most dependencies dropping support for node 4 and 6:"
+    },
+    {
+      "sha": "4ad3293abef6c0e727001a20bf54c3e5445ba40c",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:10:51Z",
+      "message": "Fixing issue #1969"
+    },
+    {
+      "sha": "86a623a8913d952b21c9b6356db0ea10ea0808d9",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:09:24Z",
+      "message": "Optional CompressionPlugin (commented)"
+    },
+    {
+      "sha": "082c6375562c32cb6421b734df2bc1f3120e3236",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:08:39Z",
+      "message": "Minor performance improvement"
+    },
+    {
+      "sha": "70101ad926e7971196bbb144e8afd0a5bdb32cad",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:08:18Z",
+      "message": "Fixing test script that fail if npm modules contains styles and these styles having urls (like background image)"
+    },
+    {
+      "sha": "b8afae10caa05e25de6b29a82b61094085ba4f54",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:07:20Z",
+      "message": "Fixing error: Module not found: Error: Can't resolve 'fs'"
+    },
+    {
+      "sha": "7aace3a2dc48c452fec60c2c345b1cb4a5655fb3",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:06:27Z",
+      "message": "Update build process:"
+    },
+    {
+      "sha": "97a22ecfab7998fd0be746086bbc69e57cc4de70",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T11:02:24Z",
+      "message": "Update documentation links of webpack"
+    },
+    {
+      "sha": "e0069d7a5f9f6308dcde37d00a23b535d5d66f00",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T10:59:41Z",
+      "message": "webpack middle ware config fix"
+    },
+    {
+      "sha": "359c2c71309b952d7f17b27269c2adf5e072a249",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T10:59:15Z",
+      "message": "A migration of codelyzer from 2.x to 4.x"
+    },
+    {
+      "sha": "e7c124a047e093f31997d496dd4b15d7c94e044e",
+      "author_login": "almothafar",
+      "authored_at": "2018-03-06T10:58:13Z",
+      "message": "Update any AngularClass references or links"
+    },
+    {
+      "sha": "c4b6f282788c3dd86e619b93a81bb79fb7adf9bb",
+      "author_login": "lanovoy",
+      "authored_at": "2018-03-05T13:45:36Z",
+      "message": "Updated comments in the Dockerfile (#1983)"
+    },
+    {
+      "sha": "8ed468e6c29b010510a1a7897329189ddacc749d",
+      "author_login": "tsukhu",
+      "authored_at": "2018-03-01T04:34:26Z",
+      "message": "Add optional support for SonarQube Integration (#1881)"
+    },
+    {
+      "sha": "ba9f1e1cb501f8c036d538ff053791a0e57f71a0",
+      "author_login": null,
+      "authored_at": "2018-02-28T12:00:35Z",
+      "message": "Corrected a sample code that suggests how to import bootstrap SCSS. Have to prefix with ~ symbol in order to refer to the node_modules folder."
+    },
+    {
+      "sha": "a504a3d02848cb2c4f2a4008d07e863591106d96",
+      "author_login": null,
+      "authored_at": "2018-02-28T11:49:16Z",
+      "message": "Updated README.md"
+    },
+    {
+      "sha": "e0582012595ae966c572b8dc30e47d231a593b31",
+      "author_login": null,
+      "authored_at": "2018-02-27T16:52:19Z",
+      "message": "Upgraded Dockerfile to implement multi-staged build. Fixed E2E tests. Fixed Travis CI build."
+    },
+    {
+      "sha": "db2af7289d789ea26bacbe60120e8ff5c0105895",
+      "author_login": null,
+      "authored_at": "2018-02-26T15:18:10Z",
+      "message": "Fixes to TSLint errors. Excluded src/*.d.ts from TSLint checks."
+    },
+    {
+      "sha": "0bc4a3d88009fdd8f8c8f35c3dc839aa4b32898f",
+      "author_login": null,
+      "authored_at": "2018-02-26T14:44:32Z",
+      "message": "npm dependency version upgrades and fix to ts compiler error due to source-map types import."
+    },
+    {
+      "sha": "d1318f1dc67b253fe9449a3dc385bdc2a5d8eb15",
+      "author_login": "bjorkegeek",
+      "authored_at": "2018-02-25T19:27:28Z",
+      "message": "fix: Bumped openssl version in docker to make image buildable"
+    },
+    {
+      "sha": "8af5204abdaa5980bbbfaf3d875eba3c5724726e",
+      "author_login": "bjorkegeek",
+      "authored_at": "2018-02-25T15:07:11Z",
+      "message": "fix: https://github.com/gdi2290/angular-starter/issues/1974"
+    },
+    {
+      "sha": "db63ce5dd397468e37683438f0620215d74efc37",
+      "author_login": "PatrickJS",
+      "authored_at": "2018-02-24T05:39:53Z",
+      "message": "Update LICENSE"
+    },
+    {
+      "sha": "d35d537db16333938d322cebc2d3d493ec9a4ba6",
+      "author_login": "lanovoy",
+      "authored_at": "2018-02-05T10:13:48Z",
+      "message": "Fixes production JIT build by properly disabling the build optimizer. Build optimizer only works for AOT builds. #1947 #1921 (#1950)"
+    },
+    {
+      "sha": "e94ebdd9224fd513f3cfbb77e1aeb97d51a9763c",
+      "author_login": "PatrickJS",
+      "authored_at": "2018-01-01T19:40:53Z",
+      "message": "chore: remove locks"
+    },
+    {
+      "sha": "a5f06c5f11358240ab83beb3e65b6d7fa54c1471",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-12-17T06:40:50Z",
+      "message": "chore: update angular 5.1.0"
+    },
+    {
+      "sha": "9a47db909081ea2bb8148a9933db63647b076583",
+      "author_login": "Lemmy4555",
+      "authored_at": "2017-12-17T06:37:16Z",
+      "message": "Typescript version updated to 2.3.x (#1911)"
+    },
+    {
+      "sha": "92ee79cdce632b33c1045c44998fab4edf0d1f3d",
+      "author_login": "g4share",
+      "authored_at": "2017-12-17T06:36:08Z",
+      "message": "fix apk dependencies (#1924)"
+    },
+    {
+      "sha": "99d176b3447e67c71765efc9c9df7de88fedc9ed",
+      "author_login": "tsukhu",
+      "authored_at": "2017-12-17T06:35:28Z",
+      "message": "HttpClient API upgrade instead of deprecated Http (#1923)"
+    },
+    {
+      "sha": "7ae83a76603246ff7d9c52999539706ae60ff7df",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T09:23:29Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "6dd6d0d6567481f74d01ccf813bb066e13abfa97",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:58:04Z",
+      "message": "fix: tests"
+    },
+    {
+      "sha": "bf064954f8d8bf30307bf969dd6a0315c721c9ff",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:56:02Z",
+      "message": "fix: tests"
+    },
+    {
+      "sha": "7becc6b2c220d9dbfa3f16478df5d20169dfc26f",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:53:13Z",
+      "message": "refactor: Tipe.io"
+    },
+    {
+      "sha": "82d75196824a01903dfcdb18818b72a870327e3f",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:49:56Z",
+      "message": "refactor: content"
+    },
+    {
+      "sha": "67bc8711f468929e5d8a67c44cf1baa5e9674ce2",
+      "author_login": null,
+      "authored_at": "2017-11-13T23:03:50Z",
+      "message": "make tslint happy"
+    },
+    {
+      "sha": "8da7743490d67a1cc7178bb0add4fd9a4e57e98e",
+      "author_login": null,
+      "authored_at": "2017-11-13T23:03:21Z",
+      "message": "make tslint happy"
+    },
+    {
+      "sha": "1fb04c5a185efd5b3ae27ca1552b253c3f088bbc",
+      "author_login": null,
+      "authored_at": "2017-11-13T22:39:20Z",
+      "message": "refactor: move to angular v5"
+    },
+    {
+      "sha": "59af5242d1ed84980a4c9ca527f398104b63d076",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:33:23Z",
+      "message": "Update package.json"
+    },
+    {
+      "sha": "84d2b30092e7c4fb18748fd06fb7230d3ccf0ed9",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:23:40Z",
+      "message": "Update .travis.yml"
+    },
+    {
+      "sha": "28a0d73578d5444800ab450a511e215a74240f39",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:22:16Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "4065eb18c61bc6ceeba83209e77a0c714ac4b140",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-20T08:21:31Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "fbd9f5c36d7af17bc446874f46018d12b2f1298a",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-11-14T00:57:15Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "83014302f781aae4434210f5e496629e8acb9299",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-29T03:21:22Z",
+      "message": "refactor: polyfills update comments"
+    },
+    {
+      "sha": "a9db22d273ebe27234effdcd3a4ba7e0480b95cd",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-29T03:20:13Z",
+      "message": "chore: update to angular 4.4.4"
+    },
+    {
+      "sha": "b19d98dfefee57ceac26d137568a815ac92d2c3a",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-29T03:17:09Z",
+      "message": "chore: use yarn lock"
+    },
+    {
+      "sha": "35249fb27a7e6cdab0d14792b15f3f377aa70a3b",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-29T03:05:18Z",
+      "message": "feat: tipe.io"
+    },
+    {
+      "sha": "237db36da87953b14c06b8b71f26ecda27a207c1",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-14T22:04:01Z",
+      "message": "feat(webpack-common): comment out ignore moment locale"
+    },
+    {
+      "sha": "cf73d5fba7b1526fef5c2ac0ab93397b0db7cf8d",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-06T00:28:46Z",
+      "message": "fix: context warning for all angular versions"
+    },
+    {
+      "sha": "7ad31370e10e85734f10c87a4d856d93f2ab53d4",
+      "author_login": "vogloblinsky",
+      "authored_at": "2017-09-04T07:05:15Z",
+      "message": "feat: add compodoc for documentation generation (#1877)"
+    },
+    {
+      "sha": "32896e0e86b1bfc6b264ca370040c0f117feaa1d",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T09:49:06Z",
+      "message": "chore(travis): webdriver-manager update (#1782)"
+    },
+    {
+      "sha": "dbe1fba427a1ccf062d3ab1deecda66b7da7654b",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T09:29:59Z",
+      "message": "feat: check useHash before hash"
+    },
+    {
+      "sha": "97f49c7a78ee08f519221ecb826ae69c9aa79d5d",
+      "author_login": "gilhanan",
+      "authored_at": "2017-09-02T09:22:05Z",
+      "message": "refactor(webpack.prod.js) sourceMapFilename to use [file] (#1449)"
+    },
+    {
+      "sha": "4d2efedeb8ff54b7edf6be4ed9aab1637017397f",
+      "author_login": "tsukhu",
+      "authored_at": "2017-09-02T09:19:57Z",
+      "message": "chore: default public url PR for 1859 fix (#1864)"
+    },
+    {
+      "sha": "7ca27231400aae553e4d14e6f4a26c7be511a259",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T09:15:37Z",
+      "message": "chore: update package"
+    },
+    {
+      "sha": "b02e852f453642bda87d6f01ceddfa05b45764c7",
+      "author_login": "tplk",
+      "authored_at": "2017-09-02T09:15:24Z",
+      "message": "chore(npm): add npm5 package-lock.json. (#1833)"
+    },
+    {
+      "sha": "54f2d1317af5638f2c45cdf74777126795288347",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T09:13:10Z",
+      "message": "chore: remove old code"
+    },
+    {
+      "sha": "f02d0646dd2b33789dd9e4ec511287e790f7d282",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T09:04:14Z",
+      "message": "chore: uglify"
+    },
+    {
+      "sha": "620f0218c733dea35bb365bcc51c0ff7797be6da",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T09:01:28Z",
+      "message": "chore(tsconfig): allow non-arrow functions"
+    },
+    {
+      "sha": "a839cbf7e5c6faef102c2b054916d1efe007a7a3",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T08:57:25Z",
+      "message": "fix: prod/aot:prod"
+    },
+    {
+      "sha": "0ae7bd8205685d6ca18754bb7fd786ca89c3b7be",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T08:32:00Z",
+      "message": "feat: update prod with uglify-es and ModuleConcatenationPlugin"
+    },
+    {
+      "sha": "e0288480a072155aafe3266267369695f1ecaf94",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T08:12:24Z",
+      "message": "fix: ensure chunk order is always polyfills first"
+    },
+    {
+      "sha": "5fecc66b4f3c4afe88de1e19b9af0495752658b2",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T08:06:22Z",
+      "message": "chore: update to webpack 3"
+    },
+    {
+      "sha": "a46c6d167f3f945dd4929ac7c9fe10c26670a957",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T07:52:55Z",
+      "message": "feat: include browser animations"
+    },
+    {
+      "sha": "599b71fdbdbc790524985a409ac7a108b9bddb6b",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-09-02T07:52:41Z",
+      "message": "feat: update hmr"
+    },
+    {
+      "sha": "2eebf24048b97747c3d0e27a73282b103d41c870",
+      "author_login": "patricknazar",
+      "authored_at": "2017-08-15T16:59:39Z",
+      "message": "chore: change env var from PUBLIC to PUBLIC_DEV (#1863)"
+    },
+    {
+      "sha": "d64a6090158a4672a28d1c0257dcfecb69e38e6c",
+      "author_login": "AmirAliSobhGol",
+      "authored_at": "2017-08-15T04:07:35Z",
+      "message": "chore: reorder ScriptExtHtmlWebpackPlugin (#1858)"
+    },
+    {
+      "sha": "e1f25d9b208c4d64226b5792452b445fd6ec5020",
+      "author_login": "patricknazar",
+      "authored_at": "2017-08-03T23:09:01Z",
+      "message": "chore: add PUBLIC env var for webpack dev server's public property (#1848)"
+    },
+    {
+      "sha": "5d2f9bbe2d82ccfd707103aee81e01892da89ed7",
+      "author_login": "shlomiassaf",
+      "authored_at": "2017-08-03T22:42:59Z",
+      "message": "chore: upgrade ngc-webpack to 3.2.0 and remove resourceOverride (#1849)"
+    },
+    {
+      "sha": "40ccc0305021aff39ceb7fe89731d9650af77bc4",
+      "author_login": null,
+      "authored_at": "2017-07-31T20:52:59Z",
+      "message": "docs: grammar (#1845)"
+    },
+    {
+      "sha": "17da39179d2f80d6894ceebf19ffb896f470767c",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-07-30T01:07:30Z",
+      "message": "docs: fix starter logo"
+    },
+    {
+      "sha": "db8e95b652999bbc0601c9110926db5b7616d8a9",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-07-30T01:05:28Z",
+      "message": "docs: update onespeed.io banner"
+    },
+    {
+      "sha": "759e4d0c8fe48b90698f9f14257db4ac6348e033",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-07-28T23:38:06Z",
+      "message": "docs: onespeed"
+    },
+    {
+      "sha": "350fe1edf8123a1740cd5dcbc45862e7179a76d3",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-07-28T23:20:24Z",
+      "message": "docs: onespeed.io"
+    },
+    {
+      "sha": "13f9940457fcf192e9887f8a9b9b2aeab99ffb1e",
+      "author_login": "shlomiassaf",
+      "authored_at": "2017-07-28T18:06:57Z",
+      "message": "feat: smaller aot builds (#1842)"
+    },
+    {
+      "sha": "df97df77798be867022513bb151fe3ea467d833d",
+      "author_login": "PatrickJS",
+      "authored_at": "2017-07-28T04:13:49Z",
+      "message": "refactor: remove old fix"
+    },
+    {
+      "sha": "ad1b8b412700564234b098ceb29cdd25260ec18f",
+      "author_login": "jsyrjala",
+      "authored_at": "2017-07-27T20:11:05Z",
+      "message": "fix: component name in describe() (#1823)"
+    },
+    {
+      "sha": "f22d44ac1bf06e17e007197abbe36e108b931f1d",
+      "author_login": "DanielKucal",
+      "authored_at": "2017-07-24T20:10:15Z",
+      "message": "chore(package.json): update to Angular v4.3"
+    },
+    {
+      "sha": "e83e4d0e1937d5f397e85f6c1879847996e26a08",
+      "author_login": "DanielKucal",
+      "authored_at": "2017-07-24T01:14:13Z",
+      "message": "chore(config): remove json-loader as no longer needed (#1836)"
+    },
+    {
+      "sha": "4a92df986ee4cbb3cc9ef536409fd3913f507f5d",
+      "author_login": "DanielKucal",
+      "authored_at": "2017-07-23T16:42:26Z",
+      "message": "docs: update project repository url in comments"
+    },
+    {
+      "sha": "1a3c4213c6811dc3f829ae7218b099ab26e4ab22",
+      "author_login": "DanielKucal",
+      "authored_at": "2017-07-23T16:41:22Z",
+      "message": "docs(readme): replace old repository name by \"angular-starter\""
+    },
+    {
+      "sha": "4aa2dea289604681152fe1af53266dd7f29a02e5",
+      "author_login": "bobrosoft",
+      "authored_at": "2017-07-22T16:26:19Z",
+      "message": "fix(build): bug with AoT build when using npm link'ed libraries (#1835)"
+    }
+  ],
+  "issues": [
+    {
+      "number": 2106,
+      "title": "README.md: Upgrade Python",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2023-10-03T15:16:29Z",
+      "closed_at": "2023-10-07T21:13:11Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2103,
+      "title": "Update README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-08-12T17:14:01Z",
+      "closed_at": "2022-08-15T16:49:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2102,
+      "title": "Feature/local",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-05-25T03:14:44Z",
+      "closed_at": "2023-03-07T20:05:38Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2101,
+      "title": "local feature 1st commit 2 regions chaned",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-05-25T03:07:58Z",
+      "closed_at": "2022-05-25T03:08:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2071,
+      "title": "Failed to compile",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-02-07T03:02:26Z",
+      "closed_at": "2022-04-04T15:05:27Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2070,
+      "title": "feat(upgrade): Upgrade almost all deps to be the latest version, webpack fix.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-10-08T10:21:42Z",
+      "closed_at": "2022-04-04T15:34:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2069,
+      "title": "Update README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-10-01T05:58:24Z",
+      "closed_at": "2022-04-04T15:36:03Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2068,
+      "title": "Welcome back to Angular Starter",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-08-08T07:34:10Z",
+      "closed_at": "2024-03-16T04:46:02Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2067,
+      "title": "Aot",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-07-06T06:05:13Z",
+      "closed_at": "2020-07-06T06:05:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2062,
+      "title": "What's going on with this repository?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-02-24T08:46:46Z",
+      "closed_at": "2020-03-01T01:58:51Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2061,
+      "title": "Update README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-02-22T18:18:55Z",
+      "closed_at": "2020-02-22T21:41:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2060,
+      "title": "styles from src/styles.css not included by this webpack config. why?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-12-17T20:59:14Z",
+      "closed_at": "2020-02-22T21:41:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2059,
+      "title": "How to add Web Worker to Angular 4.3 ?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-12-16T12:01:41Z",
+      "closed_at": "2020-02-22T21:41:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2058,
+      "title": "Angular webpack aot build taking hours to generate dist file",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-08-23T13:27:10Z",
+      "closed_at": "2020-02-22T21:41:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2057,
+      "title": "upgrade angular 8 not working ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-08-09T02:22:57Z",
+      "closed_at": "2020-02-22T21:41:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2056,
+      "title": "images",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-06-12T07:47:31Z",
+      "closed_at": "2019-06-12T07:48:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2055,
+      "title": "docs: fix typo",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-06-05T23:01:25Z",
+      "closed_at": "2020-02-22T21:41:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2054,
+      "title": "A client karma-conf key duplicated",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-05-29T09:12:20Z",
+      "closed_at": "2020-02-22T21:41:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2053,
+      "title": "Is this repository active?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-04-10T13:24:02Z",
+      "closed_at": "2020-02-22T21:41:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2052,
+      "title": "Unable to load project using npm start",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-02-22T14:06:10Z",
+      "closed_at": "2020-02-22T21:41:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2050,
+      "title": "angular starter not working",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-12-12T17:55:04Z",
+      "closed_at": "2019-05-26T20:32:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2049,
+      "title": "Angular 7 and ng-library support",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-30T23:54:45Z",
+      "closed_at": "2020-02-22T21:41:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2048,
+      "title": "Angular v6 install issue",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-20T20:01:18Z",
+      "closed_at": "2018-11-21T00:18:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2047,
+      "title": "ear",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-09T10:38:01Z",
+      "closed_at": "2020-02-22T21:41:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2046,
+      "title": "I did this error when I performed npm install why? Thank you",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-10-29T06:55:19Z",
+      "closed_at": "2020-02-22T21:41:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2045,
+      "title": "Oops",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-10-18T14:24:33Z",
+      "closed_at": "2018-10-18T14:24:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2044,
+      "title": "## Modifications to allow overrinding metadata values using \"webpack Environment Options\" comand line arguments.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-16T19:42:39Z",
+      "closed_at": "2020-02-22T21:41:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2043,
+      "title": "Not allowing override metadata values using \"webpack Environment Options\" comand line arguments.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-10-12T00:51:26Z",
+      "closed_at": "2020-02-22T21:41:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2042,
+      "title": "## Modifications to allow overrinding metadata values using \"webpack Environment Options\" comand line arguments.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-11T21:01:49Z",
+      "closed_at": "2018-10-16T19:39:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2041,
+      "title": "Update Karma main deps removing vulnerability warnings. Closes #2040",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-09T19:33:55Z",
+      "closed_at": "2020-02-22T21:41:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2040,
+      "title": "Issue - A lot of npm WARN deprecated",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-10-02T19:22:55Z",
+      "closed_at": "2020-02-22T21:41:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2039,
+      "title": "Cannot redeclare block-scoped variable 'console'.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-09-27T15:32:54Z",
+      "closed_at": "2020-02-22T21:41:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2038,
+      "title": "萨达的",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-09-11T07:49:53Z",
+      "closed_at": "2018-09-11T16:23:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2037,
+      "title": "Fixed Webpack Deprecation Errors.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-09-02T07:16:28Z",
+      "closed_at": "2020-02-22T21:41:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2036,
+      "title": "Disable webpack warnings",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-08-30T13:53:43Z",
+      "closed_at": "2020-02-22T21:41:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2035,
+      "title": "An @ngtools/webpack plugin already exist for this compilation.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-08-27T13:43:12Z",
+      "closed_at": "2020-02-22T21:41:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2034,
+      "title": "Passing parameters during production build.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-08-14T12:46:49Z",
+      "closed_at": "2018-09-14T09:50:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2033,
+      "title": "HMR: Cannot read property 'removeChild' of null",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-08-08T05:10:49Z",
+      "closed_at": "2020-02-22T21:41:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2032,
+      "title": "Add karma-tslint to run watch:test with tslint",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-08-08T00:46:35Z",
+      "closed_at": "2020-02-22T21:41:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2030,
+      "title": "Pointing apiurl to another server for PRODUTION",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-08-01T21:34:13Z",
+      "closed_at": "2020-02-22T21:41:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2029,
+      "title": "Fix file syncing between host and docker container",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-07-25T04:10:17Z",
+      "closed_at": "2020-02-22T21:41:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2028,
+      "title": "Feature/add bundle analyzer",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-07-24T05:20:27Z",
+      "closed_at": "2020-02-22T21:41:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2027,
+      "title": "Fixed docker-compose up",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-07-19T04:40:14Z",
+      "closed_at": "2018-07-20T18:32:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2026,
+      "title": "docker-compose doesn't work",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-19T03:23:00Z",
+      "closed_at": "2018-07-20T18:32:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2025,
+      "title": "some error when 'npm run  build:aot' and use echarts@3.8.5",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-17T23:16:23Z",
+      "closed_at": "2020-02-22T21:41:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2024,
+      "title": "missing && in package.json build command",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-07-16T13:55:20Z",
+      "closed_at": "2018-07-23T10:35:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2023,
+      "title": "Failed on production server.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-15T06:50:27Z",
+      "closed_at": "2018-07-17T05:37:14Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2022,
+      "title": "Compilation error while executing command - npm start",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-14T12:43:17Z",
+      "closed_at": "2020-02-22T21:41:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2021,
+      "title": "Greenkeeper ngc webpack 1.1.3",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-07-10T05:13:47Z",
+      "closed_at": "2018-07-10T12:52:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2020,
+      "title": "HMR throwing error on file save",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-05T19:01:20Z",
+      "closed_at": "2018-07-09T20:50:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2019,
+      "title": "Migration to Angular 6, RxJs 6 and Webpack 4",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-06-23T15:36:22Z",
+      "closed_at": "2018-07-09T20:37:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2018,
+      "title": "g",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-22T05:07:23Z",
+      "closed_at": "2018-06-22T05:07:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2017,
+      "title": "Where do we set custom path for node_modules directory",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-20T18:13:47Z",
+      "closed_at": "2020-02-22T21:41:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2016,
+      "title": "Not working in IE11 even after uncommenting import statements in polyfills.browser.ts",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-14T01:28:39Z",
+      "closed_at": "2020-02-22T21:41:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2015,
+      "title": "Updateing angular to latest ",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-06-05T15:12:22Z",
+      "closed_at": "2018-06-05T17:40:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2014,
+      "title": "SSR Requirements and CheckList",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-05T14:18:21Z",
+      "closed_at": "2020-02-22T21:41:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2013,
+      "title": "angular2 at ZoneDelegate.invoke ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-01T03:17:23Z",
+      "closed_at": "2020-02-22T21:41:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2012,
+      "title": "No Upgrage to NG6  ?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-31T02:33:46Z",
+      "closed_at": "2018-07-09T20:39:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2011,
+      "title": "Docker build once deploy anywhere",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-24T10:44:40Z",
+      "closed_at": "2019-10-30T15:24:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2010,
+      "title": "Unable to start with angular-starter",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-20T16:25:15Z",
+      "closed_at": "2020-02-22T21:41:51Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2009,
+      "title": "Upgrade to Angular 6",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-18T11:43:05Z",
+      "closed_at": "2018-07-09T20:41:38Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2008,
+      "title": "Update README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-05-10T10:22:32Z",
+      "closed_at": "2018-05-15T05:22:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2007,
+      "title": "Updating angular 6 and fixing webpack issues and rxjs issue.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-05-05T11:48:59Z",
+      "closed_at": "2018-05-09T17:14:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2006,
+      "title": "pseudo class :host not working for me",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-04-23T17:17:32Z",
+      "closed_at": "2020-02-22T21:41:51Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2005,
+      "title": "webpack4 issues",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-04-23T00:38:38Z",
+      "closed_at": "2018-07-09T20:47:17Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2004,
+      "title": "Improve production build speed",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-04-18T14:14:08Z",
+      "closed_at": "2018-04-19T06:03:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2003,
+      "title": "Production Build Getting 404 Error When Refresh Page",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-04-10T04:43:42Z",
+      "closed_at": "2018-04-10T06:52:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2002,
+      "title": "chore: Add postcss, less, stylus support",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-04-02T16:23:15Z",
+      "closed_at": "2020-02-22T21:41:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2001,
+      "title": "Some minor improvements for README and package.json",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-04-02T07:43:22Z",
+      "closed_at": "2018-04-02T22:36:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2000,
+      "title": "How to SEO Angular Starter",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-30T18:48:12Z",
+      "closed_at": "2020-02-22T21:42:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1999,
+      "title": "Update to newest",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-22T17:59:54Z",
+      "closed_at": "2018-03-22T18:00:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1998,
+      "title": "m",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-22T17:08:21Z",
+      "closed_at": "2018-03-28T02:32:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1997,
+      "title": "'rimraf' is not recognized as an internal or external command",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-22T04:02:36Z",
+      "closed_at": "2020-02-22T21:42:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1996,
+      "title": "Fix to karma reporter reporting twice amount of executed tests",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-19T16:54:11Z",
+      "closed_at": "2018-03-20T10:44:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1995,
+      "title": "[Upgrade to Webpack4] Shipped with the repo plugin html-elements-plugin need to be upgraded",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-19T14:59:56Z",
+      "closed_at": "2018-05-15T05:22:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1994,
+      "title": "Showing count of test cases double than actually written in code, and showing code coverage summary twice..!!",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-19T12:14:32Z",
+      "closed_at": "2018-03-20T16:10:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1993,
+      "title": "How to use filter condition to get checkbox column",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-18T15:10:50Z",
+      "closed_at": "2018-03-18T16:50:10Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1992,
+      "title": "Switching from Angular 4 to 5 causing \"Uncaught Error: No NgModule metadata found\"",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-15T16:42:16Z",
+      "closed_at": "2018-03-16T11:57:07Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1991,
+      "title": "WebSocket connection to 'ws://localhost:4000/sockjs-node/612/2pdjfv15/websocket' failed: Connection closed before receiving a handshake response",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-15T07:05:45Z",
+      "closed_at": "2018-03-15T14:28:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1990,
+      "title": "npm install complains cannot find module tsickle",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-09T08:22:50Z",
+      "closed_at": "2018-03-15T14:22:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1989,
+      "title": "when use webpack 4 and angular 5 throw error like so",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-07T04:21:12Z",
+      "closed_at": "2018-03-15T14:34:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1988,
+      "title": "Improvements for build process, fix bugs and update documentation",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-06T11:19:52Z",
+      "closed_at": "2018-03-09T16:41:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1987,
+      "title": "error",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-03T04:48:20Z",
+      "closed_at": "2018-03-03T04:50:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1986,
+      "title": "Travis CI build is failing ocassionally",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-03-02T12:56:57Z",
+      "closed_at": "2020-02-22T21:42:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1985,
+      "title": "Attempt to fix sometimes failing Travis CI build",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-02T12:47:43Z",
+      "closed_at": "2018-03-02T12:52:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1984,
+      "title": "Added webdriver-manager update call into .travis.yml in order to fix …",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-01T15:49:47Z",
+      "closed_at": "2018-03-01T16:15:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1983,
+      "title": "Updated comments in the Dockerfile",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-01T15:25:54Z",
+      "closed_at": "2018-03-05T13:45:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1982,
+      "title": "How i change the order of css",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-02-28T21:28:46Z",
+      "closed_at": "2018-03-15T14:30:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1981,
+      "title": "Updated README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-28T11:51:28Z",
+      "closed_at": "2018-02-28T18:02:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1980,
+      "title": "Dockerfile with multi-staged build. Fixes to E2E tests. Fix to Travis CI not able to run protractor",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-27T16:53:38Z",
+      "closed_at": "2018-02-27T22:45:39Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1979,
+      "title": "Dockerfile with multi-staged build. Fixes to E2E tests. Fix to Travis CI not able to run protractor",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-27T12:06:51Z",
+      "closed_at": "2018-02-27T16:47:44Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1978,
+      "title": "Fixes to CI build. npm version upgrades. TSLint errors fixed.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-26T15:19:34Z",
+      "closed_at": "2018-02-26T18:51:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1977,
+      "title": "npm dependency version upgrades and fix to ts compiler error due to s…",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-26T14:46:58Z",
+      "closed_at": "2018-02-26T14:52:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1976,
+      "title": "fix: Bumped openssl version in docker to make image buildable",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-25T19:36:54Z",
+      "closed_at": "2018-02-25T20:03:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1975,
+      "title": "fix: https://github.com/gdi2290/angular-starter/issues/1974",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-25T15:11:07Z",
+      "closed_at": "2018-02-25T18:00:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1974,
+      "title": "npm run server broken since angular 5",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-02-25T14:36:06Z",
+      "closed_at": "2018-02-25T18:00:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1973,
+      "title": "[Feature] 💥 Upgrade to webpack 4 🎉👍",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-02-25T12:57:57Z",
+      "closed_at": "2018-07-09T20:48:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1972,
+      "title": "$$_lazy_route_resource lazy recursive",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-02-23T11:43:56Z",
+      "closed_at": "2020-02-22T21:42:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1971,
+      "title": "@ngtools upgrade breaks everything, webpack: Failed to compile",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-02-23T11:36:59Z",
+      "closed_at": "2020-02-22T21:42:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1970,
+      "title": "Server does not start (searches for node_modules in `src/`) on master branch",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-02-22T17:58:33Z",
+      "closed_at": "2018-03-21T12:33:34Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "PatrickJS",
+      "contributions": 1275
+    },
+    {
+      "login": "katallaxie",
+      "contributions": 53
+    },
+    {
+      "login": "greenkeeperio-bot",
+      "contributions": 43
+    },
+    {
+      "login": "almothafar",
+      "contributions": 17
+    },
+    {
+      "login": "SekibOmazic",
+      "contributions": 16
+    },
+    {
+      "login": "shlomiassaf",
+      "contributions": 14
+    },
+    {
+      "login": "Spittal",
+      "contributions": 11
+    },
+    {
+      "login": "dotcs",
+      "contributions": 8
+    },
+    {
+      "login": "jimthedev",
+      "contributions": 8
+    },
+    {
+      "login": "vsfedorenko",
+      "contributions": 7
+    },
+    {
+      "login": "chriscurnow",
+      "contributions": 6
+    },
+    {
+      "login": "samvloeberghs",
+      "contributions": 6
+    },
+    {
+      "login": "Hendrixer",
+      "contributions": 6
+    },
+    {
+      "login": "kamil-kielczewski",
+      "contributions": 5
+    },
+    {
+      "login": "colinskow",
+      "contributions": 5
+    },
+    {
+      "login": "asgerjensen",
+      "contributions": 4
+    },
+    {
+      "login": "DanielKucal",
+      "contributions": 4
+    },
+    {
+      "login": "jhuntoo",
+      "contributions": 4
+    },
+    {
+      "login": "joshwiens",
+      "contributions": 4
+    },
+    {
+      "login": "elhigu",
+      "contributions": 4
+    },
+    {
+      "login": "tsukhu",
+      "contributions": 4
+    },
+    {
+      "login": "lanovoy",
+      "contributions": 4
+    },
+    {
+      "login": "valorkin",
+      "contributions": 4
+    },
+    {
+      "login": "opporancisis",
+      "contributions": 3
+    },
+    {
+      "login": "tamascsaba",
+      "contributions": 3
+    },
+    {
+      "login": "StefH",
+      "contributions": 3
+    },
+    {
+      "login": "ocombe",
+      "contributions": 3
+    },
+    {
+      "login": "ktong",
+      "contributions": 3
+    },
+    {
+      "login": "Foxandxss",
+      "contributions": 3
+    },
+    {
+      "login": "janrubio",
+      "contributions": 3
+    },
+    {
+      "login": "gilhanan",
+      "contributions": 3
+    },
+    {
+      "login": "dherges",
+      "contributions": 3
+    },
+    {
+      "login": "NehrDani",
+      "contributions": 3
+    },
+    {
+      "login": "abdulhaq-e",
+      "contributions": 3
+    },
+    {
+      "login": "acdcjunior",
+      "contributions": 2
+    },
+    {
+      "login": "adams",
+      "contributions": 2
+    },
+    {
+      "login": "NathanWalker",
+      "contributions": 2
+    },
+    {
+      "login": "RaphaelYan",
+      "contributions": 2
+    },
+    {
+      "login": "un33k",
+      "contributions": 2
+    },
+    {
+      "login": "VivekWisdom",
+      "contributions": 2
+    },
+    {
+      "login": "vladotesanovic",
+      "contributions": 2
+    },
+    {
+      "login": "admosity",
+      "contributions": 2
+    },
+    {
+      "login": "harmjanluth",
+      "contributions": 2
+    },
+    {
+      "login": "kulshekhar",
+      "contributions": 2
+    },
+    {
+      "login": "patricknazar",
+      "contributions": 2
+    },
+    {
+      "login": "vivainio",
+      "contributions": 2
+    },
+    {
+      "login": "tplk",
+      "contributions": 2
+    },
+    {
+      "login": "mgechev",
+      "contributions": 2
+    },
+    {
+      "login": "likerRr",
+      "contributions": 2
+    },
+    {
+      "login": "Andrey-Pavlov",
+      "contributions": 2
+    },
+    {
+      "login": "carlosliu",
+      "contributions": 2
+    },
+    {
+      "login": "0cv",
+      "contributions": 2
+    },
+    {
+      "login": "bjorkegeek",
+      "contributions": 2
+    },
+    {
+      "login": "dweitz43",
+      "contributions": 2
+    },
+    {
+      "login": "MatthewTrout",
+      "contributions": 2
+    },
+    {
+      "login": "mattdistefano",
+      "contributions": 2
+    },
+    {
+      "login": "seiyria",
+      "contributions": 2
+    },
+    {
+      "login": "kennyt",
+      "contributions": 2
+    },
+    {
+      "login": "ebeal",
+      "contributions": 2
+    },
+    {
+      "login": "cebor",
+      "contributions": 2
+    },
+    {
+      "login": "jamesthurley",
+      "contributions": 2
+    },
+    {
+      "login": "jiverson",
+      "contributions": 2
+    },
+    {
+      "login": "robrich",
+      "contributions": 1
+    },
+    {
+      "login": "rjmreis",
+      "contributions": 1
+    },
+    {
+      "login": "rafaelss95",
+      "contributions": 1
+    },
+    {
+      "login": "rwillmer",
+      "contributions": 1
+    },
+    {
+      "login": "Pyro979",
+      "contributions": 1
+    },
+    {
+      "login": "kondi",
+      "contributions": 1
+    },
+    {
+      "login": "peteralbert",
+      "contributions": 1
+    },
+    {
+      "login": "UnderNotic",
+      "contributions": 1
+    },
+    {
+      "login": "theRemix",
+      "contributions": 1
+    },
+    {
+      "login": "Freak613",
+      "contributions": 1
+    },
+    {
+      "login": "Blackbaud-PaulCrowder",
+      "contributions": 1
+    },
+    {
+      "login": "orizens",
+      "contributions": 1
+    },
+    {
+      "login": "olegskl",
+      "contributions": 1
+    },
+    {
+      "login": "nikhilsarvaiye",
+      "contributions": 1
+    },
+    {
+      "login": "nchutchind",
+      "contributions": 1
+    },
+    {
+      "login": "crankeye",
+      "contributions": 1
+    },
+    {
+      "login": "mmrath",
+      "contributions": 1
+    },
+    {
+      "login": "mikechamberlain",
+      "contributions": 1
+    },
+    {
+      "login": "MehulATL",
+      "contributions": 1
+    },
+    {
+      "login": "mzellho",
+      "contributions": 1
+    },
+    {
+      "login": "mlix11",
+      "contributions": 1
+    },
+    {
+      "login": "m00s",
+      "contributions": 1
+    },
+    {
+      "login": "deleonio",
+      "contributions": 1
+    },
+    {
+      "login": "Hotell",
+      "contributions": 1
+    },
+    {
+      "login": "mchapman",
+      "contributions": 1
+    },
+    {
+      "login": "markau",
+      "contributions": 1
+    },
+    {
+      "login": "Lemmy4555",
+      "contributions": 1
+    },
+    {
+      "login": "denissb",
+      "contributions": 1
+    },
+    {
+      "login": "pranali27-web",
+      "contributions": 1
+    },
+    {
+      "login": "leonardlin",
+      "contributions": 1
+    },
+    {
+      "login": "isaacplmann",
+      "contributions": 1
+    },
+    {
+      "login": "gruber76",
+      "contributions": 1
+    },
+    {
+      "login": "dietergoetelen",
+      "contributions": 1
+    },
+    {
+      "login": "danny00747",
+      "contributions": 1
+    },
+    {
+      "login": "avoyage",
+      "contributions": 1
+    },
+    {
+      "login": "AmirAliSobhGol",
+      "contributions": 1
+    },
+    {
+      "login": "devoto13",
+      "contributions": 1
+    },
+    {
+      "login": "somethiiing",
+      "contributions": 1
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v5.2.0",
+      "published_at": "2016-12-27T12:05:55Z"
+    },
+    {
+      "tag": "v5.1.1",
+      "published_at": "2016-10-25T17:59:15Z"
+    },
+    {
+      "tag": "v5.0.5",
+      "published_at": "2016-09-03T07:28:55Z"
+    }
+  ],
+  "collected_at": "2026-11-23T17:02:55.078437Z"
+}
