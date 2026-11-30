@@ -1,0 +1,1596 @@
+{
+  "full_name": "Mortennn/Dozer",
+  "owner": "Mortennn",
+  "name": "Dozer",
+  "url": "https://github.com/Mortennn/Dozer",
+  "description": "Hide menu bar icons on macOS",
+  "primary_language": "Swift",
+  "topics": [
+    "macos",
+    "minimalistic",
+    "statusbar",
+    "utility"
+  ],
+  "license_spdx": "MPL-2.0",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 8717,
+  "forks": 313,
+  "open_issues": 102,
+  "created_at": "2018-09-30T11:37:51Z",
+  "pushed_at": "2023-11-30T13:45:27Z",
+  "updated_at": "2026-11-29T12:14:35Z",
+  "commits": [
+    {
+      "sha": "b0540378c01690ce566058b67bc7dc7e01efa4e6",
+      "author_login": "Mortennn",
+      "authored_at": "2022-11-01T15:08:10Z",
+      "message": "Merge pull request #163 from MrSalta/demo-gif-fix"
+    },
+    {
+      "sha": "3555d078841a768970664395184a9252f9149b65",
+      "author_login": null,
+      "authored_at": "2021-10-27T16:49:47Z",
+      "message": "Update demo gif to pause at last step per #159"
+    },
+    {
+      "sha": "3bc9a80dc63bb0f68b3f5259cbfe1dcf587c33d9",
+      "author_login": "Mortennn",
+      "authored_at": "2021-05-23T17:12:17Z",
+      "message": "Merge pull request #154 from aonez/master"
+    },
+    {
+      "sha": "d438876dfdcfc18e84ff6d1b3efcdcb7235a58d6",
+      "author_login": "aonez",
+      "authored_at": "2021-04-27T11:22:34Z",
+      "message": "Using sindresorhus/Preferences v2.2.1"
+    },
+    {
+      "sha": "dcebdcd1751f2025b92e65bdb7ace45d05574aa6",
+      "author_login": "aonez",
+      "authored_at": "2021-04-27T11:14:34Z",
+      "message": "Updated Carthage dependencies"
+    },
+    {
+      "sha": "045be9462adc429550ce47167e717b19587da35e",
+      "author_login": "aonez",
+      "authored_at": "2021-04-27T11:12:33Z",
+      "message": "Fixed \"Hide menu icons at launch\" on Big Sur"
+    },
+    {
+      "sha": "2124c8188260bc03ccb2686b05b503c094d62907",
+      "author_login": "aonez",
+      "authored_at": "2021-04-27T11:07:43Z",
+      "message": "Auto-layout Dozer window to fit wider version"
+    },
+    {
+      "sha": "e08e11a5643a6a7bdb3d9b7a01502c9fc3fff4e7",
+      "author_login": "aonez",
+      "authored_at": "2021-04-24T12:55:37Z",
+      "message": "Merge pull request #1 from Mortennn/master"
+    },
+    {
+      "sha": "a96babead28a69f1d77006f3448926659ef2f7db",
+      "author_login": "Mortennn",
+      "authored_at": "2021-01-27T15:51:52Z",
+      "message": "Merge pull request #144 from Trisky/patch-1"
+    },
+    {
+      "sha": "5887c041849a9459bc9f02d63ce167da0c2c0c4a",
+      "author_login": "Trisky",
+      "authored_at": "2020-12-28T15:31:49Z",
+      "message": "Updated readme.md"
+    },
+    {
+      "sha": "1c85fdedad2e97f4ba49a3c5a195b3efeb44ca09",
+      "author_login": "Trisky",
+      "authored_at": "2020-12-07T22:08:44Z",
+      "message": "brew cask is deprecated"
+    },
+    {
+      "sha": "6df194a4673556a2781050cfb006887bfa2ac972",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-13T09:15:25Z",
+      "message": "remove GIF until redone"
+    },
+    {
+      "sha": "a5241661465a386ffb1b76d804baeb0dda004924",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-12T15:54:40Z",
+      "message": "Merge branch 'gingerbeardman-opt-click'"
+    },
+    {
+      "sha": "3b276ddebc3a1457354a5b8873c5e998540d9607",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-10T14:46:19Z",
+      "message": "Introduce interaction timer on opt click functions"
+    },
+    {
+      "sha": "03fbc6b9126a5e61adbd5cb2600a6aac8ba07243",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T19:25:03Z",
+      "message": "rewrite `toggleDockIcon()`"
+    },
+    {
+      "sha": "78eafac6bb6533b55a378a5c62fdbc7bbf8f31f7",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T19:20:50Z",
+      "message": "fix preferences window"
+    },
+    {
+      "sha": "a73432425bf8af4bc2a6a6ed3024a03f33b8e82c",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T19:14:49Z",
+      "message": "Merge branch 'develop'"
+    },
+    {
+      "sha": "b13cdc352db4eae5f762cedea69606ce1f72238a",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T19:13:54Z",
+      "message": "update brewfile.lock.json dependencies"
+    },
+    {
+      "sha": "a102f1162571acd870b43ad8223a0cbae9de1a8c",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T19:13:39Z",
+      "message": "fix General.xib"
+    },
+    {
+      "sha": "4973a2d8f9c94b54e031a70f84778afd60bde382",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T18:54:24Z",
+      "message": "Merge pull request #121 from gingerbeardman/IconAndMenu"
+    },
+    {
+      "sha": "5408413aeb383b8f1917fe5c7c1927f71a97decd",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T18:52:56Z",
+      "message": "Merge branch 'IconAndMenu' of https://github.com/gingerbeardman/Dozer into develop"
+    },
+    {
+      "sha": "52f53a3f1e79aa89d60cd3f5f60b2345e5112669",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T18:51:55Z",
+      "message": "Merge branch 'master' into IconAndMenu"
+    },
+    {
+      "sha": "a2f4a32622d6258268d0b7333786e1f4213b5fcc",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-09T16:24:47Z",
+      "message": "Don't hard code bundle identifier"
+    },
+    {
+      "sha": "8d95f525cb473f08bd5931c3893ec6d229e07abd",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-09T15:57:41Z",
+      "message": "removed uneccesary NSApp.hide(self)"
+    },
+    {
+      "sha": "dbc0ba7773f624c91516001264bda945fe7421ed",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-09T14:04:07Z",
+      "message": "Remove stray timer"
+    },
+    {
+      "sha": "1c8e5a5dd04dd9b1fb02581d1e28200ef5a21753",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-09T14:02:05Z",
+      "message": "Be nice and refocus previous app"
+    },
+    {
+      "sha": "c7bc4aac23ff8cc0d213dbfa52bb143bd6f312d3",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-09T12:16:35Z",
+      "message": "Cmd+Q to quit, Cmd+U to update"
+    },
+    {
+      "sha": "9b8c9009349c5a0fba04b7735600cf7067f45de7",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T10:27:46Z",
+      "message": "Merge branch 'master' of github.com:Mortennn/Dozer"
+    },
+    {
+      "sha": "01890bd425c84c5d481b750f17d122b23488f218",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-09T10:18:34Z",
+      "message": "Merge pull request #122 from gingerbeardman/readme"
+    },
+    {
+      "sha": "b7d56bf71f73057688a43dfc6ac540164bd7e241",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-06T12:43:00Z",
+      "message": "slight reorg of hide and show"
+    },
+    {
+      "sha": "e4aad758abd6af790b859245fbd496c8bb5fc5e4",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-05T16:19:03Z",
+      "message": "\"full width of screen\" rather than \"full screen width\""
+    },
+    {
+      "sha": "be375087eefa864b95de4cab693d8f98f8fcee20",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-05T11:51:06Z",
+      "message": "Change descriptive text and tweak prefs UI a little more"
+    },
+    {
+      "sha": "513118525f63e840b9e71968daacd7254cec03e0",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-05T11:39:30Z",
+      "message": "set dock hidden initially"
+    },
+    {
+      "sha": "2b493026348800c96195faba312f8ac849c7a5c5",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-05T11:35:28Z",
+      "message": "Update Dozer/DozerIcons.swift"
+    },
+    {
+      "sha": "49132bc4a2f7680ba499dd84cd02325811e49073",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-04T20:05:01Z",
+      "message": "Merge branch 'build-for-universal' into develop"
+    },
+    {
+      "sha": "ed10fcb7f5255705f28a0f03cbd9922359a997f0",
+      "author_login": "Mortennn",
+      "authored_at": "2020-07-04T19:56:25Z",
+      "message": "update depedencies"
+    },
+    {
+      "sha": "4fd457fdefca074bf2dc3c1bb428cde5fd3d59eb",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T17:06:59Z",
+      "message": "extend comment"
+    },
+    {
+      "sha": "9bbf653ef1584e8adb6ee3aa0c929597dbab1a39",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T11:37:41Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "3c7bfec78edb54d058d0c991946ee23aa08b05d4",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T11:36:54Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "6ded56eb5dc75f00f46a7dcfa66cf0eafddd4367",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T11:36:14Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "aedd6ffe96dd09843f03afaeaec1726ddbeb2a9b",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T10:55:36Z",
+      "message": "typo"
+    },
+    {
+      "sha": "4395c31a1640eb989775c8f8cfa083a2c756f98b",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T10:49:21Z",
+      "message": "another UI tweaks"
+    },
+    {
+      "sha": "c534d69165e72c2093e1784d2456672a7622496b",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T10:47:12Z",
+      "message": "prefs UI tweaks"
+    },
+    {
+      "sha": "163f02aebea3339c100eecf2ef327f493a347e26",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T10:39:13Z",
+      "message": "fix issue with timer not resetting on option-click"
+    },
+    {
+      "sha": "19fc8ce2a49551e1047b3128e8c8b00d8a63dc39",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T10:38:49Z",
+      "message": "change \"status bar\" references to \"menu bar\""
+    },
+    {
+      "sha": "9b84b474e7dd7ac70fbf57241c4db46183583e4b",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T10:20:45Z",
+      "message": "user preference for showIconAndMenu"
+    },
+    {
+      "sha": "5fff6a9b8d58d8cb2a9076e1dc335459afd95e39",
+      "author_login": "gingerbeardman",
+      "authored_at": "2020-07-04T09:46:16Z",
+      "message": "Add support for showing Dock Icon and Menu"
+    },
+    {
+      "sha": "4d520b47868a6fd9f219f7f918ba1830f73920db",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-07T11:49:18Z",
+      "message": "Merge branch 'master' into develop"
+    },
+    {
+      "sha": "af751b7f962ab09c9602ba0e7bf983567f4d4eb8",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-07T09:30:02Z",
+      "message": "properly align shortcutfield to textfield in GUI"
+    },
+    {
+      "sha": "ea07220328fb0ea367ede32c17089bfa037bffe9",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T19:18:56Z",
+      "message": "fix wrong descriptions in preferences"
+    },
+    {
+      "sha": "93aa2550baf1a8fc74806454ca7a57ba6eba0aad",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T18:32:05Z",
+      "message": "Merge branch 'deintegrate-Crashlytics'"
+    },
+    {
+      "sha": "9705af61301c90b4d91928a957378d9d30c8b295",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T18:23:56Z",
+      "message": "bump build `29`->`30`"
+    },
+    {
+      "sha": "5a42a10f5c2688197a21928820adb38a55d00a9e",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T18:23:12Z",
+      "message": "avoid updating Homebrew version in Brewfile.lock.json on every `make build`"
+    },
+    {
+      "sha": "3747b5e57473c0093667e95e70aef169e5f23d84",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T17:24:00Z",
+      "message": "rename 'Change Log' -> 'Changelog"
+    },
+    {
+      "sha": "d991caf3f2ee089a1ab33fa60c03b90d4d59f480",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T16:45:09Z",
+      "message": "Merge branch 'develop'"
+    },
+    {
+      "sha": "477a4d3a472505ca01da65d722c071cb7fdd1637",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T16:42:36Z",
+      "message": "update changelog to include 'Resize icons and padding capability added #101. @blakedgordon'"
+    },
+    {
+      "sha": "2d2b430a258f23edba2b8dd6849c48f7a44a0456",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T16:38:43Z",
+      "message": "increment version 4.1.0 -> 4.2.0"
+    },
+    {
+      "sha": "d6e8741baaffb8a2662d886d050651989627c906",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T16:34:02Z",
+      "message": "update copyright '2019' -> '2020'"
+    },
+    {
+      "sha": "c1b794c59fb5ba098c741a710001968628228213",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T16:30:06Z",
+      "message": "fix incorrect values in preferences for popup-buttons"
+    },
+    {
+      "sha": "8bb7d6702eb4e2e781aa0fdb38fc7edc6f9dee7a",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T15:48:26Z",
+      "message": "fix linting"
+    },
+    {
+      "sha": "79d764ec0781580869286123de70b7f6f55e9b7a",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T15:44:05Z",
+      "message": "Merge branch 'blakedgordon-resize-icon' into develop"
+    },
+    {
+      "sha": "7b1f0d0f97aff25d3d56db32bc18c529d761a1c4",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T15:43:31Z",
+      "message": "merge 'Resize icons and padding capability added #101'"
+    },
+    {
+      "sha": "618d120b83a99503db50f701516dc0cb64b91864",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T12:38:39Z",
+      "message": "Merge branch 'resize-icon' of https://github.com/blakedgordon/Dozer into blakedgordon-resize-icon"
+    },
+    {
+      "sha": "69a7e436538c2c8f4249e919078ba51787dd6edf",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T12:05:29Z",
+      "message": "update changelog to include 'Fix both dozer icons from being hidden #105. @blakedgordon'"
+    },
+    {
+      "sha": "fa10e2ad52027f0d7c1d1a145b107c8e27ce7497",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T12:03:04Z",
+      "message": "Merge branch 'develop'"
+    },
+    {
+      "sha": "37cecc8a1a5e4811efa96ee3f5d17490787ecff2",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T11:50:03Z",
+      "message": "Merge branch 'bug/toggle-single-icon' of https://github.com/blakedgordon/Dozer into develop"
+    },
+    {
+      "sha": "130218761049dbdbaa7d356cb621f95bbb59ecb6",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T11:48:29Z",
+      "message": "update changelog to include pull request #104"
+    },
+    {
+      "sha": "72e77453ddddc5b6bcc6f399e264c3aec0aa5fa7",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T11:45:03Z",
+      "message": "fix syntax issue"
+    },
+    {
+      "sha": "36bc7d121d0623a6e3e09c0a495989b472472cad",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T11:43:53Z",
+      "message": "add Brewfile.lock.json"
+    },
+    {
+      "sha": "59f365d8e6dc630f7df7458d1c0780c16aab5a0c",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T11:37:31Z",
+      "message": "Merge branch 'feature/variable_seconds' of https://github.com/blakedgordon/Dozer"
+    },
+    {
+      "sha": "0053d3d52f9ed393a9e8ccd109fe384668b37fce",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-06T11:02:39Z",
+      "message": "deintegrated-crashlytics"
+    },
+    {
+      "sha": "9b2417ffc948d7dd8e6faae1f83c2cf3bd8a01b9",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-05T20:12:03Z",
+      "message": "fix lint"
+    },
+    {
+      "sha": "58521df35314eca776371ab51b86000d846558b9",
+      "author_login": "Mortennn",
+      "authored_at": "2020-04-05T19:59:21Z",
+      "message": "update dependecies"
+    },
+    {
+      "sha": "3f63d917148ba5b182a37a87e6101e6850554bb4",
+      "author_login": "blakedgordon",
+      "authored_at": "2020-03-26T20:14:56Z",
+      "message": "Fix both dozer icons from being hidden"
+    },
+    {
+      "sha": "2ae3125a385e60978079fcdff93a1c74c9489882",
+      "author_login": "blakedgordon",
+      "authored_at": "2020-03-25T21:04:43Z",
+      "message": "Configure amount of seconds to hide the icons after"
+    },
+    {
+      "sha": "72715fa55b2619162fcf7cef8173c94299754a27",
+      "author_login": "blakedgordon",
+      "authored_at": "2020-03-25T20:33:41Z",
+      "message": "Change get-only var to computed property"
+    },
+    {
+      "sha": "8fa283c62da0e9ba7d57995fe7ff18bac85b23b7",
+      "author_login": "blakedgordon",
+      "authored_at": "2020-03-25T19:32:50Z",
+      "message": "Setting to adjust padding of Dozer icons"
+    },
+    {
+      "sha": "8758a5d92cfb7a7f3dd76da3b904018e1081934e",
+      "author_login": "blakedgordon",
+      "authored_at": "2020-03-22T22:49:09Z",
+      "message": "Resize icons capability added"
+    },
+    {
+      "sha": "1875f2265c5387db38dd0a7c01e7058ad5553100",
+      "author_login": "Mortennn",
+      "authored_at": "2019-11-06T19:19:24Z",
+      "message": "update changelog"
+    },
+    {
+      "sha": "dcad40a67d66e3c81e440afd34d2b5d966bcb4ee",
+      "author_login": "Mortennn",
+      "authored_at": "2019-11-06T19:12:51Z",
+      "message": "update version"
+    },
+    {
+      "sha": "651c4b573da44aeaf799fb5466f66e8f92ba1c0b",
+      "author_login": "Mortennn",
+      "authored_at": "2019-10-24T11:22:25Z",
+      "message": "Merge pull request #78 from aonez/master"
+    },
+    {
+      "sha": "b23bc740942151146b893d1d18ea0ccb07502549",
+      "author_login": "aonez",
+      "authored_at": "2019-10-21T08:14:40Z",
+      "message": "Hide icons at launch"
+    },
+    {
+      "sha": "8a3b0305b69dba9b16e944e7fe90e2f4565f3458",
+      "author_login": "aonez",
+      "authored_at": "2019-09-30T14:16:22Z",
+      "message": "Only call isUserInteractingWithStatusBar if needed"
+    },
+    {
+      "sha": "67dabd3b12581af4d193a631acaf222deaa9e1f0",
+      "author_login": "Mortennn",
+      "authored_at": "2019-09-24T19:03:53Z",
+      "message": "update README"
+    },
+    {
+      "sha": "b2e38d747010760bd7d8cb3dc91d75344d0a3cef",
+      "author_login": "Mortennn",
+      "authored_at": "2019-09-24T18:58:02Z",
+      "message": "update README"
+    },
+    {
+      "sha": "66ac054d2aa583c6e10839762558688f96c4e754",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-20T11:42:30Z",
+      "message": "fix EdDSA signature"
+    },
+    {
+      "sha": "bdac7b6e9a9bc6ca70ce6474b32ae534003e077b",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-20T11:32:22Z",
+      "message": "bump version 4"
+    },
+    {
+      "sha": "d81c6d1d17658d75c55419b9d58ccbbe50d87f3b",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-18T19:37:43Z",
+      "message": "bump version number"
+    },
+    {
+      "sha": "93d9f4a76ab51253df4688cad868ec4381657d54",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-18T19:16:34Z",
+      "message": "fix `make release`"
+    },
+    {
+      "sha": "fee6d2ca9495144895dad339dc417579e3a7c395",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-18T19:06:51Z",
+      "message": "fix reset auto-hide delay when toggling `remove`-icon"
+    },
+    {
+      "sha": "65755b9ca2d318b65214093488d41502b21cffc1",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-18T18:47:59Z",
+      "message": "fix auto-hide not working if Dozer preferences window are close to status bar"
+    },
+    {
+      "sha": "764ecc7e511ec2ba99be7a0deb4bc3c73de0557a",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-18T18:34:57Z",
+      "message": "Increment build number"
+    },
+    {
+      "sha": "2aa5decf6b26bf6b924372914f9606608fafb2a3",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-11T11:55:13Z",
+      "message": "update CHANGELOG"
+    },
+    {
+      "sha": "e803df2a7c404c71ed35a46adf987d4ece1a017f",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-11T11:55:02Z",
+      "message": "bump version"
+    },
+    {
+      "sha": "843d34b9aa7771cac179c6adbd64b0628535ef92",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-11T11:31:49Z",
+      "message": "bump version"
+    },
+    {
+      "sha": "a8e6f6a9cc17ad39e4f5ccc8c2a462093bd7a8ca",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-11T11:11:34Z",
+      "message": "fix Crashlytics"
+    },
+    {
+      "sha": "88cbc6ed2565172d8165c940c7a8286b284bf43a",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-11T09:59:40Z",
+      "message": "fix `Makefile`"
+    },
+    {
+      "sha": "348c4a6a2650e14441816e6eee6be21af426ce5a",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-07T10:37:42Z",
+      "message": "fix auto-hide delay not being reset when interacting with status bar"
+    },
+    {
+      "sha": "8fe5d6bb77f8d73b54ff0dd2cc0899fb5468b7a9",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-07T10:15:46Z",
+      "message": "remove code related to `detect-dragging`-branch"
+    },
+    {
+      "sha": "8326ec6c4b0df6a1c8cd8b1ab487597c3d3edb2b",
+      "author_login": "Mortennn",
+      "authored_at": "2019-08-07T10:06:33Z",
+      "message": "fix show hidden icons on dragging"
+    }
+  ],
+  "issues": [
+    {
+      "number": 212,
+      "title": "Fix menu bar hiding on macOS 27",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-09-28T08:47:44Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 211,
+      "title": "Dozer using 484MB of memory",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-08-21T13:13:56Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 210,
+      "title": "Is Dozer still maintained? I'd love to help (Apple Silicon support is stuck)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-07-10T16:00:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 209,
+      "title": "Native Apple Silicon: migrate Carthage → Swift Package Manager, ship a universal binary",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-06-30T16:53:20Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 208,
+      "title": "Broken on macOS 27",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-06-09T01:35:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 207,
+      "title": "Claude/fix actor initializer eutkf",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-05-20T23:00:29Z",
+      "closed_at": "2026-05-20T23:00:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 206,
+      "title": "Add Apple Silicon (arm64) support",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-05-19T06:31:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 205,
+      "title": "202605 Refactor Dozer for Apple Silicon builds",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-05-14T10:21:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 204,
+      "title": "Migrate from Carthage to Swift Package Manager",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-05-05T14:58:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 203,
+      "title": "macOS Compatibility Alert: Native Apple Silicon Support Required",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-04-25T23:42:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 202,
+      "title": "Dozer crash on macOS26",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-03-26T13:56:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 198,
+      "title": "dozer homebrew formulae disabled upstream, why?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-07T09:46:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 196,
+      "title": "Feature proposal: ability to select auto-hide timing",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-10-18T15:23:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 195,
+      "title": "Why two dots?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-09-14T17:23:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 194,
+      "title": "Shuffle icons",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-22T10:03:49Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 193,
+      "title": "Crash on macOS 14.4.1 (Dozer 29)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-05-09T09:02:15Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 192,
+      "title": "Incompatibility with ibar",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-04-09T15:11:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 191,
+      "title": "3.（可选）“删除”图标及其左侧的所有内容将通过按住选项单击任何推土机图标来隐藏/显示，这个操作怎么撤销？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-04-02T01:14:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 190,
+      "title": "Sonoma",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-11-30T13:45:27Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 189,
+      "title": "Dozer continuously crashing on Sonoma 14.1",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-11-06T11:35:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 188,
+      "title": "Does not compile on Sonoma with M2",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-11-04T02:09:27Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 187,
+      "title": "add show icons in bar like feature that is available in bartender",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-09-28T15:57:03Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 186,
+      "title": "Running Dozer on Sonoma (macOS 14.0)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-09-20T08:56:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 185,
+      "title": "Is there a way to hide the second circle?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-23T13:01:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 184,
+      "title": "Can not show all icons with MacBook with notch",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-16T06:52:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 183,
+      "title": "Restart required after Screen locks - MacOS 14.0 Beta (23A5286i)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-07-15T19:49:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 182,
+      "title": "Dozer for Chrome Request",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-06-13T00:27:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 181,
+      "title": "Hide icons between tags?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-06-11T04:59:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 180,
+      "title": "Dozer disappears after enabling Center Stage",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-06-08T13:25:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 179,
+      "title": "Loom and Dozer",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-04-10T15:07:29Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 178,
+      "title": "New release for Homebrew?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-12-20T07:25:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 177,
+      "title": "Auto Show/ Hide Icons on Hover",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-11-16T04:35:52Z",
+      "closed_at": "2024-05-09T23:01:51Z",
+      "first_response_at": null
+    },
+    {
+      "number": 176,
+      "title": "Doesn't work",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-11-14T02:44:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 175,
+      "title": "I want to show the date",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-16T10:14:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 174,
+      "title": "Dozer hides full date and time information",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-06-25T09:02:55Z",
+      "closed_at": "2022-06-26T09:25:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 173,
+      "title": "short and long clock display",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-05-19T05:07:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 172,
+      "title": "edit menu bar layout in preferences",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-04-14T02:32:20Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 171,
+      "title": "你好,又什么办法能调整菜单栏那些小图标之间的间距么 Hello, is there any way to adjust the spacing between those small icons in the menu bar?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-02-20T11:55:22Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 170,
+      "title": "Is this project dead?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-01-06T18:37:34Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 169,
+      "title": "Icon spacing changes when toggling on Monterey",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-30T07:00:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 168,
+      "title": "Support new Macbook Pros with a camera notch",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-17T21:58:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 167,
+      "title": "Show Notifications in Dozer",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-15T19:43:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 166,
+      "title": "4.2.0 Launch roadmap?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-14T18:20:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 165,
+      "title": "Separate icon bar below menu bar for the Notchbooks",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-05T07:48:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 164,
+      "title": "Forgot hotkey to show Dozer again when -nohide is enabled?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-01T18:42:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 163,
+      "title": "Fixes #159 - Updates demo.gif to pause on last step before replaying",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-10-27T17:05:39Z",
+      "closed_at": "2022-11-01T15:08:10Z",
+      "first_response_at": null
+    },
+    {
+      "number": 162,
+      "title": "No Native M1 Compile ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-10-05T20:32:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 161,
+      "title": "Confused why there are 2 icons",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-08-05T20:35:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 160,
+      "title": "How to edit preferences",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-25T15:38:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 159,
+      "title": "The demo gif should freeze on the last frame for a few seconds",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-06-18T08:49:36Z",
+      "closed_at": "2022-11-01T15:08:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 158,
+      "title": "Show hidden icons when mouseover?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-06-15T09:59:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 157,
+      "title": "Temporarily remove application menu",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-05-25T09:57:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 156,
+      "title": "Narrow gap between menu bar icons in Bug Sur?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-05-07T23:32:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 155,
+      "title": "End Screen Recording Icon Gets Hidden",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-04-29T19:54:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 154,
+      "title": "Apple Silicon + Hide menu icons at launch Big Sur fix",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-04-27T11:29:37Z",
+      "closed_at": "2021-05-23T17:12:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 153,
+      "title": "Build for Apple Silicon",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-02-08T23:37:13Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 152,
+      "title": "Icons incorrectly not showing when status bar icons are hidden when setting is off in Big Sur 11.2",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-02-06T01:30:34Z",
+      "closed_at": "2021-02-15T06:47:33Z",
+      "first_response_at": null
+    },
+    {
+      "number": 151,
+      "title": "Suggestion: change 10s to 30s or 60s (or detect menus open)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-02-03T20:33:03Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 150,
+      "title": "Dozer icons are misplaced on out-of-focus second screen ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-02-03T15:32:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 149,
+      "title": "updated brew install command to reflect --cask",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-01-27T10:40:14Z",
+      "closed_at": "2021-01-27T15:55:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 148,
+      "title": "update install command to use brew install --cask",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-01-22T12:48:10Z",
+      "closed_at": "2021-01-27T15:55:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 147,
+      "title": "Update README to suggest new brew cask syntax",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-01-14T20:18:09Z",
+      "closed_at": "2021-01-27T15:55:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 146,
+      "title": "[FR] single dot as separator/toggle button.",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-01-04T15:09:29Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 145,
+      "title": "request: is it possible to show icons temporarily if an app is active?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-12-23T04:06:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 144,
+      "title": "brew cask is deprecated",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-12-07T22:09:36Z",
+      "closed_at": "2021-01-27T15:51:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 143,
+      "title": "Don't see 3 Dozer icons in macOS BIG SUR",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-12-03T02:38:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 142,
+      "title": "Dozer quits occasionally after sleeping laptop",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-11-25T00:26:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 141,
+      "title": "Add areas",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-11-18T23:26:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 140,
+      "title": "After restart, several icons that were to be on the right side are always hidden (bug)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-11-18T16:56:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 139,
+      "title": "How to open preferences when your First dozer icon is hidden",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-11-01T12:13:57Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 138,
+      "title": "Personalize the Dots",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-10-31T16:42:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 137,
+      "title": "Zoom menu bar returns to the hidden area on relaunch",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-26T11:39:57Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 136,
+      "title": "Suggestion: make menu bar icons more understandable",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-25T21:29:26Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 135,
+      "title": "Update icon for macOS Big Sur?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-19T23:56:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 134,
+      "title": "Big Sur compatibility",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-08T15:53:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 133,
+      "title": "Feature Request - Add autohide option when click anywhere else than menubar icons area. ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-06T21:29:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 132,
+      "title": "Bug reports: Location indicator can't be moved",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-06T10:28:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 131,
+      "title": "Alternative donation method",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-03T17:17:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 130,
+      "title": "Hide/Unhide icons if Curser is on Status Bar",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-07-13T17:35:30Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 129,
+      "title": "Latest source does not run on Mojave (SwiftUI requirement?)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-07-13T12:08:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 128,
+      "title": "Introduce interaction timer on opt-click",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-07-10T14:55:11Z",
+      "closed_at": "2020-07-12T15:55:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 127,
+      "title": "Option clicking Dozer does no track user interaction",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-10T14:54:27Z",
+      "closed_at": "2020-07-12T15:55:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 126,
+      "title": "app gets hidden automatically",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-07-10T01:37:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 125,
+      "title": "One too many start timers being fired when showing icons",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-09T13:58:44Z",
+      "closed_at": "2020-07-09T18:54:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 124,
+      "title": "Option to hide Notification Centre menu bar icon",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-07-09T12:08:14Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 123,
+      "title": "Allow Cmd+Q to quit app when preference window is visible",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-09T11:50:51Z",
+      "closed_at": "2020-07-09T18:54:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 122,
+      "title": "Updated readme to contain a more complete description of icons, usage and interactions",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-07-04T11:44:37Z",
+      "closed_at": "2020-07-09T10:18:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 121,
+      "title": "Show Menu and Dock Icon whilst interacting",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-07-04T11:06:23Z",
+      "closed_at": "2020-07-09T18:54:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 120,
+      "title": "Should refer to Menu Bar Extras, not Status Bar Icons",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-07-04T10:15:55Z",
+      "closed_at": "2020-07-09T18:54:24Z",
+      "first_response_at": null
+    },
+    {
+      "number": 119,
+      "title": "When using remove dozer area, new icons are placed in the remove area",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-07-03T12:01:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 118,
+      "title": "Item positions lost on restart",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-26T08:42:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 117,
+      "title": "Why are two dots/icons needed?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-06-25T13:35:37Z",
+      "closed_at": "2020-06-26T11:05:03Z",
+      "first_response_at": null
+    },
+    {
+      "number": 116,
+      "title": "Okay Boomer",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-18T12:49:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 115,
+      "title": "'Hide status bar icons after 10 seconds' not working; Dot disappears at times on menu bar",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-06-15T23:47:57Z",
+      "closed_at": "2020-07-09T18:54:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 114,
+      "title": "Hide Icons between dots",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-12T11:59:01Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 113,
+      "title": "explain the 2nd dot",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-06-04T23:27:38Z",
+      "closed_at": "2020-07-09T10:18:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 112,
+      "title": "Brew install for v4.1.0",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-04-21T06:42:59Z",
+      "closed_at": "2020-07-19T16:48:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 111,
+      "title": "Some icons not accessible when using an app with many menus and/or narrow screen",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2020-04-19T17:52:34Z",
+      "closed_at": "2020-07-09T18:54:24Z",
+      "first_response_at": null
+    },
+    {
+      "number": 110,
+      "title": "\"Hide both Dozer icons\" bug",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-04-15T06:57:59Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 109,
+      "title": "Notification Center Icon",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-04-10T13:20:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "Mortennn",
+      "contributions": 67
+    },
+    {
+      "login": "gingerbeardman",
+      "contributions": 22
+    },
+    {
+      "login": "aonez",
+      "contributions": 7
+    },
+    {
+      "login": "blakedgordon",
+      "contributions": 5
+    },
+    {
+      "login": "Trisky",
+      "contributions": 2
+    }
+  ],
+  "releases": [
+    {
+      "tag": "v4.2.0",
+      "published_at": "2020-07-13T09:06:35Z"
+    },
+    {
+      "tag": "4.1.0",
+      "published_at": "2019-11-06T19:21:03Z"
+    },
+    {
+      "tag": "v4.0.0",
+      "published_at": "2019-08-20T11:31:58Z"
+    },
+    {
+      "tag": "v4.0.0-beta.2",
+      "published_at": "2019-08-18T19:43:37Z"
+    },
+    {
+      "tag": "v4.0.0-beta.1",
+      "published_at": "2019-08-11T11:54:35Z"
+    },
+    {
+      "tag": "v3.0.5",
+      "published_at": "2019-04-15T07:23:11Z"
+    },
+    {
+      "tag": "v3.0.4",
+      "published_at": "2019-01-16T16:22:59Z"
+    },
+    {
+      "tag": "v3.0.3",
+      "published_at": "2018-12-30T19:41:40Z"
+    },
+    {
+      "tag": "3.0.2",
+      "published_at": "2018-12-12T04:40:55Z"
+    },
+    {
+      "tag": "3.0.1",
+      "published_at": "2018-12-11T23:23:01Z"
+    },
+    {
+      "tag": "3.0.0",
+      "published_at": "2018-12-11T20:32:13Z"
+    }
+  ],
+  "collected_at": "2026-11-30T18:00:04.208493Z"
+}

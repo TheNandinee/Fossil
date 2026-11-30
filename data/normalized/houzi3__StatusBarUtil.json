@@ -1,0 +1,1377 @@
+{
+  "full_name": "houzi3/StatusBarUtil",
+  "owner": "houzi3",
+  "name": "StatusBarUtil",
+  "url": "https://github.com/houzi3/StatusBarUtil",
+  "description": "A util for setting status bar style on Android App.",
+  "primary_language": "Java",
+  "topics": [
+    "android",
+    "statusbar",
+    "statusbarutil",
+    "utils"
+  ],
+  "license_spdx": "Apache-2.0",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 8723,
+  "forks": 1698,
+  "open_issues": 112,
+  "created_at": "2016-02-15T03:06:06Z",
+  "pushed_at": "2022-06-24T09:55:37Z",
+  "updated_at": "2026-11-26T07:28:07Z",
+  "commits": [
+    {
+      "sha": "8bc86216b7538e8bf70de721d7415226d47bd5dd",
+      "author_login": "houzi3",
+      "authored_at": "2019-04-15T05:20:38Z",
+      "message": "add 996.icu badge"
+    },
+    {
+      "sha": "5b437d51963cb9f1a722811faf06ae39e8a8c204",
+      "author_login": "houzi3",
+      "authored_at": "2018-05-15T13:57:47Z",
+      "message": "Merge pull request #205 from LuigiBaute/master"
+    },
+    {
+      "sha": "b3aecde4f409dd22b491c98730cc8f97807a2441",
+      "author_login": "LuigiBaute",
+      "authored_at": "2018-05-15T05:50:28Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "6ff906d569c14df098126fa508507233430e15a4",
+      "author_login": "LuigiBaute",
+      "authored_at": "2018-05-15T05:47:44Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "45219b97f43690e333471a9874cb0c79ae212f73",
+      "author_login": "LuigiBaute",
+      "authored_at": "2018-05-15T05:40:55Z",
+      "message": "Add files via upload"
+    },
+    {
+      "sha": "b517537b05fb74b37dd34de13fbe29eeda9662ea",
+      "author_login": "LuigiBaute",
+      "authored_at": "2018-05-15T05:30:46Z",
+      "message": "Add files via upload"
+    },
+    {
+      "sha": "8c8e0a7bd5cbf7925c7c8838960e7ef075635b3c",
+      "author_login": null,
+      "authored_at": "2018-04-26T04:00:19Z",
+      "message": "publish 1.5.1"
+    },
+    {
+      "sha": "3d2237129f9b8cd27ba3d12deb06e39abb9021be",
+      "author_login": "houzi3",
+      "authored_at": "2018-03-14T08:35:29Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "c55abe1269d89a8bca71dca76d94f160cf1a4709",
+      "author_login": "houzi3",
+      "authored_at": "2018-03-14T08:34:41Z",
+      "message": "Update and rename ChangeLog.md to CHANGE_LOG.md"
+    },
+    {
+      "sha": "0a536b3d146a668c51c6fb2849dfd1a6619fc352",
+      "author_login": null,
+      "authored_at": "2018-03-08T14:39:17Z",
+      "message": "update sample"
+    },
+    {
+      "sha": "a86e2cbd6d1354845b39bf2a2c591ae957e76665",
+      "author_login": null,
+      "authored_at": "2018-03-08T09:35:08Z",
+      "message": "ready for 1.5.0"
+    },
+    {
+      "sha": "343aaf89d4c2bb694c8258605a45a14ee9d96bb7",
+      "author_login": null,
+      "authored_at": "2018-03-08T08:09:23Z",
+      "message": "update gradle & support lib version"
+    },
+    {
+      "sha": "03dee3c5baec021312fd2b8375c7eca863216212",
+      "author_login": null,
+      "authored_at": "2017-05-02T04:53:24Z",
+      "message": "update 1.4.0"
+    },
+    {
+      "sha": "da204290cdac038e67d4cdf8072360dab81b24f0",
+      "author_login": null,
+      "authored_at": "2017-02-24T14:40:03Z",
+      "message": "update to 1.3.6"
+    },
+    {
+      "sha": "6aea82f4fb5b6396d254e63285194dddf8d1babf",
+      "author_login": null,
+      "authored_at": "2017-01-11T05:48:04Z",
+      "message": "update README"
+    },
+    {
+      "sha": "a3142e1b5ba1bdbe9769b2134a366134148dd43b",
+      "author_login": null,
+      "authored_at": "2017-01-11T05:43:14Z",
+      "message": "Update ChangeLog.md"
+    },
+    {
+      "sha": "c0899d536d7ddbce633f342207a25a6d13b69edb",
+      "author_login": null,
+      "authored_at": "2017-01-11T05:42:21Z",
+      "message": "publish 1.3.5"
+    },
+    {
+      "sha": "0e7c59a0f098cc4164d4f93487caadeb64057be9",
+      "author_login": null,
+      "authored_at": "2017-01-08T14:05:13Z",
+      "message": "publish 1.3.4"
+    },
+    {
+      "sha": "69e988d56e31797610928a30de6a48648e93e885",
+      "author_login": null,
+      "authored_at": "2017-01-04T09:58:17Z",
+      "message": "publish 1.3.3"
+    },
+    {
+      "sha": "c0db32cad9de16e84da3599803994bab2d09454b",
+      "author_login": null,
+      "authored_at": "2016-12-28T07:18:27Z",
+      "message": "update usage in fragment"
+    },
+    {
+      "sha": "ab69eaab9441705672d6bbcffee655b5429f7b0a",
+      "author_login": null,
+      "authored_at": "2016-12-15T03:04:19Z",
+      "message": "publish 1.3.2"
+    },
+    {
+      "sha": "bbff0f422f08e2d8d21a4e670f527a030e4763d1",
+      "author_login": null,
+      "authored_at": "2016-11-23T13:17:08Z",
+      "message": "change change log"
+    },
+    {
+      "sha": "bb23e8ac778060d3bbdf879e01ee381993ea6733",
+      "author_login": null,
+      "authored_at": "2016-11-23T13:13:43Z",
+      "message": "publish 1.3.1"
+    },
+    {
+      "sha": "9511e03b0cf64527013c668236628ade733defe6",
+      "author_login": null,
+      "authored_at": "2016-11-23T12:49:05Z",
+      "message": "Merge pull request #64 from brucezz/master"
+    },
+    {
+      "sha": "00afc4d78c30a214204388464d451e41a352f52c",
+      "author_login": "bruce3x",
+      "authored_at": "2016-11-23T12:46:44Z",
+      "message": "fix error"
+    },
+    {
+      "sha": "2deb5c29e84f5ba8678b86ddc79bfebcedaca187",
+      "author_login": null,
+      "authored_at": "2016-11-12T12:51:06Z",
+      "message": "add change log"
+    },
+    {
+      "sha": "3416b499e00b7d8889003f8c5565e2d600431e69",
+      "author_login": null,
+      "authored_at": "2016-11-02T14:22:59Z",
+      "message": "publish 1.3.0"
+    },
+    {
+      "sha": "338338fbd82c0cabcef8fe5ed9369fb0fe552a59",
+      "author_login": null,
+      "authored_at": "2016-11-02T14:11:34Z",
+      "message": "refactor code"
+    },
+    {
+      "sha": "507b2349a7e50e916ce74902d217e63c10d1b07f",
+      "author_login": null,
+      "authored_at": "2016-11-02T14:09:42Z",
+      "message": "Merge pull request #57 from shaohui10086/master"
+    },
+    {
+      "sha": "28afefa0857e718f55be864316acd5c4c1135643",
+      "author_login": null,
+      "authored_at": "2016-11-02T10:09:26Z",
+      "message": "Fix multi-fragment problem && rootView may not instanceof ViewGroup"
+    },
+    {
+      "sha": "d7374c3ee3863599838af0e0a2d62b502b1ae32d",
+      "author_login": null,
+      "authored_at": "2016-10-20T07:45:34Z",
+      "message": "update 1.2.8"
+    },
+    {
+      "sha": "ad9bf3ddfc90b41532d888abbe8f26f98bd4363a",
+      "author_login": null,
+      "authored_at": "2016-10-20T06:30:35Z",
+      "message": "fix bug in setColorDiff method"
+    },
+    {
+      "sha": "c37acf28758d8317e98cfb10deea24e4478a547b",
+      "author_login": null,
+      "authored_at": "2016-10-14T17:13:28Z",
+      "message": "update readme"
+    },
+    {
+      "sha": "86e8c24a7e32d1570cbae8c6ea2015c6f51cf7ce",
+      "author_login": null,
+      "authored_at": "2016-10-14T17:00:27Z",
+      "message": "publish 1.2.7 support swipe back"
+    },
+    {
+      "sha": "a42b79698dfb3501219666c1b6a9c7095c90b01d",
+      "author_login": null,
+      "authored_at": "2016-10-13T09:56:32Z",
+      "message": "publish 1.2.6"
+    },
+    {
+      "sha": "7cdd30885dd54166767469b33a7a9cbcf72f5ab2",
+      "author_login": null,
+      "authored_at": "2016-09-27T17:18:58Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "7fa5404cc23a8e6bb69fe3cbee6aad92c09fbe0f",
+      "author_login": null,
+      "authored_at": "2016-09-23T06:18:43Z",
+      "message": "fix email address"
+    },
+    {
+      "sha": "1650bfbf5b8fb990769829cff46a643e37874b7e",
+      "author_login": null,
+      "authored_at": "2016-09-18T09:24:57Z",
+      "message": "update 1.2.5"
+    },
+    {
+      "sha": "4ae1535f2cc49af07a95f591ccf536c7ec70518b",
+      "author_login": null,
+      "authored_at": "2016-09-14T13:49:41Z",
+      "message": "Create LICENSE.md"
+    },
+    {
+      "sha": "aaaff67b2600c7de78a9dc38e97157a11e0799f8",
+      "author_login": null,
+      "authored_at": "2016-08-17T06:46:34Z",
+      "message": "update demo app"
+    },
+    {
+      "sha": "58d9c2f5e438c5c557cb1cd9be35eba5ec45f062",
+      "author_login": null,
+      "authored_at": "2016-08-17T06:38:09Z",
+      "message": "fix bug & update 1.2.4"
+    },
+    {
+      "sha": "684169c4f65dd52fd5d36e7ba2198ef77082d272",
+      "author_login": null,
+      "authored_at": "2016-08-12T00:11:39Z",
+      "message": "add logo"
+    },
+    {
+      "sha": "a0e5dba196fae644cd2b4f72acb3600dbced13e5",
+      "author_login": null,
+      "authored_at": "2016-08-11T14:18:48Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "4276173a17a8981468b8ccc2d0c0001ba7514761",
+      "author_login": null,
+      "authored_at": "2016-08-11T14:14:55Z",
+      "message": "publish 1.2.3"
+    },
+    {
+      "sha": "ec228b8af9bf4a17e5375443c5d628101ef9a70e",
+      "author_login": null,
+      "authored_at": "2016-08-11T14:00:51Z",
+      "message": "update 1.2.3"
+    },
+    {
+      "sha": "5d98fd6d3a46b0cb1259c32ad32586d9c188c60c",
+      "author_login": null,
+      "authored_at": "2016-07-29T06:42:23Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "cb5fe8c79b75708eb4cce70a329e0f8d502e0985",
+      "author_login": null,
+      "authored_at": "2016-07-29T06:41:38Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "d22f5f0cc26361ddc5f49a37647a9187b75116e3",
+      "author_login": null,
+      "authored_at": "2016-07-12T15:55:56Z",
+      "message": "update sample app"
+    },
+    {
+      "sha": "8b1329a74633e0af0e172fd2d0df3d870cce76a5",
+      "author_login": null,
+      "authored_at": "2016-07-12T15:37:27Z",
+      "message": "update readme"
+    },
+    {
+      "sha": "ec82576a412291563d8f0f1675e06d684ba9146e",
+      "author_login": null,
+      "authored_at": "2016-07-12T15:28:16Z",
+      "message": "change set_for_image_view img"
+    },
+    {
+      "sha": "d3c454ce233f544c2ecf1d082245e5707988283d",
+      "author_login": null,
+      "authored_at": "2016-07-12T14:44:21Z",
+      "message": "update 1.2.0 support set for ImageView"
+    },
+    {
+      "sha": "0b9ed416f7cc2e8edfcc58fe4f7063adb1496ae1",
+      "author_login": null,
+      "authored_at": "2016-06-24T12:40:32Z",
+      "message": "update 1.1.1"
+    },
+    {
+      "sha": "5c52bc734f33ed34731340cf5782ea21b80d9725",
+      "author_login": null,
+      "authored_at": "2016-06-08T02:41:11Z",
+      "message": "fix some bugs & update 1.1.0"
+    },
+    {
+      "sha": "96be3bdd4f82e0402fd310119899dd7b700bef00",
+      "author_login": null,
+      "authored_at": "2016-03-30T01:47:53Z",
+      "message": "modify readme"
+    },
+    {
+      "sha": "c7137c36baf665025a78094c5e8ebb7c1e4fb6f0",
+      "author_login": null,
+      "authored_at": "2016-03-30T01:39:16Z",
+      "message": "Merge pull request #8 from DVDAndroid/patch-1"
+    },
+    {
+      "sha": "bfe229155ad0376dc6f3653f12daab88a0f89026",
+      "author_login": "DVDAndroid",
+      "authored_at": "2016-03-29T11:52:00Z",
+      "message": "Update AndroidManifest.xml"
+    },
+    {
+      "sha": "45da2313d5fc156bd50b40931ba709eed2cb8ec9",
+      "author_login": null,
+      "authored_at": "2016-03-28T13:47:54Z",
+      "message": "code format"
+    },
+    {
+      "sha": "c0b6f1bed02def0bb45cfae40411b22732f22a20",
+      "author_login": null,
+      "authored_at": "2016-03-28T11:55:13Z",
+      "message": "Merge pull request #4 from forsail/master"
+    },
+    {
+      "sha": "46023fe84781a1c7a8b8717a3e9a05329c8d5b83",
+      "author_login": "forsail",
+      "authored_at": "2016-03-28T05:25:36Z",
+      "message": "addFlag FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS"
+    },
+    {
+      "sha": "559a0a17a3299fac98cc03d606a3d6a477205ebf",
+      "author_login": null,
+      "authored_at": "2016-03-27T07:02:03Z",
+      "message": "modfiy readme"
+    },
+    {
+      "sha": "9e16b69c73909922da400f5e23ab527505ff68da",
+      "author_login": null,
+      "authored_at": "2016-03-27T07:02:03Z",
+      "message": "modfiy readme"
+    },
+    {
+      "sha": "28e6e3d92cfd8d4a2b41072afaf5fc67bd56a688",
+      "author_login": null,
+      "authored_at": "2016-03-27T04:01:29Z",
+      "message": "modfiy readme"
+    },
+    {
+      "sha": "8119542796ef2e64bc3d99263615b32d2f346ca8",
+      "author_login": null,
+      "authored_at": "2016-03-27T03:57:59Z",
+      "message": "modfiy readme"
+    },
+    {
+      "sha": "16c38037e42e4a79ac78a37ec91c45aee692e957",
+      "author_login": null,
+      "authored_at": "2016-03-27T03:25:23Z",
+      "message": "modfiy readme"
+    },
+    {
+      "sha": "e8acce9ba864804aee94415f5e353b05148c9224",
+      "author_login": null,
+      "authored_at": "2016-03-27T03:19:12Z",
+      "message": "tiny img"
+    },
+    {
+      "sha": "1d3ce4bd10cc45f5213052fa4c0c76be79bc714d",
+      "author_login": null,
+      "authored_at": "2016-03-27T03:04:31Z",
+      "message": "finish readme"
+    },
+    {
+      "sha": "dbdf7184e407370edafefb543ee09f4ac3931305",
+      "author_login": null,
+      "authored_at": "2016-03-26T17:52:30Z",
+      "message": "remove .idea folder"
+    },
+    {
+      "sha": "381c7f5c53c34a50bf05df13ad887c22fb94db33",
+      "author_login": null,
+      "authored_at": "2016-03-26T17:50:26Z",
+      "message": "finish 1.0.0"
+    },
+    {
+      "sha": "b4a17dae30d649c4ecec4c4b06eec5bfd1516b99",
+      "author_login": null,
+      "authored_at": "2016-02-15T05:14:14Z",
+      "message": "add readme"
+    },
+    {
+      "sha": "7dac46e5bdfbe03ee3794c45098e12a644f2c8d5",
+      "author_login": null,
+      "authored_at": "2016-02-15T04:51:01Z",
+      "message": "修改部分代码"
+    },
+    {
+      "sha": "7c408af13b7b62010e64bcb6fcf9b33500e20b37",
+      "author_login": null,
+      "authored_at": "2016-02-15T03:05:20Z",
+      "message": "完成demo"
+    }
+  ],
+  "issues": [
+    {
+      "number": 303,
+      "title": "[BUG]StrandHogg2.0 Restoration suggestions",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-04-16T08:40:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 302,
+      "title": "兄弟们，这个库作者好久没更新了，有没有其他的同类型的优秀库推荐一下啊，快来交流一下",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-01-31T02:19:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 301,
+      "title": "在清单文件里设置 android:windowSoftInputMode=\"adjustResize|stateHidden\"软键盘不会顶起布局导致输入框被遮挡",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-09-02T16:27:59Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 300,
+      "title": "小米V130 com.jaeger.library.StatusBarUtil.setLightMode 报错org.json.JSONException: No value for cezanne",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-02-22T03:59:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 299,
+      "title": "1.5.1版本build失败",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-03T05:21:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 296,
+      "title": "不维护了？什么时候适配水滴和挖孔屏",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-12-02T09:27:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 295,
+      "title": "有个StatusBarUtils的报错 能看下么",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-03-08T14:39:41Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 294,
+      "title": "Status bar",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-12-20T07:43:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 293,
+      "title": "test",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-11-23T08:57:00Z",
+      "closed_at": "2020-12-21T02:41:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 292,
+      "title": "异形屏statusbar高度太低，导致内容被覆盖",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-08-11T03:29:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 291,
+      "title": "setDarkMode 和 setLightMode 会使 布局向上偏移，设置fitsSystemWindows会使Edittextview长按上下文菜单边距失效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-11T03:20:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 290,
+      "title": "calculateStatusColor() 算法问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-07T09:01:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 289,
+      "title": "使用之后，设置底部虚拟按键的背景颜色，设置不了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-06-05T03:47:48Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 288,
+      "title": "软键盘导致ToolBar拉伸",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-04-03T18:55:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 287,
+      "title": " java.lang.ClassCastException（StatusBarUtil.clearPreviousSetting(StatusBarUtil.java:582)）",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-03-02T08:01:39Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 285,
+      "title": "setDarkMode() 無效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-01-24T17:03:56Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 284,
+      "title": " StatusBarUtil.setLightMode(this) => Toolbar goes behind statusBar",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-12-11T12:51:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 283,
+      "title": "评论错项目了",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-12-10T07:36:26Z",
+      "closed_at": "2019-12-10T07:50:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 282,
+      "title": "请问下如果想跟随滑动变化状态栏背景透明度且需要白色和黑色字体切换怎么实现啊",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-11-20T06:08:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 281,
+      "title": "请问是否支持androidx",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-11-11T08:58:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 280,
+      "title": "Change the transparency of the status bar to using ImageView as the title view page",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2019-11-07T14:02:01Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 279,
+      "title": "关于toolbar陷入到状态栏问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-11-07T06:50:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 278,
+      "title": "不能同时做到设置状态栏全透明的同时设置颜色",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-11-01T05:17:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 277,
+      "title": "为什么版本1.4里面没有StatusBarUtil.setLightMode这个方法",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-10-11T06:16:57Z",
+      "closed_at": "2019-10-11T07:10:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 276,
+      "title": "状态栏设置颜色后，如何竖屏显示状态栏，横屏时如何隐藏状态栏。",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-09-29T02:01:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 275,
+      "title": "设置白色， 为何是半透明灰色",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-09-25T09:58:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 274,
+      "title": "看了博文，受益匪浅，还有个小疑问。fragment里面的backgroundImg怎么设置透明状态栏?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-09-25T08:05:37Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 273,
+      "title": "怎么设置状态栏白底黑字",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-09-10T00:57:18Z",
+      "closed_at": "2019-09-10T01:52:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 272,
+      "title": "fragment使用的问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-07-29T10:06:41Z",
+      "closed_at": "2019-07-30T07:42:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 271,
+      "title": "状态栏字体为白色，设置白色背景色导致状态栏看不清怎么处理",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-07-15T03:55:30Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 270,
+      "title": "android 5.0系统设置Light mode文字颜色无法变成深色",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-06-28T04:08:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 269,
+      "title": "transparent 和fitsystemwindow冲突",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-06-12T03:17:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 268,
+      "title": "这个库到底是在设置布局前使用，还是在设置布局后使用，按照demo在布局后使用，有的页面可以达到效果，有的页面达不到效果。。。",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-06-03T09:54:03Z",
+      "closed_at": "2019-06-04T01:41:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 267,
+      "title": "红米 4X 系统弹窗样式都变形了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-05-31T09:21:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 266,
+      "title": "使用系统Resources获取状态栏，避免搭配今日头条屏幕适配方案时出现应用中计算的状态栏高度与SystemUI中状态栏高度不一致的问题",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2019-05-30T11:56:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 265,
+      "title": "发错...",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-05-15T03:25:07Z",
+      "closed_at": "2019-05-15T09:40:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 264,
+      "title": "设置StatusBarUtil.setLightMode为深色字体无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-05-05T10:02:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 263,
+      "title": "没有办法设置为隐藏状态栏吗?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-04-25T01:11:34Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 262,
+      "title": "Activity 中onresume  设置状态无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-04-11T03:38:21Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 261,
+      "title": "version 1.5.1 is not correctly publish on jcenter",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-04-09T02:43:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 260,
+      "title": "修改了Demo中的代码后 statusBar设置白色有BUG",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-03-25T08:02:56Z",
+      "closed_at": "2019-03-25T09:01:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 259,
+      "title": "按照sample，写在baseActivity为什么没有效果",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-03-05T04:26:26Z",
+      "closed_at": "2019-05-13T05:17:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 258,
+      "title": "Fragment中使用setTransparentForImageViewInFragment()方法，根布局是ConstraintLayout会有问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-03-04T08:31:11Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 257,
+      "title": "红米5手机，7.0.1系统使用没有效果",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-01-13T03:45:22Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 256,
+      "title": "安卓5.1  OPPO R9M  setDart不起作用",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-01-12T03:42:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 255,
+      "title": "Fragment中有图片，想要设置沉浸状态栏的颜色为黑色",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-12-29T10:03:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 254,
+      "title": "setColorForDrawerLayout 系统Toast",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-12-20T10:49:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 253,
+      "title": "StatusBarUtil 类中 setColor 适配问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-12-11T07:56:57Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 252,
+      "title": "Do this library work with Android Swipe Up Panel?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-12-09T17:15:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 251,
+      "title": "Demo中的SwitchModeActivity在setStatusBar()设置模式，根布局会嵌入状态栏下",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-12-06T02:58:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 250,
+      "title": "toobar会上移到状态栏",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-11-28T01:58:27Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 249,
+      "title": "使用tablayout的问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-11-24T07:46:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 248,
+      "title": "某些情况下设置状态栏颜色无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-11-18T03:17:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 247,
+      "title": "Activity中使用hide和show fragment, 无法实现沉浸式状态栏",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-11-13T09:09:28Z",
+      "closed_at": "2018-11-19T02:25:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 246,
+      "title": "为什么我设置dark 模式 toolBar 会陷入状态栏里 ？但是这个demo的就不会",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-10-17T07:14:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 245,
+      "title": "你的这个工具没有向下兼容。如果targetSdkVersion<27的时候，引入你这个工具会出错。",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-10-13T06:34:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 244,
+      "title": "支持修改底部导航栏吗？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-10-13T02:34:00Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 243,
+      "title": "是否升級支持AndroidX",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-10-12T04:02:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 242,
+      "title": "无效果",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-10-10T01:40:40Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 241,
+      "title": "魅族MX5手机设置黑色状态栏页面切换回来后无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-09-29T09:04:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 240,
+      "title": "底部虚拟导航栏如何才能不受透明状态的影响呢 我的手机是荣耀9青春版",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-09-28T10:03:25Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 239,
+      "title": "setColorForSwipeBack()方法能否优化一下",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-09-20T01:19:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 238,
+      "title": "Databinding NullPointerException",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-09-11T04:44:58Z",
+      "closed_at": "2018-09-11T13:22:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 237,
+      "title": "按菜单键进入最近应用菜单时，会出现桌面图标在当前应用界面上面的闪烁问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-08-28T08:18:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 236,
+      "title": "StatusBarUtil#setColorForDrawerLayout not work",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-08-26T14:16:28Z",
+      "closed_at": "2018-08-26T14:55:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 235,
+      "title": "朋友，看一下这样是否更好",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2018-08-23T12:36:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 234,
+      "title": "StatusBarUtil 如何在根布局为CoordinatorLayout的Fragment中设置纯色?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-08-22T08:47:35Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 233,
+      "title": "刘海屏有没有适配？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-08-18T10:32:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 232,
+      "title": "状态栏不兼容刘海",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-08-03T07:01:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 231,
+      "title": "你好，亮色模式能添加支持导航栏吗？",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-28T10:22:47Z",
+      "closed_at": "2018-09-05T00:42:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 230,
+      "title": "8.1以上StatusBarUtil.setTransparent(Activity activity)没有效果",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-27T08:08:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 229,
+      "title": "中文版失效啦",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-26T08:14:52Z",
+      "closed_at": "2018-07-26T08:34:03Z",
+      "first_response_at": null
+    },
+    {
+      "number": 228,
+      "title": "8.0中沉浸栏有蒙层问题",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-25T04:26:01Z",
+      "closed_at": "2018-07-26T02:48:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 227,
+      "title": "加上改变状态栏文字颜色就更完美了",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-25T00:55:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 226,
+      "title": "可不可以设置drawable",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-23T06:50:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 225,
+      "title": "设置照片界面沉浸式状态栏，setTranslucentForImageView有错误",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-12T03:24:26Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 224,
+      "title": "setDarkMode方法在小米2s手机无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-10T09:43:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 223,
+      "title": "集成以后默认做了什么操作吗",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-07-10T07:05:23Z",
+      "closed_at": "2018-07-11T01:12:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 222,
+      "title": "布局延伸到了状态栏",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-09T08:14:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 221,
+      "title": "How to  make lightMode compatible with vivo, gionee phone?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-07T11:47:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 220,
+      "title": "通过StatusBarUtil.setColor无法设置成白色，会显示成深灰色",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-29T04:36:40Z",
+      "closed_at": "2018-07-04T06:04:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 219,
+      "title": "1.5.1 设置明暗 内容布局会上移一段距离",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-06-28T10:13:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 218,
+      "title": "关于修改屏幕密度进行适配，某些平板发生如下情况",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-06-26T08:37:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 217,
+      "title": "魅蓝 5.1  Flyme6.2.0设置状态栏颜色无效",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-06-25T01:59:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 216,
+      "title": "4.4的模拟器执行发现状态栏还是黑色",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-06-21T09:49:01Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 215,
+      "title": "白色是Bug色~~",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-06-19T03:25:20Z",
+      "closed_at": "2018-06-19T05:45:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 214,
+      "title": "只设置状态栏透明并位移，不影响导航栏",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-06-11T14:08:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 213,
+      "title": "如何图片在ScrollView里面怎么办?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-05-28T09:10:22Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 212,
+      "title": "希望支持全屏的DialogFragment设置状态栏",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-05-22T04:19:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 211,
+      "title": " 【功能建议】set light/dark mode 返回执行结果",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-05-22T04:11:13Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 210,
+      "title": "状态栏透明后，下方",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-20T23:52:20Z",
+      "closed_at": "2018-05-21T04:59:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 209,
+      "title": "在Activity布局文件的内部声明Fragment使用setTransparentForImageViewInFragment无效果",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-05-18T06:07:03Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 208,
+      "title": "不能改变状态栏字体颜色",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-17T16:14:05Z",
+      "closed_at": "2018-05-18T01:50:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 207,
+      "title": "一个Act里面放四个Fragment这样的方式如何设置图片状态栏啊?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-17T08:24:46Z",
+      "closed_at": "2018-05-17T10:39:09Z",
+      "first_response_at": null
+    },
+    {
+      "number": 206,
+      "title": "请问下，这个库里有没有设置状态栏字体颜色的方法呢？",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-17T02:03:29Z",
+      "closed_at": "2018-05-17T10:38:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 205,
+      "title": "New Logo StatusBarUtil",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-05-15T05:43:43Z",
+      "closed_at": "2018-05-15T13:57:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 204,
+      "title": "Add files via upload",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-05-15T05:37:35Z",
+      "closed_at": "2018-05-15T05:37:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 203,
+      "title": "页面切换，状态栏文字会闪一下",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-14T08:51:25Z",
+      "closed_at": "2018-05-15T02:12:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 202,
+      "title": "载入图和引导图",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-11T15:42:10Z",
+      "closed_at": "2018-05-12T02:18:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 201,
+      "title": "关于setTransparent的用法",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-05-10T12:53:08Z",
+      "closed_at": "2018-05-11T06:39:29Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "houzi3",
+      "contributions": 4
+    },
+    {
+      "login": "LuigiBaute",
+      "contributions": 4
+    },
+    {
+      "login": "forsail",
+      "contributions": 1
+    },
+    {
+      "login": "bruce3x",
+      "contributions": 1
+    },
+    {
+      "login": "DVDAndroid",
+      "contributions": 1
+    }
+  ],
+  "releases": [],
+  "collected_at": "2026-11-30T18:00:01.301310Z"
+}

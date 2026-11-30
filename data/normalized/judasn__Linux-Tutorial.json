@@ -1,0 +1,1217 @@
+{
+  "full_name": "judasn/Linux-Tutorial",
+  "owner": "judasn",
+  "name": "Linux-Tutorial",
+  "url": "https://github.com/judasn/Linux-Tutorial",
+  "description": "《Java 程序员眼中的 Linux》",
+  "primary_language": "Shell",
+  "topics": [
+    "centos",
+    "elasticsearch",
+    "fastdfs",
+    "gitlab",
+    "jenkins",
+    "linux",
+    "mysql",
+    "nginx",
+    "nmon",
+    "ubuntu",
+    "vmware"
+  ],
+  "license_spdx": "GPL-2.0",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 8709,
+  "forks": 2417,
+  "open_issues": 11,
+  "created_at": "2015-11-12T12:00:34Z",
+  "pushed_at": "2022-06-11T07:40:03Z",
+  "updated_at": "2026-11-30T05:58:09Z",
+  "commits": [
+    {
+      "sha": "80109268d5b773c22cb8700d953d5ff01e52abde",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2022-06-11T07:40:03Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "6010165e96420c229479f41ffc86e7a7f857b88c",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2022-01-31T01:32:59Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "3cb8e187e69de094788cba5211226f8856485991",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2021-07-05T11:04:26Z",
+      "message": "Update wrk-Install-And-Settings.md"
+    },
+    {
+      "sha": "b198564df47639eea7c53005d295054edc802141",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2021-07-01T19:55:40Z",
+      "message": "Update CentOS-7-Install.md"
+    },
+    {
+      "sha": "add9e63649889e04004d6d55ba0852596c2ebe36",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2021-07-01T19:50:38Z",
+      "message": "Update CentOS-7-Install.md"
+    },
+    {
+      "sha": "8b8dc1c05283a60c0f47af1da81af7bc5f55041f",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2021-07-01T19:46:30Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "007f8881f711a9bad1131dfd3e64d62e61a660e6",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2021-07-01T19:46:17Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "d236d0e636740c4c8671a2bc4a73edb8adaa1187",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2021-07-01T19:46:02Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "955ff70778c388c807eaf51eb29ae5cfbb75eb60",
+      "author_login": "judasn",
+      "authored_at": "2020-10-27T15:49:18Z",
+      "message": "2020-10-27"
+    },
+    {
+      "sha": "730694b737d7eace9b31819d92d1f0906e229f35",
+      "author_login": "judasn",
+      "authored_at": "2020-09-25T07:05:40Z",
+      "message": "2020-09-25"
+    },
+    {
+      "sha": "ad52e9864a3408122c2feb78040256bdb890f5f1",
+      "author_login": "judasn",
+      "authored_at": "2020-08-10T08:24:52Z",
+      "message": " monitor"
+    },
+    {
+      "sha": "6c13ef6789caa3dbdabf3cce346af18a5dc01d4b",
+      "author_login": "judasn",
+      "authored_at": "2020-08-06T06:51:03Z",
+      "message": " monitor"
+    },
+    {
+      "sha": "aec2ad2693d79c6ae85d13f847b19ea20c04bd28",
+      "author_login": "judasn",
+      "authored_at": "2020-06-05T08:09:18Z",
+      "message": " monitor"
+    },
+    {
+      "sha": "e95b2b7a1d6594103583076733b3ac6e6f905415",
+      "author_login": "cdk8s-zelda",
+      "authored_at": "2020-01-09T08:11:46Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "dd7514316f27e78df6c6c690af60bd92dc06eb68",
+      "author_login": "judasn",
+      "authored_at": "2019-12-21T07:20:28Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "5737ad495ebb96b8b3cb1313972b155effd71be2",
+      "author_login": "judasn",
+      "authored_at": "2019-10-05T15:18:46Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "5ca8e8b6e72398eb3764736ae991e36706a1955c",
+      "author_login": "judasn",
+      "authored_at": "2019-08-19T14:36:14Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "3fede534cc82c1a4b30de07aa19becf8f79408c3",
+      "author_login": "judasn",
+      "authored_at": "2019-08-19T10:30:38Z",
+      "message": "2019-08-19"
+    },
+    {
+      "sha": "0b3e9155204cd9425df4e2ebeaef76a0f05aef66",
+      "author_login": null,
+      "authored_at": "2019-08-12T10:01:03Z",
+      "message": "Gravitee"
+    },
+    {
+      "sha": "f227d7a07b751d3308d7dc3d62270a43716bfab5",
+      "author_login": "judasn",
+      "authored_at": "2019-08-11T14:00:48Z",
+      "message": "WordPress"
+    },
+    {
+      "sha": "31a876dfae112ba1de1ae997c54894db7732b55c",
+      "author_login": "judasn",
+      "authored_at": "2019-08-06T02:12:57Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "e6559ace64791755c5871b9db88273c8d9008df6",
+      "author_login": "judasn",
+      "authored_at": "2019-07-27T00:59:52Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "359f14fcb2136f84c14611019eff3426b31f710b",
+      "author_login": "judasn",
+      "authored_at": "2019-07-21T11:53:36Z",
+      "message": "Merge pull request #47 from JaredTan95/patch-1"
+    },
+    {
+      "sha": "7431a20d35067f52b2c55d7b05227d59c3ecd102",
+      "author_login": "judasn",
+      "authored_at": "2019-07-21T11:45:05Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "15086fcde61f2252ca06edf782c2200cdbe14335",
+      "author_login": null,
+      "authored_at": "2019-07-17T08:01:18Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "c13cd7fe4830e9231fa31ba0220c9dcd690fecd3",
+      "author_login": null,
+      "authored_at": "2019-07-17T02:38:41Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "91a1876f352f68745d1e380836d8dab32c883219",
+      "author_login": null,
+      "authored_at": "2019-07-17T02:23:55Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "5694f0a85641e9cfeaf923aff88304e70c83b777",
+      "author_login": null,
+      "authored_at": "2019-07-17T02:23:07Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "e924e95351adc3f7eb6a43ccc8ba96ca69e61d41",
+      "author_login": null,
+      "authored_at": "2019-07-17T02:20:26Z",
+      "message": "Elasticsearch"
+    },
+    {
+      "sha": "8c97b20723e931d68567015a6bb91e16169ebfb9",
+      "author_login": "judasn",
+      "authored_at": "2019-07-06T14:44:26Z",
+      "message": "Prometheus"
+    },
+    {
+      "sha": "8a5b8aa26b7ce60dbb97eff6b8724c92304a4458",
+      "author_login": null,
+      "authored_at": "2019-07-06T10:15:27Z",
+      "message": "Prometheus"
+    },
+    {
+      "sha": "36058aafaf66b2eb9acfa6ba3a11410e40642432",
+      "author_login": null,
+      "authored_at": "2019-07-06T09:45:22Z",
+      "message": "Prometheus"
+    },
+    {
+      "sha": "dcf0a257a334135c6cc99bae4d005a2eee3dbd00",
+      "author_login": null,
+      "authored_at": "2019-07-06T09:42:09Z",
+      "message": "Prometheus"
+    },
+    {
+      "sha": "bdce133e17b61969d4a6b37bc45a250a1804fde3",
+      "author_login": null,
+      "authored_at": "2019-07-06T09:07:05Z",
+      "message": "Prometheus"
+    },
+    {
+      "sha": "b5c52a9ac736fe40f46e1d3145d8bb17b72aa830",
+      "author_login": "judasn",
+      "authored_at": "2019-07-05T16:26:08Z",
+      "message": "2019-07-06"
+    },
+    {
+      "sha": "a1dac80519573e12a364013d0a60bbd06c1325ec",
+      "author_login": null,
+      "authored_at": "2019-07-05T07:34:17Z",
+      "message": "Prometheus"
+    },
+    {
+      "sha": "9e9de520bc8529c6d29f9a81ac84677b4aee703c",
+      "author_login": null,
+      "authored_at": "2019-07-05T06:21:31Z",
+      "message": "Influxdb"
+    },
+    {
+      "sha": "7d28eea60e1d6418178e50d794d29b30c39a87fd",
+      "author_login": null,
+      "authored_at": "2019-07-05T06:15:09Z",
+      "message": "Influxdb"
+    },
+    {
+      "sha": "9179150a6522b71aa3ae42f781e0d60eed06dc09",
+      "author_login": null,
+      "authored_at": "2019-07-05T03:16:30Z",
+      "message": "Influxdb"
+    },
+    {
+      "sha": "3cb44898266debef177522ff5799e9cdec5355a7",
+      "author_login": null,
+      "authored_at": "2019-07-05T02:58:31Z",
+      "message": "Influxdb"
+    },
+    {
+      "sha": "70a343c10eac6186d5247e59e70fdafaf32fc669",
+      "author_login": null,
+      "authored_at": "2019-07-03T03:45:13Z",
+      "message": "2019-06-13"
+    },
+    {
+      "sha": "aa7bcfaaad03ef73092e564712d6e01bd3d163e1",
+      "author_login": "JaredTan95",
+      "authored_at": "2019-06-27T14:57:04Z",
+      "message": "update demo dockerfile."
+    },
+    {
+      "sha": "b6973a021761adeef7baa287e295073901dcc639",
+      "author_login": "judasn",
+      "authored_at": "2019-06-23T06:43:43Z",
+      "message": "2019-06-23"
+    },
+    {
+      "sha": "cd315c62729c3859b7cea78b07962dd12758ccf8",
+      "author_login": "judasn",
+      "authored_at": "2019-06-23T02:45:48Z",
+      "message": "2019-06-23"
+    },
+    {
+      "sha": "cc754b7d8f1ba1fdeb3487d42d545a623528e063",
+      "author_login": null,
+      "authored_at": "2019-06-13T09:33:36Z",
+      "message": "2019-06-13"
+    },
+    {
+      "sha": "5f7743f651160d2f0c41e0ca5824ba9ae04a6180",
+      "author_login": null,
+      "authored_at": "2019-06-12T08:09:30Z",
+      "message": "2019-06-12"
+    },
+    {
+      "sha": "5cb4b2a51df6d0ab050fdca1f647215029d49d26",
+      "author_login": "judasn",
+      "authored_at": "2019-05-31T14:36:35Z",
+      "message": "2019-05-31"
+    },
+    {
+      "sha": "6447cef047197c473c3c49a575800c933658ad87",
+      "author_login": null,
+      "authored_at": "2019-05-31T02:32:25Z",
+      "message": "2019-05-31"
+    },
+    {
+      "sha": "4000f6646c77cffb57e37dc2787de950aaf19b85",
+      "author_login": "judasn",
+      "authored_at": "2019-05-30T16:20:26Z",
+      "message": "2019-05-31"
+    },
+    {
+      "sha": "8d6879d3d9fdc30bb636160014836fff6115fb6a",
+      "author_login": "judasn",
+      "authored_at": "2019-05-30T15:30:21Z",
+      "message": "2019-05-30"
+    },
+    {
+      "sha": "4e7a01882aa04e6848ffe7d87c35e8df472d14de",
+      "author_login": null,
+      "authored_at": "2019-05-29T09:21:27Z",
+      "message": "2019-05-29"
+    },
+    {
+      "sha": "6b4f01aa480513dcff499666c63268b5374b66aa",
+      "author_login": null,
+      "authored_at": "2019-05-13T08:22:28Z",
+      "message": "2019-05-13"
+    },
+    {
+      "sha": "d206847075699dc8e8f05d86995a236211d701b5",
+      "author_login": null,
+      "authored_at": "2019-05-13T06:32:14Z",
+      "message": "2019-05-13"
+    },
+    {
+      "sha": "79e82dba3168792650906a9e97daa1a1a4a36d6a",
+      "author_login": null,
+      "authored_at": "2019-05-13T04:27:11Z",
+      "message": "2019-05-13"
+    },
+    {
+      "sha": "223b9c610e91c7f48a360018b1fd5428e576df2b",
+      "author_login": null,
+      "authored_at": "2019-05-07T03:30:01Z",
+      "message": "2019-05-07"
+    },
+    {
+      "sha": "f5aa85e220dbb2c61cc9c56ac905137c8e625172",
+      "author_login": null,
+      "authored_at": "2019-04-30T07:55:28Z",
+      "message": "2019-04-30"
+    },
+    {
+      "sha": "c457bd24c3a6e39fd5cf4650c03b224d4ebde2a6",
+      "author_login": null,
+      "authored_at": "2019-04-26T04:57:34Z",
+      "message": "2019-04-26"
+    },
+    {
+      "sha": "7e0391488b55f74bbdb3df58f5ba3af801449920",
+      "author_login": "judasn",
+      "authored_at": "2019-04-21T08:04:16Z",
+      "message": "2019-04-21"
+    },
+    {
+      "sha": "2c318df253789736bfaa24e4a0713714efd37cc4",
+      "author_login": "judasn",
+      "authored_at": "2019-04-20T05:54:30Z",
+      "message": "2019-04-20"
+    },
+    {
+      "sha": "f106cfb4cc4fc1cc4d955e126586f5f56f01c5cb",
+      "author_login": "judasn",
+      "authored_at": "2019-04-16T06:06:58Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "f2cf8a5a83d65204a0e49266ffbaf830f904e4bb",
+      "author_login": "judasn",
+      "authored_at": "2019-04-13T15:22:02Z",
+      "message": "2019-04-13"
+    },
+    {
+      "sha": "53c4e660f4e8243b94adb45c1acff793a2beb270",
+      "author_login": "judasn",
+      "authored_at": "2019-04-13T05:15:07Z",
+      "message": "2019-04-13"
+    },
+    {
+      "sha": "86ae11355f0b52e1199ce748e2febf50ae840ff8",
+      "author_login": null,
+      "authored_at": "2019-04-12T08:31:44Z",
+      "message": "2019-04-12"
+    },
+    {
+      "sha": "2a6c1aa8c9418681a7e6a14fd15d39560a7f8037",
+      "author_login": null,
+      "authored_at": "2019-04-11T06:13:46Z",
+      "message": "2019-04-11 mongo"
+    },
+    {
+      "sha": "d8f97bb2bd80c13db5799d455fc1eb3620a2e88b",
+      "author_login": null,
+      "authored_at": "2019-04-11T06:12:38Z",
+      "message": "2019-04-11 mongo"
+    },
+    {
+      "sha": "667b481dbe45a9d46981811fe5133711ee92cbeb",
+      "author_login": null,
+      "authored_at": "2019-04-11T05:49:25Z",
+      "message": "2019-04-11 mongo"
+    },
+    {
+      "sha": "5be37d37b1067de2b93b87c33741b5172e6df457",
+      "author_login": null,
+      "authored_at": "2019-03-25T09:06:29Z",
+      "message": "2019-03-25 补充 TPCC-MySQL"
+    },
+    {
+      "sha": "1072550e98ca6142ddf679c71f950bbe578a9948",
+      "author_login": "judasn",
+      "authored_at": "2019-03-24T15:17:07Z",
+      "message": "2019-03-24 补充 TPPC-MySQL"
+    },
+    {
+      "sha": "bbde6a08dcdee5169910a594e44453e748cc6c76",
+      "author_login": "judasn",
+      "authored_at": "2019-03-13T08:16:26Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "f45dfcc237e20196036bc89ceb05583f35d6d312",
+      "author_login": "judasn",
+      "authored_at": "2019-03-09T05:15:31Z",
+      "message": "2019-03-09 补充 ES GUI 客户端"
+    },
+    {
+      "sha": "2c3218cd7712b062fab1dfd3461a4e99d543b8b6",
+      "author_login": "judasn",
+      "authored_at": "2019-02-24T07:45:51Z",
+      "message": "Update Vim-Install-And-Settings.md"
+    },
+    {
+      "sha": "b29d7be1afba72b4d072f39e1c8cea94572ac0c4",
+      "author_login": "judasn",
+      "authored_at": "2019-02-11T14:29:42Z",
+      "message": "2019-02-11 完善 K8S"
+    },
+    {
+      "sha": "5ffb78e64d2a6cad612eae6d7f21c3292943b264",
+      "author_login": "judasn",
+      "authored_at": "2019-02-10T16:03:57Z",
+      "message": "2019-02-10 完善 K8S"
+    },
+    {
+      "sha": "ea85f55bbae2d0f6a995dcd240aa62021ac424c4",
+      "author_login": "judasn",
+      "authored_at": "2019-02-10T15:43:09Z",
+      "message": "2019-02-10 完善 K8S"
+    },
+    {
+      "sha": "1c77c2a0d2068f1e4ac92ec9885487d010103cd0",
+      "author_login": "judasn",
+      "authored_at": "2019-02-10T15:33:16Z",
+      "message": "2019-02-10 完善 K8S"
+    },
+    {
+      "sha": "4273bbe9fdb46933c0d1f1ef6b267209c76227ea",
+      "author_login": "judasn",
+      "authored_at": "2019-02-10T15:12:37Z",
+      "message": "2019-02-10 完善 K8S"
+    },
+    {
+      "sha": "1849cccfbcdeba8d6c8889e3e3bebd4d0554d92f",
+      "author_login": "judasn",
+      "authored_at": "2019-02-10T14:55:24Z",
+      "message": "2019-02-10 完善 K8S"
+    },
+    {
+      "sha": "6e4226de921c1f3991783577040c704998429708",
+      "author_login": "judasn",
+      "authored_at": "2019-02-01T15:29:36Z",
+      "message": "2019-02-01"
+    },
+    {
+      "sha": "90ea22b3296a936f38f8d757008021e574c99562",
+      "author_login": "judasn",
+      "authored_at": "2019-02-01T15:10:40Z",
+      "message": "2019-02-01"
+    },
+    {
+      "sha": "a8cbffae29d9c4521805335a860049f822c4d63e",
+      "author_login": "judasn",
+      "authored_at": "2019-02-01T15:01:53Z",
+      "message": "2019-02-01"
+    },
+    {
+      "sha": "4bfe839f1bc3e0ea2c90782961dfe40e16e1bbc7",
+      "author_login": "judasn",
+      "authored_at": "2019-02-01T14:49:59Z",
+      "message": "2019-02-01"
+    },
+    {
+      "sha": "06e4e0acb4b9bf0031beb29dbb7fff30a3165134",
+      "author_login": "judasn",
+      "authored_at": "2019-02-01T02:54:57Z",
+      "message": ":construction: K8S"
+    },
+    {
+      "sha": "8f01db3a8ce86f08caa1685c35b68e7fb5791e46",
+      "author_login": "judasn",
+      "authored_at": "2019-01-31T15:44:39Z",
+      "message": "2019-01-31"
+    },
+    {
+      "sha": "83581195d6bf13d6f338484113ba495af376b9ed",
+      "author_login": "judasn",
+      "authored_at": "2019-01-31T15:23:42Z",
+      "message": "2019-01-31"
+    },
+    {
+      "sha": "fb7c53d797d05be41b1bf6954317e105169159b7",
+      "author_login": "judasn",
+      "authored_at": "2019-01-31T15:05:25Z",
+      "message": "2019-01-31"
+    },
+    {
+      "sha": "aa91f4622fb12f0373940384c34a865d621a8ee2",
+      "author_login": "judasn",
+      "authored_at": "2019-01-31T05:43:01Z",
+      "message": ":construction: K8S"
+    },
+    {
+      "sha": "24076b9ee0c0f4051b62aecdd53ba2496a927154",
+      "author_login": "judasn",
+      "authored_at": "2019-01-14T14:38:46Z",
+      "message": "2019-01-14"
+    },
+    {
+      "sha": "5d8534bfddae266f257dca8df0c12071a6940bbc",
+      "author_login": "judasn",
+      "authored_at": "2019-01-14T14:28:12Z",
+      "message": "2019-01-14"
+    },
+    {
+      "sha": "8f202036f2c159834cceca9afba910d395ce1781",
+      "author_login": "judasn",
+      "authored_at": "2018-12-28T09:52:20Z",
+      "message": ":construction: Wormhole"
+    },
+    {
+      "sha": "02747b9e72a3ad2e6ef7b129a89acbe157d7ae60",
+      "author_login": "judasn",
+      "authored_at": "2018-12-28T09:47:45Z",
+      "message": ":construction: Wormhole"
+    },
+    {
+      "sha": "656f0cfd9c03d208d9b4fa896c1a7ca81b800023",
+      "author_login": "judasn",
+      "authored_at": "2018-12-28T09:32:09Z",
+      "message": ":construction: Wormhole"
+    },
+    {
+      "sha": "4f32322777c1d7903993d0165c9c9a131ccae085",
+      "author_login": "judasn",
+      "authored_at": "2018-12-28T09:30:40Z",
+      "message": ":construction: Wormhole"
+    },
+    {
+      "sha": "2d1498024c29598fd427f3d21717c31ff2f0854a",
+      "author_login": "judasn",
+      "authored_at": "2018-12-28T05:47:01Z",
+      "message": ":construction: Wormhole"
+    },
+    {
+      "sha": "ec40f6d8fad47c06b03ab18baa45769fde9b0fc5",
+      "author_login": "judasn",
+      "authored_at": "2018-12-27T10:06:25Z",
+      "message": ":construction: Ansible"
+    },
+    {
+      "sha": "6b01f97c3160120c488ba837e1a12c2c000eb4c7",
+      "author_login": "judasn",
+      "authored_at": "2018-12-27T09:12:33Z",
+      "message": ":construction: Flink"
+    },
+    {
+      "sha": "7f5687ecfa8c57ce380ae548c8e4083841b8440b",
+      "author_login": "judasn",
+      "authored_at": "2018-12-27T08:00:44Z",
+      "message": ":construction: Flink"
+    },
+    {
+      "sha": "4f0872cd70755aca34926fb3d090359c0a9acb9d",
+      "author_login": "judasn",
+      "authored_at": "2018-12-27T02:52:57Z",
+      "message": "Merge remote-tracking branch 'origin/master'"
+    },
+    {
+      "sha": "046d5cd089d2edaba4301515764423b67579ec6f",
+      "author_login": "judasn",
+      "authored_at": "2018-12-27T02:52:42Z",
+      "message": ":construction: Hacked"
+    },
+    {
+      "sha": "565006f1feafa406d6a1e96a3777beff9002dbc3",
+      "author_login": "judasn",
+      "authored_at": "2018-12-27T01:00:15Z",
+      "message": "Merge pull request #40 from fanofxiaofeng/patch-2"
+    },
+    {
+      "sha": "501691cf4a196abc91cb36dad4149ae6235c6ed5",
+      "author_login": "judasn",
+      "authored_at": "2018-12-26T09:23:42Z",
+      "message": ":construction: Kafka"
+    }
+  ],
+  "issues": [
+    {
+      "number": 61,
+      "title": "feat:1",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2025-05-09T06:57:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 59,
+      "title": "Can we bind Linux drivers in windows like touchpad driver audio driver etc",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-06-14T19:15:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 58,
+      "title": "Translation and Localization Support for Linux-Tutorial  project",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-09-21T04:28:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 57,
+      "title": "ununtu安装deb包出现依赖问题",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-05-11T06:54:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 56,
+      "title": "Linux内核学习资料：200+篇经典内核文章，100+篇内核论文，50+内核项目，500+道内核面试题，80+内核讲解视频",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-29T14:05:45Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 55,
+      "title": "fish shell",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-27T16:21:19Z",
+      "closed_at": "2021-08-01T18:17:08Z",
+      "first_response_at": null
+    },
+    {
+      "number": 53,
+      "title": "Linux",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-02-17T17:32:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 52,
+      "title": "Linux",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-10-22T10:25:57Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 51,
+      "title": "* */2 * * * service httpd restart #每隔两小时重启 apache  这条是有问题的",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-12-28T06:08:59Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 50,
+      "title": "修改文案",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-10-12T03:41:49Z",
+      "closed_at": "2019-11-05T07:03:51Z",
+      "first_response_at": null
+    },
+    {
+      "number": 49,
+      "title": "SSR-Client-Ubuntu",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-10-01T23:06:08Z",
+      "closed_at": "2019-11-15T03:50:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 48,
+      "title": "Does it support to config more than one server in config's file?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-08-02T06:13:48Z",
+      "closed_at": "2019-08-02T06:15:46Z",
+      "first_response_at": null
+    },
+    {
+      "number": 47,
+      "title": "update demo dockerfile.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-06-27T14:57:28Z",
+      "closed_at": "2019-07-21T11:53:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 46,
+      "title": "my.cnf 超链接打不开  显示github的404",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-05-28T09:18:53Z",
+      "closed_at": "2019-05-28T10:01:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 45,
+      "title": "kubernetes安装教程",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-05-21T09:15:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 44,
+      "title": "Merge pull request #1 from judasn/master",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-04-13T13:12:16Z",
+      "closed_at": "2019-04-13T13:13:44Z",
+      "first_response_at": null
+    },
+    {
+      "number": 43,
+      "title": "can not change default bash to zsh",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-02-22T08:18:26Z",
+      "closed_at": "2019-02-22T08:20:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 42,
+      "title": "请问docker里面的nginx logrotate如何配置？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2019-02-22T03:53:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 41,
+      "title": "Merge pull request #1 from judasn/master",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-02-05T08:04:53Z",
+      "closed_at": "2019-02-05T08:05:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 40,
+      "title": "修改错别字之类",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-12-25T10:59:39Z",
+      "closed_at": "2018-12-27T01:00:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 39,
+      "title": "疑似应该是 '.' (表示隐藏文件)",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-12-25T06:47:42Z",
+      "closed_at": "2018-12-25T10:20:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 38,
+      "title": "2018年11月29日00:13:57 igagix协同开发",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-11-28T16:19:19Z",
+      "closed_at": "2018-11-29T08:06:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 37,
+      "title": "nginx_check.sh",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-11-10T06:06:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 36,
+      "title": "install yum4",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-02T00:58:43Z",
+      "closed_at": "2018-12-20T08:44:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 35,
+      "title": "Update Redis-Install-And-Settings.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-04-11T02:11:22Z",
+      "closed_at": "2018-04-11T02:50:27Z",
+      "first_response_at": null
+    },
+    {
+      "number": 34,
+      "title": "Nginx无缝升级教程",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-16T06:35:43Z",
+      "closed_at": "2018-03-16T06:48:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 33,
+      "title": "Update Elasticsearch-Base.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-22T06:41:13Z",
+      "closed_at": "2018-02-22T06:58:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 32,
+      "title": "update samba",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-23T03:17:31Z",
+      "closed_at": "2018-01-23T03:31:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 31,
+      "title": "Merge pull request #1 from judasn/master",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-12T01:40:23Z",
+      "closed_at": "2018-01-12T01:45:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 30,
+      "title": "错别字",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2018-01-11T06:33:46Z",
+      "closed_at": "2018-03-08T01:46:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 29,
+      "title": "samba服务启动",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-10-27T07:06:18Z",
+      "closed_at": "2018-03-08T01:48:00Z",
+      "first_response_at": null
+    },
+    {
+      "number": 28,
+      "title": "Create LICENSE",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-10-09T09:39:42Z",
+      "closed_at": "2017-10-09T09:39:47Z",
+      "first_response_at": null
+    },
+    {
+      "number": 27,
+      "title": "mysql安装的my.cnf失效",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-10-02T15:02:27Z",
+      "closed_at": "2017-10-03T04:59:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 26,
+      "title": "df",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-09-18T09:26:21Z",
+      "closed_at": "2017-09-19T06:08:08Z",
+      "first_response_at": null
+    },
+    {
+      "number": 25,
+      "title": "he",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-09-18T09:04:39Z",
+      "closed_at": "2017-09-18T09:05:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 24,
+      "title": "test",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-09-18T08:57:26Z",
+      "closed_at": "2017-09-18T08:58:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 23,
+      "title": "网盘资源失效",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-08-17T11:20:53Z",
+      "closed_at": "2018-03-08T01:50:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 22,
+      "title": "建议作者把一些工具的作用也写上去",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-08-05T13:18:38Z",
+      "closed_at": "2017-09-21T01:29:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 21,
+      "title": "hello world",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-02T01:16:11Z",
+      "closed_at": "2017-08-03T01:35:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 20,
+      "title": "测试同步",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-20T06:53:00Z",
+      "closed_at": "2017-07-20T07:45:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 19,
+      "title": "建议作者，是否可以把这些东西整理放到 gitbook 上，方便大家查看。",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-06-28T03:27:03Z",
+      "closed_at": "2018-01-02T03:18:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 18,
+      "title": "怎么没有oracle的安装使用",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-06-26T09:23:50Z",
+      "closed_at": "2018-03-08T01:51:12Z",
+      "first_response_at": null
+    },
+    {
+      "number": 17,
+      "title": "Create Tomcat-Install-And-Settings.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-06-09T05:19:58Z",
+      "closed_at": "2017-06-09T05:44:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 16,
+      "title": "来观摩",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-06-07T06:16:37Z",
+      "closed_at": "2018-03-08T01:51:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 15,
+      "title": "fix zsh-syntax-highlighting简介",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-05-24T13:54:25Z",
+      "closed_at": "2017-05-26T01:03:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 14,
+      "title": "fix some typos",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-03-13T06:35:57Z",
+      "closed_at": "2017-03-13T07:29:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 13,
+      "title": "2017-01-29 我测试一下",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-01-29T06:54:38Z",
+      "closed_at": "2017-01-29T08:51:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 12,
+      "title": "Nginx启动的时候报错.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-01-10T07:59:49Z",
+      "closed_at": "2018-03-08T07:11:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 11,
+      "title": "Update Off-line-Yum-Install.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-07-08T05:36:34Z",
+      "closed_at": "2016-07-08T05:39:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 10,
+      "title": "Http11Nio2Protocol 启用后，出现 org.apache.tomcat.util.net.Nio2Endpoint$Acceptor.run Socket accept failed 错误",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2016-06-13T03:32:24Z",
+      "closed_at": "2018-03-08T01:51:46Z",
+      "first_response_at": null
+    },
+    {
+      "number": 9,
+      "title": "update by wenquan",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-03-24T06:55:02Z",
+      "closed_at": "2016-03-24T06:55:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 8,
+      "title": "update by wenquan",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-03-24T06:50:59Z",
+      "closed_at": "2016-03-24T06:51:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 7,
+      "title": "update",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-03-22T06:26:30Z",
+      "closed_at": "2016-03-22T08:34:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 6,
+      "title": "5.7.11版本 cmake的时候会爆   error COULD_NOT_FIND_BOOST",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2016-03-22T06:04:05Z",
+      "closed_at": "2018-03-08T01:52:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 5,
+      "title": "update by jike",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-03-21T08:08:34Z",
+      "closed_at": "2016-03-21T08:16:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 4,
+      "title": "2016-03-18YouMeek参与协同",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-03-18T00:50:56Z",
+      "closed_at": "2016-03-18T00:52:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 3,
+      "title": "更新linux基础命令",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-02-11T13:29:33Z",
+      "closed_at": "2016-02-12T03:25:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 2,
+      "title": "2016年2月5日增加CentOS安装图文教程",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-02-05T01:39:57Z",
+      "closed_at": "2016-02-05T01:40:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 1,
+      "title": "2016-1-7",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-01-07T09:05:43Z",
+      "closed_at": "2016-01-07T09:06:26Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "judasn",
+      "contributions": 826
+    },
+    {
+      "login": "satan31415",
+      "contributions": 12
+    },
+    {
+      "login": "cdk8s-zelda",
+      "contributions": 9
+    },
+    {
+      "login": "14251104246",
+      "contributions": 6
+    },
+    {
+      "login": "wenquan0hf",
+      "contributions": 4
+    },
+    {
+      "login": "fooofei",
+      "contributions": 3
+    },
+    {
+      "login": "mrdear",
+      "contributions": 2
+    },
+    {
+      "login": "JaredTan95",
+      "contributions": 1
+    },
+    {
+      "login": "mhchia",
+      "contributions": 1
+    },
+    {
+      "login": "YouMeek",
+      "contributions": 1
+    },
+    {
+      "login": "anonymouss",
+      "contributions": 1
+    },
+    {
+      "login": "xuejl",
+      "contributions": 1
+    }
+  ],
+  "releases": [],
+  "collected_at": "2026-11-30T18:00:06.538674Z"
+}
