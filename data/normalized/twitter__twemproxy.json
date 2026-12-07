@@ -1,0 +1,1755 @@
+{
+  "full_name": "twitter/twemproxy",
+  "owner": "twitter",
+  "name": "twemproxy",
+  "url": "https://github.com/twitter/twemproxy",
+  "description": "A fast, light-weight proxy for memcached and redis",
+  "primary_language": "C",
+  "topics": [],
+  "license_spdx": "Apache-2.0",
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 12334,
+  "forks": 2023,
+  "open_issues": 196,
+  "created_at": "2012-02-22T16:53:58Z",
+  "pushed_at": "2024-03-29T03:09:06Z",
+  "updated_at": "2026-12-04T21:58:34Z",
+  "commits": [
+    {
+      "sha": "60aaf855ba2e15e20d0efbe440c8ff071b719580",
+      "author_login": "TysonAndre",
+      "authored_at": "2022-10-06T02:22:22Z",
+      "message": "Merge pull request #396 from ton31337/feature/add_socket_reuseport"
+    },
+    {
+      "sha": "3c9cec1d44491daf2abcc860a1efe9666e9fe6fb",
+      "author_login": null,
+      "authored_at": "2015-08-04T22:11:49Z",
+      "message": "Add SO_REUSEPORT support to socket"
+    },
+    {
+      "sha": "c3f433b86bb0a90e96a1f50d356e3e77c2e26f3b",
+      "author_login": "kukey",
+      "authored_at": "2021-09-26T15:44:56Z",
+      "message": "fix parse eval on SW_ARG2 calculate r->rlen error (#654)"
+    },
+    {
+      "sha": "0cf49ad3f2f848c20be1710f4ee358a7abca1680",
+      "author_login": "manjuraj",
+      "authored_at": "2021-08-31T22:02:30Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "21e923f40ced7b2fb6ce68600856b1044f60c473",
+      "author_login": "manjuraj",
+      "authored_at": "2021-08-31T22:01:03Z",
+      "message": "Adding Tyson Andre to the Committer list"
+    },
+    {
+      "sha": "894d78378c0720642184e5bbfcb718bb179dd7ce",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-13T16:07:01Z",
+      "message": "Merge pull request #643 from twitter/release-0.5.0"
+    },
+    {
+      "sha": "ca45646e4e976fa42231fa7114f2cab504e60706",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-13T16:00:48Z",
+      "message": "Release twemproxy 0.5.0"
+    },
+    {
+      "sha": "7fb53c512dfde1385ade98a59188043c78768ce7",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-06T13:52:28Z",
+      "message": "[skip ci] Rephrase google drive link in README"
+    },
+    {
+      "sha": "3dddc2b9bb8041ecceff340c6fb12f9d47e45df0",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-06T13:45:53Z",
+      "message": "Merge pull request #640 from twitter/release-0.5.0-RC1"
+    },
+    {
+      "sha": "f852ffa9c041116b04db8508d84d40bca7df784c",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T19:24:34Z",
+      "message": "Create a 0.5.0-RC1 release."
+    },
+    {
+      "sha": "329e1ab30df19dc81e5eec2752c4928a9cc7345e",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T23:32:12Z",
+      "message": "Merge pull request #641 from twitter/tests-compilation-misc"
+    },
+    {
+      "sha": "cfeb446c7cd9e2ca12d80e87c6f39a4aaff859b8",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T23:19:05Z",
+      "message": "Add miscellaneous tests, fix compilation warnings"
+    },
+    {
+      "sha": "f46d1b85fb5ff670c6015ac8ab8ab519a4a40461",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T22:18:30Z",
+      "message": "Merge pull request #639 from twitter/doc-updates"
+    },
+    {
+      "sha": "b4f000bd0cb0fb7e50341742411fb056f84badda",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T22:17:38Z",
+      "message": "[skip ci] Update documentation of ci/Dockerfile"
+    },
+    {
+      "sha": "9e0a11b9fac916c6d657ba27407b213d39591c92",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T22:05:32Z",
+      "message": "Update `make check` bugs reporting address to be github issues"
+    },
+    {
+      "sha": "fb66ae73ddc2deb5027fdde06587712f7394f403",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T22:05:01Z",
+      "message": "Adapt unit tests from redis-check.sh"
+    },
+    {
+      "sha": "b649777f3e32a8ec47b2ee59595ca1e49f6b6602",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T21:24:17Z",
+      "message": "[skip ci] Link to documentation of how to read stats from the stats port"
+    },
+    {
+      "sha": "0a0a1ecd90e617bcb8a8f07002ab61dd25a76e1c",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:52:16Z",
+      "message": "Merge pull request #638 from twitter/doc-updates"
+    },
+    {
+      "sha": "93f3dd989bcdd38f8810e61a616bab6e74e66bb5",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:43:21Z",
+      "message": "Add instructions on running unit tests, docker checks."
+    },
+    {
+      "sha": "c26092e2e90679fbe15ba3936469636087c2d450",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:36:36Z",
+      "message": "Rename travis.sh to test_in_docker.sh"
+    },
+    {
+      "sha": "71f9950a92a2f4eec94b18c10cfb23d561df04e2",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:34:39Z",
+      "message": "[skip ci] Document tcpkeepalive in README, update setting descriptions."
+    },
+    {
+      "sha": "dd81b7872e93d1a8c91837635678e0c9edc201d9",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:28:39Z",
+      "message": "[skip ci] Remove outdated ppa link from README"
+    },
+    {
+      "sha": "4cb2e8681d10dc7af27eaf82337052bcd11aef23",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:24:16Z",
+      "message": "Merge pull request #637 from twitter/stats-listen"
+    },
+    {
+      "sha": "be8fa000d33d8924a38423627afa4bfde06f0c70",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:22:39Z",
+      "message": "[skip ci] Update README descriptions of distributions"
+    },
+    {
+      "sha": "2d491790dfa1d1c6f579ac72059493222a0c3190",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T20:17:28Z",
+      "message": "Make error messages starting the stats server clearer"
+    },
+    {
+      "sha": "4700e93c7674c56f4105953a2a65075e306348e2",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T19:46:50Z",
+      "message": "Merge pull request #636 from twitter/fix-bulk-parsing"
+    },
+    {
+      "sha": "f95c0ab7dcd2d098b77ad4f91bcce1b85a26cec5",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-04T19:39:21Z",
+      "message": "Fix possible crash copying malformed memcache value responses"
+    },
+    {
+      "sha": "c3639c504fe927ea00c0f4bb76512686286dd415",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T19:03:53Z",
+      "message": "Merge pull request #635 from twitter/update-changelog"
+    },
+    {
+      "sha": "4bd87c0f7e0e87b2a4062402119046f7d2c5117e",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T19:00:52Z",
+      "message": "Update the changelog"
+    },
+    {
+      "sha": "1653924a74e38023c2fa9a7a8291e46dc8d3e718",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T18:35:32Z",
+      "message": "Merge pull request #634 from twitter/test"
+    },
+    {
+      "sha": "848d7c1635ed8c6251a68fac67c3206cecec0878",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T14:10:23Z",
+      "message": "Test edge cases of parsing memcache/redis protocol"
+    },
+    {
+      "sha": "11656756d702745d1c6e39c5512c53210ccc7c27",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T14:00:43Z",
+      "message": "Merge pull request #632 from twitter/support-memcache-version"
+    },
+    {
+      "sha": "84733fc875c61dffd0a377e4b5eaa2284338bc7c",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T13:35:31Z",
+      "message": "Support memcache 'version' request, add memcache tests"
+    },
+    {
+      "sha": "85f98759aec5d46b4a675333218c282e595c23cc",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T12:51:14Z",
+      "message": "Merge pull request #630 from twitter/clang-warning"
+    },
+    {
+      "sha": "50b6c8d48b8ddf60bcd5ba54f9dd7a5a6a203107",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T12:31:08Z",
+      "message": "Avoid warning about implicit loss of precision in clang"
+    },
+    {
+      "sha": "82c2052406f36c456e0f25fcae937aa939d06354",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T02:05:43Z",
+      "message": "Merge pull request #629 from twitter/logging-improvement"
+    },
+    {
+      "sha": "da3c4b45961da2d33696ca7038d6887b646c45f0",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T01:59:12Z",
+      "message": "Update ChangeLog"
+    },
+    {
+      "sha": "60252e1b971d8255e9e19e58c4548ba8b44e0c94",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T01:56:49Z",
+      "message": "Skip hashing and dispatching keys for single server pools"
+    },
+    {
+      "sha": "a5e58a437219160d5fc62fa62c66c2d480d12320",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T01:52:06Z",
+      "message": "Log the async event backend used in the version/help output"
+    },
+    {
+      "sha": "9339bcf2444b030d69722717b27db049331fab04",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T01:06:26Z",
+      "message": "Merge pull request #628 from twitter/const-values"
+    },
+    {
+      "sha": "b7177baf46f176ca2e20529fa6f02e97b2c6ef4f",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:55:24Z",
+      "message": "Use the renamed redis repo url in CI docker build"
+    },
+    {
+      "sha": "219d16776f9b3a7aca6a0855dc888a1a67e3121f",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:47:05Z",
+      "message": "Add const qualifier"
+    },
+    {
+      "sha": "abb362355eac054102a336bc18e4bb11a02dcc07",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:35:11Z",
+      "message": "Add more const annotations"
+    },
+    {
+      "sha": "04401122be7cabd4b3a4407d1beab05596307f0d",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:28:22Z",
+      "message": "Make static variables const where usage is const"
+    },
+    {
+      "sha": "ca2683f48ea11e6fb643c5ed785d64db8ddecfc2",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:15:15Z",
+      "message": "Update tests"
+    },
+    {
+      "sha": "ef03bf9f5364bae4eb76d30c35d65f4a30721440",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:15:28Z",
+      "message": "Add constant qualifiers."
+    },
+    {
+      "sha": "35ee7a39b805738c4579bca2a5f0dde08b6cadba",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T23:36:25Z",
+      "message": "Add more const flags"
+    },
+    {
+      "sha": "d627f53d0e1f1b48779df4457c5cb191b017eaac",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T22:08:23Z",
+      "message": "Make pointers const qualified where possible"
+    },
+    {
+      "sha": "4b33ca8b31fb3f0f15f8c2f08050263977c0d8a1",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-03T00:51:55Z",
+      "message": "Merge pull request #623 from twitter/update-tests"
+    },
+    {
+      "sha": "9022647b74f28810f1798919cff08b0236c2c9ab",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T14:10:16Z",
+      "message": "Update tests"
+    },
+    {
+      "sha": "42c2a1d07102313432a152b1bd7b15b1e7520c96",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T13:58:11Z",
+      "message": "Merge pull request #570 from erikwebb/patch-1"
+    },
+    {
+      "sha": "d486c11eb690b042bb71cda3c1d68fe0d56ed03e",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T02:23:54Z",
+      "message": "Merge pull request #622 from twitter/python-memcached-outdated"
+    },
+    {
+      "sha": "2e28feb6ca9ee092bdc340197363c9c02aa1c034",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T02:19:14Z",
+      "message": "[skip ci] Remove reference to outdated python-memcached version"
+    },
+    {
+      "sha": "cb0db33be813d4e219b347bf839bffac6623a3d5",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T02:08:07Z",
+      "message": "Merge pull request #541 from essanpupil/master"
+    },
+    {
+      "sha": "67e11241549672841d04091ab7568d839bc77bc2",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T01:15:45Z",
+      "message": "Merge pull request #619 from twitter/fix-logging-crash"
+    },
+    {
+      "sha": "34dcc49fbb9519e68233a809b9f842e4e65cafe8",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-02T01:01:16Z",
+      "message": "Fix a crash seen when logging redis `COMMAND` in recent patches"
+    },
+    {
+      "sha": "c741bf1613c196e1ae38288ed4b75b3e07ce5881",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T21:22:03Z",
+      "message": "Merge pull request #616 from twitter/extract_redis_commands_argcounts"
+    },
+    {
+      "sha": "92587165743ed83cc70c3e251202e7d87f73a9a6",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T21:17:03Z",
+      "message": "[skip ci] Add script to extract redis key/arg count ranges"
+    },
+    {
+      "sha": "db2e64210dd583274509d68be9892cc853b1ec46",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T21:06:18Z",
+      "message": "Merge pull request #615 from ifwe/twitter-update-checks"
+    },
+    {
+      "sha": "1239ef9e2f14f954b0f5da22369c0d994a347e45",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T21:04:10Z",
+      "message": "[skip ci] Update documentation of supported redis commands"
+    },
+    {
+      "sha": "709de0181584da82d178193d31a02f936dda891a",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T20:40:24Z",
+      "message": "Fix compilation warnings about log sprintf format strings"
+    },
+    {
+      "sha": "3f7cc0c7a934a7c69c23885d597637357d8aef79",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T13:40:04Z",
+      "message": "Update libyaml to 0.2.5, strictly check compiler warnings in CI"
+    },
+    {
+      "sha": "60060651c2057ad00f01d65a329203e4e03cdaf0",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T03:36:42Z",
+      "message": "Merge pull request #613 from ifwe/twitter-support-new-redis-commands-followup"
+    },
+    {
+      "sha": "7e131f825e6d8605f7ce27e702079429592d8f04",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T02:31:06Z",
+      "message": "Followup for new redis commands and multibulk support"
+    },
+    {
+      "sha": "746216cbecb51d2d872c397983f60491f5b5d57e",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T02:03:18Z",
+      "message": "Merge pull request #612 from ifwe/twitter-fix-multibulk"
+    },
+    {
+      "sha": "523348f69111a220f4dc2bb4fef87ff130ba2b88",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T01:48:39Z",
+      "message": "Update the changelog"
+    },
+    {
+      "sha": "621e7d6eff9878bab4e2db45874821c78d44c579",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T01:33:03Z",
+      "message": "Support arbitrarily nested redis multibulks"
+    },
+    {
+      "sha": "f3876579518eae632fddf17cc247836cf7f4144b",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-05-01T21:08:08Z",
+      "message": "Add c unit test of multi-bulk result parsing"
+    },
+    {
+      "sha": "f08bcfc6c192b0e2c93b72da663d88fe9caaf842",
+      "author_login": "qingping209",
+      "authored_at": "2021-05-01T21:05:26Z",
+      "message": "Make twemproxy able to parse nested multibulks"
+    },
+    {
+      "sha": "2e4f1c796917c707b4558e129a5de221c418d88c",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T01:30:48Z",
+      "message": "Merge pull request #599 from ifwe/twitter-support-more-commands"
+    },
+    {
+      "sha": "c71cb037332a644f056571b3bf8ac6fb18abf13e",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-16T13:00:47Z",
+      "message": "Update docs"
+    },
+    {
+      "sha": "4b81d66ce66803a696547830a7aab18e3984da75",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-16T00:29:42Z",
+      "message": "Remove BITOP operation destkey key ..., add missing command parser"
+    },
+    {
+      "sha": "77f033a4f2e29411ef2892808cad7bc807380bf6",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-15T13:28:09Z",
+      "message": "Support various commands from newer redis versions"
+    },
+    {
+      "sha": "ace7c2db5c5fa518534d14f8011c204d3f6a0064",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T01:09:01Z",
+      "message": "Merge pull request #611 from ifwe/twitter-fix-redis-err-no-space"
+    },
+    {
+      "sha": "7a4e7ada05b648c7ce096bc12654e257a86c8e91",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T00:42:05Z",
+      "message": "Update changelog entries"
+    },
+    {
+      "sha": "b97f720c035d586aa75c079ed04c8af6aa0c3bf0",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-05-01T20:48:37Z",
+      "message": "Fix parsing of error message without space"
+    },
+    {
+      "sha": "cb6c56442c8c9f55f9645c1bd0ca798b1ec1289f",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T00:43:06Z",
+      "message": "Merge pull request #610 from ifwe/twitter-add-unit-test"
+    },
+    {
+      "sha": "0b98d99fa0e771f412d79fe3e70060bf0f8ad1ff",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T00:26:08Z",
+      "message": "Sync changes to Dockerfile, install redis-py 3.5.3"
+    },
+    {
+      "sha": "25d540df70b23d6386b8870e49666d008b594651",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-07-01T00:11:14Z",
+      "message": "Add various unit tests and integration tests"
+    },
+    {
+      "sha": "cb81d61ae3fa03a634fe331c546995ec7e3c0464",
+      "author_login": null,
+      "authored_at": "2018-11-22T03:27:00Z",
+      "message": "FIX: increase the host length to 273 in ketama_update, check the hostlen and make sure hostlen is equal or less than KETAMA_MAX_HOSTLEN"
+    },
+    {
+      "sha": "d81d8c4b040db48712c03901d091c2dba8c12750",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T16:36:13Z",
+      "message": "Merge pull request #545 from TysonAndre/unset-perm-twitter"
+    },
+    {
+      "sha": "0984586fdc701844eed3712cc105208a328c9def",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T16:35:52Z",
+      "message": "Merge pull request #595 from ifwe/twitter-use-nservers-instead-of-ncontinuum"
+    },
+    {
+      "sha": "14bac4052bdf348db8727ff8dc8b4e28dd3abcee",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T16:35:11Z",
+      "message": "Follow c style guide"
+    },
+    {
+      "sha": "3558a3901ac3e760aefe36102ef9f08ece232e5f",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T17:54:20Z",
+      "message": "Don't fragment memcache get commands with a single key"
+    },
+    {
+      "sha": "8ebfd61114ea3e154d14522b5b8e3a6ad847df0d",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-02-24T14:36:51Z",
+      "message": "Use nservers instead of ncontinuum"
+    },
+    {
+      "sha": "f96e354e2a46842a37fcf740f1c442d19e216f42",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T13:37:38Z",
+      "message": "Merge pull request #601 from ifwe/twitter-clangformat"
+    },
+    {
+      "sha": "eca60d6d76183ec6318934047f049fdf7502822a",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T13:36:18Z",
+      "message": "Merge pull request #597 from ifwe/twitter-dns-lookup-error-tolerance"
+    },
+    {
+      "sha": "95e8de5008d9dc33502276342f4da2290c8c96c3",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T13:35:54Z",
+      "message": "Merge pull request #607 from twitter/twitter-switch-github-actions"
+    },
+    {
+      "sha": "05032cef107f6b128157cf69cf0f45d7a3ee1cd4",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T13:32:20Z",
+      "message": "Switch to GitHub actions for builds"
+    },
+    {
+      "sha": "0667d618d80248ef20dd32bd7e2af99b9ff6bbac",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-03-19T20:23:55Z",
+      "message": "Don't hang for dns error responding to fragmented requests"
+    },
+    {
+      "sha": "5c2a3730540b2bfc8aa8209ef5933400be9807cc",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-06-30T13:27:20Z",
+      "message": "Merge pull request #598 from ifwe/update-unit-tests"
+    },
+    {
+      "sha": "8caa0a20afb67d59f4a06b0c1fb6b98224a67269",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T21:19:51Z",
+      "message": "Update test of auth for redis 6+"
+    },
+    {
+      "sha": "d2241070247396a6f9e7521ccff3d5ebb995d35b",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T20:54:37Z",
+      "message": "Fix second check"
+    },
+    {
+      "sha": "e25f23e18970c56054fa6a5dd6e99fafa7898a10",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T20:02:21Z",
+      "message": "Start using github workflow to build branches and PRs"
+    },
+    {
+      "sha": "96a9fbdc69a121c66bd92f15e87d598a76883ef0",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T19:33:47Z",
+      "message": "Remove accidentally committed file"
+    },
+    {
+      "sha": "3140cda914633039753ea7f8e8733cd054d35dea",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T19:23:50Z",
+      "message": "Add nosetests_verbose.sh script"
+    },
+    {
+      "sha": "973ef777297500c1dfe761144485e5652be4f18a",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-04-09T19:18:31Z",
+      "message": "Fix failing unit tests, run in Docker"
+    },
+    {
+      "sha": "1fde0f4717823fabdd01cdb664f69b70aa8298c7",
+      "author_login": "manjuraj",
+      "authored_at": "2021-05-12T13:41:57Z",
+      "message": "Merge pull request #602 from ifwe/twitter-editorconfig"
+    },
+    {
+      "sha": "0421ad35d7a664aa71fd76fef77aac352c405f34",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-05-11T01:37:52Z",
+      "message": "[skip ci] Add .editorconfig"
+    },
+    {
+      "sha": "f68f86cf205d529f947d3025be6e8803b7302a1e",
+      "author_login": "TysonAndre",
+      "authored_at": "2021-05-11T01:37:45Z",
+      "message": "Fix typo in c style guide"
+    }
+  ],
+  "issues": [
+    {
+      "number": 700,
+      "title": "Fix out-of-bounds read when formatting INT64_MIN",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-12-05T11:35:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 699,
+      "title": "Copy length-delimited strings with memcpy, not strndup",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2026-12-05T11:15:49Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 698,
+      "title": "Capcut",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-11-07T23:29:38Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 697,
+      "title": "https://github.com/twitter/twemproxy/issues/new/choose",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2026-06-30T17:18:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 696,
+      "title": "test ci exploit",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2026-03-17T11:16:06Z",
+      "closed_at": "2026-03-19T09:23:25Z",
+      "first_response_at": null
+    },
+    {
+      "number": 695,
+      "title": "Upgrade GitHub Actions for Node 24 compatibility",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2025-12-16T16:41:44Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 694,
+      "title": "Ability to log changes to pools (such as server ejections or re-adds) without enabling extremely verbose logging",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2025-03-11T22:15:09Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 693,
+      "title": "我想问下twemproxy是否支持平滑重启",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-12-25T09:28:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 687,
+      "title": "这个工具支持 redis 双向实时同步吗？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2024-07-12T09:43:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 686,
+      "title": "Fix 2 typos in [configure.ac]",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2024-03-29T03:09:05Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 684,
+      "title": "Add select 0 support",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2024-02-28T15:58:58Z",
+      "closed_at": "2024-02-28T15:59:17Z",
+      "first_response_at": null
+    },
+    {
+      "number": 683,
+      "title": "fuzzing integration in oss-fuzz",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2023-04-19T14:34:15Z",
+      "closed_at": "2023-07-19T03:45:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 682,
+      "title": "nutcracker sets umask only upon daemonization",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-04-04T17:45:17Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 681,
+      "title": "Getting error \"\" Redis connection lost and commands aborted in uncertain state. They might have been processed.\"'",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-02-24T11:24:23Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 680,
+      "title": "Murmur implementation is not endian/alignment-neutral",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-02-11T20:35:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 679,
+      "title": "Do not ship/install \"test_all\"",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2023-02-11T16:37:49Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 678,
+      "title": "redis scan command support",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-01-04T11:39:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 677,
+      "title": "redis script command support",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2023-01-04T07:32:07Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 676,
+      "title": "add redis script command support",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2022-12-23T08:55:38Z",
+      "closed_at": "2023-01-04T06:51:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 675,
+      "title": "memcached replication (with consistant hash)",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-11-24T10:49:09Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 674,
+      "title": "Q: still copy after each msg_parsed??",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-23T07:23:42Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 673,
+      "title": "possible bug in slots count reported in verbose logging statement",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-20T11:37:30Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 672,
+      "title": "error logs: NC_ request",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-17T03:26:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 671,
+      "title": "Question: Can we pass/upload configuration file through web browser?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-14T23:49:24Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 670,
+      "title": "twemproxy支持blpop指令么？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-08-03T08:35:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 669,
+      "title": "add HRANDFIELD ",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-05-28T08:15:04Z",
+      "closed_at": "2022-06-01T09:33:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 668,
+      "title": "we have Redis Cluster ，what's twemproxy usage for Redis now？",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-05-11T08:43:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 667,
+      "title": "Building release 0.5.0 on OpenBSD 7.0 fails with `ld: error: undefined symbol: backtrace`",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-04-26T13:55:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 666,
+      "title": "Not working redis-sentinel-feature",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-04-12T03:16:59Z",
+      "closed_at": "2023-01-12T06:53:32Z",
+      "first_response_at": null
+    },
+    {
+      "number": 665,
+      "title": "Twemproxy does not release memory for mbufs: Free list garbage collection approach",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-02-25T15:11:43Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 664,
+      "title": "Monotonically Increasing CPU usage for redis proxy",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2022-02-24T17:51:12Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 663,
+      "title": "Cross Region Replication Support",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-02-24T08:09:38Z",
+      "closed_at": "2022-03-08T11:43:08Z",
+      "first_response_at": null
+    },
+    {
+      "number": 662,
+      "title": "Invalid argument when hmset",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2022-02-10T10:03:58Z",
+      "closed_at": "2022-02-11T02:30:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 661,
+      "title": "command with no keys, the return value is inconsistent with redis",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-12-30T11:13:29Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 660,
+      "title": "Reduce one syscal for fcntl",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2021-12-09T03:40:31Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 659,
+      "title": "heap-buffer-overflow (WRITE of size 1) in string_copy() ",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-09T12:15:11Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 658,
+      "title": "Merge upstream 0.5.0",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-11-09T04:44:38Z",
+      "closed_at": "2021-11-09T04:45:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 657,
+      "title": "May I use redis-bloom modules with twemproxy?",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-11-08T07:48:45Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 656,
+      "title": "conf: unknown section: memcached at depth",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-10-12T01:32:18Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 655,
+      "title": "Hash and distribution algorithms get calculated incorrectly",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-09-28T10:36:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 654,
+      "title": "fix parse eval on SW_ARG2 caclulate r->rlen error",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-09-25T15:03:32Z",
+      "closed_at": "2021-09-26T15:44:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 653,
+      "title": "Add monitor feature",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2021-09-22T13:48:46Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 652,
+      "title": "add monitor feature",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-09-21T05:47:54Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 651,
+      "title": "add slowlog feature",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-09-21T05:44:29Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 650,
+      "title": "add Redis OBJECT command support",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-08-29T08:36:33Z",
+      "closed_at": "2021-09-13T01:23:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 649,
+      "title": "parsed unsupported command 'OBJECT'",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-08-25T02:09:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 648,
+      "title": "Custom key Distribution mode to prefer redis replica/slave as the backend server over the master",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-08-23T18:18:51Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 647,
+      "title": "Look into support for secure TLS connections to memcached/redis servers",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-08-12T14:04:08Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 646,
+      "title": "`Error: Server at xyz not available\\n at Client.memcachedCommand [as command]` in nodejs with Memcached",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-08-12T05:25:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 645,
+      "title": "Look into support for redis RESP 3",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-08-10T01:15:53Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 644,
+      "title": "After merging redis sentinel patches+fixes, add an option to disable overwriting the original file",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-14T18:27:15Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 643,
+      "title": "Release twemproxy 0.5.0",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-13T16:03:06Z",
+      "closed_at": "2021-07-13T16:07:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 642,
+      "title": "Avoid copying error message to limited size buffer to log",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2021-07-06T17:30:04Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 641,
+      "title": "Add miscellaneous tests, fix compilation warnings",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-04T23:22:35Z",
+      "closed_at": "2021-07-04T23:32:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 640,
+      "title": "Release twemproxy 0.5.0-RC1",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-04T22:34:39Z",
+      "closed_at": "2021-07-06T13:45:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 639,
+      "title": "Update unit test for redis/memcache request testing",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-04T22:08:20Z",
+      "closed_at": "2021-07-04T22:18:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 638,
+      "title": "Update documentation on running tests, config options, etc.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-04T20:45:46Z",
+      "closed_at": "2021-07-04T20:52:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 637,
+      "title": "Make error messages starting the stats server clearer",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-04T20:20:29Z",
+      "closed_at": "2021-07-04T20:24:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 636,
+      "title": "Fix possible crash copying malformed memcache value responses",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-04T19:43:16Z",
+      "closed_at": "2021-07-04T19:46:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 635,
+      "title": "Update the changelog",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-03T19:01:25Z",
+      "closed_at": "2021-07-03T19:03:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 634,
+      "title": "Test edge cases of parsing memcache/redis protocol",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-03T16:21:01Z",
+      "closed_at": "2021-07-03T18:35:33Z",
+      "first_response_at": null
+    },
+    {
+      "number": 633,
+      "title": "Add C unit tests of rejecting malformed requests/responses",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-03T13:41:22Z",
+      "closed_at": "2021-07-04T20:24:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 632,
+      "title": "Support memcache 'version' request, add memcache tests",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-03T13:39:38Z",
+      "closed_at": "2021-07-03T14:00:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 631,
+      "title": "Support memcached get-and-touch commands (`gat exptime key*`, `gats exptime key*`",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-03T13:18:11Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 630,
+      "title": "Avoid warning about implicit loss of precision in clang",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-03T12:34:12Z",
+      "closed_at": "2021-07-03T12:51:14Z",
+      "first_response_at": null
+    },
+    {
+      "number": 629,
+      "title": "Improve single-server pool efficiency, log event backend with version",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-03T02:02:17Z",
+      "closed_at": "2021-07-03T02:05:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 628,
+      "title": "Add const value qualifiers for C functions where applicable",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-03T00:53:16Z",
+      "closed_at": "2021-07-03T01:06:26Z",
+      "first_response_at": null
+    },
+    {
+      "number": 627,
+      "title": "Add a test of 32-bit builds, ensure 32-bit builds have no compiler warnings",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T18:43:52Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 626,
+      "title": "Document how/when to run twemproxy in multiple independent processes",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T18:32:16Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 625,
+      "title": "Look into whether ppa is still being maintained, remove link from README if it isn't",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T18:27:00Z",
+      "closed_at": "2021-07-04T20:52:17Z",
+      "first_response_at": null
+    },
+    {
+      "number": 624,
+      "title": "Add C `const` value qualifier where safe in function signatures",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T14:40:23Z",
+      "closed_at": "2021-07-04T18:39:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 623,
+      "title": "Update tests",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-02T14:11:14Z",
+      "closed_at": "2021-07-03T00:51:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 622,
+      "title": "[skip ci] Remove reference to outdated python-memcached version",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-02T02:23:30Z",
+      "closed_at": "2021-07-02T02:23:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 621,
+      "title": "Document all nc_conf.c settings in readme (tcpkeepalive, etc)",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T02:07:35Z",
+      "closed_at": "2021-07-04T20:52:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 620,
+      "title": "Check if twemproxy supports all functionality in https://github.com/memcached/memcached/blob/master/doc/protocol.txt",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-07-02T01:41:47Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 619,
+      "title": "Fix a crash seen when logging redis `COMMAND` in recent patches",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-02T01:03:01Z",
+      "closed_at": "2021-07-02T01:15:46Z",
+      "first_response_at": null
+    },
+    {
+      "number": 618,
+      "title": "Make error for failing to listen on stats port less confusing (nc_stats.c:846 listen on m 4 failed: Address already in use)",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-01T23:33:14Z",
+      "closed_at": "2021-07-04T20:24:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 617,
+      "title": "Document updates to test steps in README",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-01T23:26:11Z",
+      "closed_at": "2021-07-04T20:52:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 616,
+      "title": "[skip ci] Add script to extract redis key/arg count ranges",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-01T21:21:12Z",
+      "closed_at": "2021-07-01T21:22:03Z",
+      "first_response_at": null
+    },
+    {
+      "number": 615,
+      "title": "Fail GitHub actions builds on new compiler warnings, warn about incorrect log format strings",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-01T21:02:07Z",
+      "closed_at": "2021-07-01T21:06:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 614,
+      "title": "Update notes/ markdown files to reflect currently supported commands, etc.",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-07-01T03:37:24Z",
+      "closed_at": "2021-07-01T21:06:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 613,
+      "title": "Followup for new redis commands and multibulk support",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-01T02:37:22Z",
+      "closed_at": "2021-07-01T03:36:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 612,
+      "title": "Fix processing of redis multibulk (nested array) responses (from eval, new commands, etc)",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-01T01:49:34Z",
+      "closed_at": "2021-07-01T02:03:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 611,
+      "title": "Fix parsing of redis error message without space",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-01T00:53:28Z",
+      "closed_at": "2021-07-01T01:09:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 610,
+      "title": "Add various unit tests and integration tests",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-07-01T00:20:50Z",
+      "closed_at": "2021-07-01T00:43:07Z",
+      "first_response_at": null
+    },
+    {
+      "number": 609,
+      "title": "Update changelog for future 0.4.2 release",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-06-30T16:56:07Z",
+      "closed_at": "2021-07-01T23:10:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 608,
+      "title": "Plans for upcoming twemproxy release lines",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-06-30T14:05:20Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 607,
+      "title": "Switch to GitHub actions for builds",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-06-30T13:34:51Z",
+      "closed_at": "2021-06-30T13:35:54Z",
+      "first_response_at": null
+    },
+    {
+      "number": 606,
+      "title": "WIP: Attempt to enable github actions",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-06-30T13:22:13Z",
+      "closed_at": "2021-06-30T13:23:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 605,
+      "title": "Add INFO comamnd",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-06-29T09:50:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 604,
+      "title": "Do not remove ejected servers from the hash ring",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2021-06-14T22:58:19Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 603,
+      "title": "total_connnections_received still high even after using twemproxy",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-05-19T10:31:19Z",
+      "closed_at": "2021-05-19T12:06:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 602,
+      "title": "Add editorconfig matching the c style guide, fix typos in c style guide",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-05-11T02:41:59Z",
+      "closed_at": "2021-05-12T13:41:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 601,
+      "title": "Add a clang-format file approximating the c style guide",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-05-11T02:38:22Z",
+      "closed_at": "2021-06-30T13:37:38Z",
+      "first_response_at": null
+    },
+    {
+      "number": 600,
+      "title": "nc_redis.c:1092 parsed unsupported command 'any command'",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-04-17T04:22:20Z",
+      "closed_at": "2021-07-01T23:29:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 599,
+      "title": "Support various commands from newer redis versions",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-04-15T13:40:21Z",
+      "closed_at": "2021-07-01T01:30:49Z",
+      "first_response_at": null
+    },
+    {
+      "number": 598,
+      "title": "Fix failing unit tests, run in Docker",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-04-09T19:23:58Z",
+      "closed_at": "2021-06-30T13:27:20Z",
+      "first_response_at": null
+    },
+    {
+      "number": 597,
+      "title": "Don't hang for dns error responding to fragmented requests",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-03-19T20:30:18Z",
+      "closed_at": "2021-06-30T13:36:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 596,
+      "title": "If dns lookup fails for all hosts in a pool, memcache get/multiget (and redis mget) requests fail (but not other commands such as incr)",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2021-03-19T15:33:26Z",
+      "closed_at": "2021-06-30T13:36:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 595,
+      "title": "Use nservers instead of ncontinuum to fix segfault when all hosts are ejected",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-02-24T14:28:06Z",
+      "closed_at": "2021-06-30T16:35:52Z",
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "manjuraj",
+      "contributions": 186
+    },
+    {
+      "login": "TysonAndre",
+      "contributions": 95
+    },
+    {
+      "login": "idning",
+      "contributions": 69
+    },
+    {
+      "login": "tan-lawrence",
+      "contributions": 28
+    },
+    {
+      "login": "charsyam",
+      "contributions": 10
+    },
+    {
+      "login": "arnecls",
+      "contributions": 6
+    },
+    {
+      "login": "caniszczyk",
+      "contributions": 6
+    },
+    {
+      "login": "remotezygote",
+      "contributions": 5
+    },
+    {
+      "login": "tom-dalton-fanduel",
+      "contributions": 5
+    },
+    {
+      "login": "rhoml",
+      "contributions": 4
+    },
+    {
+      "login": "andyqzb",
+      "contributions": 3
+    },
+    {
+      "login": "paravoid",
+      "contributions": 3
+    },
+    {
+      "login": "Ayutthaya",
+      "contributions": 3
+    },
+    {
+      "login": "guilhem",
+      "contributions": 2
+    },
+    {
+      "login": "pataquets",
+      "contributions": 2
+    },
+    {
+      "login": "mckelvin",
+      "contributions": 2
+    },
+    {
+      "login": "lizhe-bytedance",
+      "contributions": 2
+    },
+    {
+      "login": "eleusive",
+      "contributions": 2
+    },
+    {
+      "login": "esindril",
+      "contributions": 2
+    },
+    {
+      "login": "matschaffer",
+      "contributions": 2
+    },
+    {
+      "login": "nikai3d",
+      "contributions": 2
+    },
+    {
+      "login": "oldmantaiter",
+      "contributions": 2
+    },
+    {
+      "login": "areina",
+      "contributions": 2
+    },
+    {
+      "login": "mortonfox",
+      "contributions": 1
+    },
+    {
+      "login": "atdt",
+      "contributions": 1
+    },
+    {
+      "login": "dentarg",
+      "contributions": 1
+    },
+    {
+      "login": "rohitpaulk",
+      "contributions": 1
+    },
+    {
+      "login": "pavanky",
+      "contributions": 1
+    },
+    {
+      "login": "raghukul01",
+      "contributions": 1
+    },
+    {
+      "login": "Serekh",
+      "contributions": 1
+    },
+    {
+      "login": "postwait",
+      "contributions": 1
+    },
+    {
+      "login": "Krinkle",
+      "contributions": 1
+    },
+    {
+      "login": "yak0",
+      "contributions": 1
+    },
+    {
+      "login": "cofyc",
+      "contributions": 1
+    },
+    {
+      "login": "deep011",
+      "contributions": 1
+    },
+    {
+      "login": "kukey",
+      "contributions": 1
+    },
+    {
+      "login": "qingping209",
+      "contributions": 1
+    },
+    {
+      "login": "youurayy",
+      "contributions": 1
+    },
+    {
+      "login": "mkadin",
+      "contributions": 1
+    },
+    {
+      "login": "kalifg",
+      "contributions": 1
+    },
+    {
+      "login": "mattrobenolt",
+      "contributions": 1
+    },
+    {
+      "login": "begeekmyfriend",
+      "contributions": 1
+    },
+    {
+      "login": "oremj",
+      "contributions": 1
+    },
+    {
+      "login": "ivmaykov",
+      "contributions": 1
+    },
+    {
+      "login": "essanpupil",
+      "contributions": 1
+    },
+    {
+      "login": "qqshfox",
+      "contributions": 1
+    },
+    {
+      "login": "dksidana",
+      "contributions": 1
+    },
+    {
+      "login": "dennismartensson",
+      "contributions": 1
+    },
+    {
+      "login": "davis",
+      "contributions": 1
+    },
+    {
+      "login": "stoph",
+      "contributions": 1
+    },
+    {
+      "login": "anubhavmishra",
+      "contributions": 1
+    },
+    {
+      "login": "allenlz",
+      "contributions": 1
+    }
+  ],
+  "releases": [
+    {
+      "tag": "0.5.0",
+      "published_at": "2021-07-13T16:10:42Z"
+    },
+    {
+      "tag": "v0.5.0-RC1",
+      "published_at": "2021-07-06T13:48:09Z"
+    },
+    {
+      "tag": "v0.4.1",
+      "published_at": "2015-06-23T06:28:02Z"
+    },
+    {
+      "tag": "v0.4.0",
+      "published_at": "2014-10-18T09:10:53Z"
+    },
+    {
+      "tag": "v0.3.0",
+      "published_at": "2013-12-30T22:23:54Z"
+    }
+  ],
+  "collected_at": "2026-12-07T18:05:43.023568Z"
+}

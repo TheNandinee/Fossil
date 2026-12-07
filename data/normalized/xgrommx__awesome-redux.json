@@ -1,0 +1,1931 @@
+{
+  "full_name": "xgrommx/awesome-redux",
+  "owner": "xgrommx",
+  "name": "awesome-redux",
+  "url": "https://github.com/xgrommx/awesome-redux",
+  "description": "Awesome list of Redux examples and middlewares",
+  "primary_language": null,
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "redux",
+    "redux-documentation"
+  ],
+  "license_spdx": null,
+  "is_archived": false,
+  "is_fork": false,
+  "stars": 12309,
+  "forks": 989,
+  "open_issues": 31,
+  "created_at": "2015-07-05T23:33:49Z",
+  "pushed_at": "2022-10-04T11:14:47Z",
+  "updated_at": "2026-12-06T10:40:46Z",
+  "commits": [
+    {
+      "sha": "5b472a5d2e7968a74c5e7db9c68b21cf4fb5b0d8",
+      "author_login": "xgrommx",
+      "authored_at": "2022-06-08T21:16:05Z",
+      "message": "Merge pull request #345 from nathannguyenn/master"
+    },
+    {
+      "sha": "79dc6e7805b7c16b375c234d96f31976bba2d367",
+      "author_login": "xgrommx",
+      "authored_at": "2022-06-08T21:15:48Z",
+      "message": "Merge pull request #346 from Nilanth/patch-1"
+    },
+    {
+      "sha": "4cc63ec1e779cd0a782a90d02926c00f3f9e8839",
+      "author_login": "Nilanth",
+      "authored_at": "2021-10-13T16:25:50Z",
+      "message": "Added Redux auth starter boilerplate for CRA."
+    },
+    {
+      "sha": "6a483ec79a89fece2d96d74c48b62814cf239000",
+      "author_login": null,
+      "authored_at": "2021-09-23T04:53:38Z",
+      "message": "linking an article regarding redux saga integration"
+    },
+    {
+      "sha": "b75399ffc3cdd3ec84e185cd342f207dee43374f",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:14:46Z",
+      "message": "Merge pull request #315 from miya-start/rename-japanese-version"
+    },
+    {
+      "sha": "9b4abaaf270762624360182369bcaf1e1af8775d",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:13:43Z",
+      "message": "Merge pull request #317 from viktor-ku/patch-1"
+    },
+    {
+      "sha": "74255a54c19b586cfa147d6c06e39d0e7a02e4ab",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:13:14Z",
+      "message": "Merge pull request #318 from knpwrs/patch-2"
+    },
+    {
+      "sha": "fd94c6279c5c3810d79bcba761d2f1c47ea2ccb2",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:13:06Z",
+      "message": "Merge branch 'master' into patch-2"
+    },
+    {
+      "sha": "bffb915cbfbff566d3eeb912101a6d4e888a1d70",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:12:29Z",
+      "message": "Merge pull request #319 from jakoblind/patch-1"
+    },
+    {
+      "sha": "3cc19d927a36b5a4bf68c8e292dd7afb007d3a44",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:12:16Z",
+      "message": "Merge branch 'master' into patch-1"
+    },
+    {
+      "sha": "4f15f4d5997e61a222569115afa4f55727dfe73c",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:11:20Z",
+      "message": "Merge pull request #320 from nthompson196/nthompson196-Redux-Redux-Observable"
+    },
+    {
+      "sha": "d5e662f0232aaea8d05c06d505a7c122891e5f50",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:10:56Z",
+      "message": "Merge pull request #321 from megazazik/master"
+    },
+    {
+      "sha": "82e7493a3e230331805b0a2cb5d5c84f023644e0",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:10:28Z",
+      "message": "Merge pull request #323 from ZhouHansen/add-new-framework"
+    },
+    {
+      "sha": "8069d52c35705b68cddf5e8cf7107ad7ee7c797b",
+      "author_login": "xgrommx",
+      "authored_at": "2020-03-03T23:10:06Z",
+      "message": "Merge pull request #328 from soroushchehresa/patch-1"
+    },
+    {
+      "sha": "743cddaa21e4e40eeffdcec603c4af8668768f47",
+      "author_login": "soroushchehresa",
+      "authored_at": "2020-03-02T09:31:11Z",
+      "message": "Add unsplash-wallpapers"
+    },
+    {
+      "sha": "79c668c47bac156950241506e46b2ec68c2067e1",
+      "author_login": "hanszhoou",
+      "authored_at": "2020-02-26T08:37:06Z",
+      "message": "Add framework: rechyons"
+    },
+    {
+      "sha": "f642935a36db85962357225dcea12d0a20b52f26",
+      "author_login": "megazazik",
+      "authored_at": "2019-11-30T15:59:43Z",
+      "message": "add encaps"
+    },
+    {
+      "sha": "a1793596a7290bd3c542c79befca9800daeca138",
+      "author_login": "nthompson196",
+      "authored_at": "2019-05-10T18:55:55Z",
+      "message": "Added Redux and Redux Observable"
+    },
+    {
+      "sha": "1ae81482576d48e8e3398181e1c3460b348aca1a",
+      "author_login": "jakoblind",
+      "authored_at": "2019-04-23T12:41:59Z",
+      "message": "Added link to \"Learn Redux by coding a Mini-Redux\""
+    },
+    {
+      "sha": "416116b0cf4fd6926f3204928ef9d41b99ca2963",
+      "author_login": "knpwrs",
+      "authored_at": "2019-03-21T13:09:10Z",
+      "message": "Add redux-ts-utils"
+    },
+    {
+      "sha": "572f24795b982b46e91e3844c4556b408dc151e4",
+      "author_login": "viktor-ku",
+      "authored_at": "2019-03-15T10:43:57Z",
+      "message": "eslint-plugin-redux-reselect"
+    },
+    {
+      "sha": "f020d1e7e766cca96a7181f9c0c92e8b813c37ac",
+      "author_login": "miya-start",
+      "authored_at": "2019-02-26T12:32:38Z",
+      "message": "Update Japanese version's site URL of Redux documentation"
+    },
+    {
+      "sha": "44d91847cfdf40c52419603a01b2bfacfee19cfa",
+      "author_login": "xgrommx",
+      "authored_at": "2018-12-04T04:25:34Z",
+      "message": "Merge pull request #307 from qualityjacks/patch-1"
+    },
+    {
+      "sha": "7a6f0ff5153701430280fcaf8295938ac755036e",
+      "author_login": "xgrommx",
+      "authored_at": "2018-12-04T04:24:32Z",
+      "message": "Merge pull request #313 from ctrlplusb/patch-1"
+    },
+    {
+      "sha": "28f83525669d0badb9d9e6d7e7d780467fbb3b89",
+      "author_login": "ctrlplusb",
+      "authored_at": "2018-10-23T15:40:13Z",
+      "message": "Adds easy-peasy"
+    },
+    {
+      "sha": "544685516b5c5a72c6138baeb258a2f244556854",
+      "author_login": "xgrommx",
+      "authored_at": "2018-10-05T15:35:43Z",
+      "message": "Merge pull request #308 from mfpiccolo/master"
+    },
+    {
+      "sha": "0e532c9d10948adf92a8b20218bdf3a8b0580e3d",
+      "author_login": "xgrommx",
+      "authored_at": "2018-10-05T15:35:33Z",
+      "message": "Merge pull request #310 from theaidem/patch-1"
+    },
+    {
+      "sha": "bf647ff388b15e353b278b48025726a8a846b813",
+      "author_login": "xgrommx",
+      "authored_at": "2018-10-05T15:35:23Z",
+      "message": "Merge pull request #311 from perry-mitchell/patch-1"
+    },
+    {
+      "sha": "a2cd807af80d783e21b73932262ee973c121c03e",
+      "author_login": "xgrommx",
+      "authored_at": "2018-10-05T15:35:12Z",
+      "message": "Merge pull request #312 from reactive-crystal/master"
+    },
+    {
+      "sha": "9185b40075181588a58e8c229b304e7721264f2c",
+      "author_login": "luciancaetano",
+      "authored_at": "2018-09-14T02:26:29Z",
+      "message": "Add @reactive-crystal/redux-websocket"
+    },
+    {
+      "sha": "ff0a884e79af7e3a074ed4de14a9275c07c0b7fc",
+      "author_login": "perry-mitchell",
+      "authored_at": "2018-09-04T10:07:16Z",
+      "message": "Add redux-browser-extension-sync to tools"
+    },
+    {
+      "sha": "ced12427e9af0369ae75360494989ea36e0cf82d",
+      "author_login": "theaidem",
+      "authored_at": "2018-07-31T04:29:34Z",
+      "message": "Add stapp to Boilerplate"
+    },
+    {
+      "sha": "9ef7150a3f6764fb4b2f3134e80dcecf581c9161",
+      "author_login": "mfpiccolo",
+      "authored_at": "2018-06-24T22:33:12Z",
+      "message": "Add BlueChip"
+    },
+    {
+      "sha": "45fb0f5be6efdedcb4afb670e9d60cdd5c11fffb",
+      "author_login": "qualityjacks",
+      "authored_at": "2018-06-09T02:30:54Z",
+      "message": "Added Curated Redux Resources"
+    },
+    {
+      "sha": "a89bc0d920bc4a83d7151707245f45ff481c43b6",
+      "author_login": "xgrommx",
+      "authored_at": "2018-03-31T04:27:14Z",
+      "message": "Merge pull request #305 from klis87/patch-1"
+    },
+    {
+      "sha": "2ca2e21f3f6c5ba3011f64fed6877bcf019427ec",
+      "author_login": "xgrommx",
+      "authored_at": "2018-03-31T04:27:05Z",
+      "message": "Merge pull request #306 from janryWang/master"
+    },
+    {
+      "sha": "695490ecfd9e4674d3c4d0560e431d7385e33781",
+      "author_login": null,
+      "authored_at": "2018-03-28T09:31:26Z",
+      "message": "Add redux-callbag middleware"
+    },
+    {
+      "sha": "bc1a2acf10e7aaabda26eac19913336c62885bbc",
+      "author_login": "klis87",
+      "authored_at": "2018-03-26T11:05:10Z",
+      "message": "Add redux-saga-requests to redux tools"
+    },
+    {
+      "sha": "32a6e97eb32b574f768f4f3aabef83b3497f46f4",
+      "author_login": "xgrommx",
+      "authored_at": "2018-02-24T07:44:08Z",
+      "message": "Merge pull request #302 from c0b41/master"
+    },
+    {
+      "sha": "b255ffebd0c0e81c91f95af57692dbdbcb1b935c",
+      "author_login": "xgrommx",
+      "authored_at": "2018-02-24T07:43:58Z",
+      "message": "Merge pull request #303 from anish000kumar/patch-1"
+    },
+    {
+      "sha": "167464cdc10ac0cb98ca57b77fc2004f05e45c9f",
+      "author_login": "xgrommx",
+      "authored_at": "2018-02-24T07:43:39Z",
+      "message": "Merge pull request #304 from alnorris/patch-1"
+    },
+    {
+      "sha": "f7ab4da68539019a34fbc406a95b4b7175c14c5a",
+      "author_login": "alnorris",
+      "authored_at": "2018-02-19T23:02:30Z",
+      "message": "Add redux-actiontyper"
+    },
+    {
+      "sha": "9cdbc3d2c85f7be2af1b2be8637bd520eb2ae2c7",
+      "author_login": "anish000kumar",
+      "authored_at": "2018-01-28T19:55:37Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "ef25dbe3516cf84e0598a70cc4a2793d658a3bec",
+      "author_login": "c0b41",
+      "authored_at": "2018-01-26T21:49:56Z",
+      "message": "Redux-bees"
+    },
+    {
+      "sha": "535b4f32c623a66414fb65f529165b1dc433f442",
+      "author_login": "xgrommx",
+      "authored_at": "2018-01-26T04:21:28Z",
+      "message": "Merge pull request #301 from kwelch/kwelch-patch-1"
+    },
+    {
+      "sha": "5da9250151349c27f207eafb1203029c5a39e370",
+      "author_login": "kwelch",
+      "authored_at": "2018-01-24T15:00:29Z",
+      "message": "Add entities-reducer"
+    },
+    {
+      "sha": "7a0645229f12a8fbeb8536787076734e76973205",
+      "author_login": "xgrommx",
+      "authored_at": "2018-01-21T03:37:40Z",
+      "message": "Merge pull request #299 from lazarljubenovic/patch-1"
+    },
+    {
+      "sha": "26b81675dc3090faebb55e51b4974359753e4911",
+      "author_login": "xgrommx",
+      "authored_at": "2018-01-21T03:37:13Z",
+      "message": "Merge pull request #300 from ShMcK/patch-1"
+    },
+    {
+      "sha": "3bc92af2d0cb24b8035b0d9112ad2fd4183a6a70",
+      "author_login": "ShMcK",
+      "authored_at": "2018-01-19T05:00:19Z",
+      "message": "Add Rematch to list of Redux Frameworks"
+    },
+    {
+      "sha": "14bfd0c8f840d81f9ce92bbf18851205455d3042",
+      "author_login": "lazarljubenovic",
+      "authored_at": "2017-12-18T16:47:01Z",
+      "message": "It's just Angular!"
+    },
+    {
+      "sha": "1ae27cf1d2ee7859fd5e42c1dd5e956b4834cf75",
+      "author_login": "xgrommx",
+      "authored_at": "2017-12-10T15:44:56Z",
+      "message": "Merge pull request #295 from nicoqh/patch01"
+    },
+    {
+      "sha": "2c8856aa6ed7f48c381ff4f88cdf5f6d0b921c7b",
+      "author_login": "xgrommx",
+      "authored_at": "2017-12-10T15:44:43Z",
+      "message": "Merge pull request #297 from shzhng/feature/redoodle"
+    },
+    {
+      "sha": "5703442fb577a77407d4b4693a633907b39a71a5",
+      "author_login": "xgrommx",
+      "authored_at": "2017-12-10T15:44:21Z",
+      "message": "Merge pull request #298 from matthieu-beteille/redux-data-fx"
+    },
+    {
+      "sha": "d869596a6d962257e6d16585bf0ac891309c483a",
+      "author_login": null,
+      "authored_at": "2017-12-07T13:26:23Z",
+      "message": "Add redux-data-fx"
+    },
+    {
+      "sha": "1a0acccb03f8001bb6f916c152e8eb7941136f6e",
+      "author_login": "shzhng",
+      "authored_at": "2017-11-17T16:06:04Z",
+      "message": "add redoodle"
+    },
+    {
+      "sha": "971d46f10fdf0a4393c6f241a622e7048bcb8808",
+      "author_login": "xgrommx",
+      "authored_at": "2017-11-05T21:27:45Z",
+      "message": "Merge pull request #296 from 0-to-1/add-japanese-version"
+    },
+    {
+      "sha": "4807a8e1e91bcd99f8c6640e02e3189100f1a8fb",
+      "author_login": "miya-start",
+      "authored_at": "2017-11-05T01:15:00Z",
+      "message": "Add Japanese version of Redux documentation"
+    },
+    {
+      "sha": "fc77fa623075a067f3ffb0503841cd4b724feeaf",
+      "author_login": "nicoqh",
+      "authored_at": "2017-10-28T17:21:25Z",
+      "message": "update link to the reselect library"
+    },
+    {
+      "sha": "f29cd63a05df74bc8c4e3a37d8a9d3dab68631e2",
+      "author_login": "xgrommx",
+      "authored_at": "2017-10-21T20:07:10Z",
+      "message": "Merge pull request #290 from harshitkumar31/master"
+    },
+    {
+      "sha": "af6ef9726c6b1644153b199192269464c5ee6a40",
+      "author_login": "xgrommx",
+      "authored_at": "2017-10-21T20:07:01Z",
+      "message": "Merge pull request #291 from Charismatron/master"
+    },
+    {
+      "sha": "618042723c723a995ee79c7110c71678a565c940",
+      "author_login": "xgrommx",
+      "authored_at": "2017-10-21T20:06:51Z",
+      "message": "Merge pull request #292 from jmeas/patch-1"
+    },
+    {
+      "sha": "ba2e3d4c1b8edca5501618b5fd47b93bed48f4d0",
+      "author_login": "xgrommx",
+      "authored_at": "2017-10-21T20:06:41Z",
+      "message": "Merge pull request #293 from gaboesquivel/master"
+    },
+    {
+      "sha": "795f511a3c5b2b703e956efeffa260e5a7347ebe",
+      "author_login": "gaboesquivel",
+      "authored_at": "2017-10-19T22:53:56Z",
+      "message": "add table of contents using doctoc"
+    },
+    {
+      "sha": "9851d69e91f7756a5c04fa3ef053fd5288ca4fd8",
+      "author_login": "jamesplease",
+      "authored_at": "2017-10-11T22:14:03Z",
+      "message": "Add redux-resource listings"
+    },
+    {
+      "sha": "47e2cb97107d7952e978773f525c79b2405ce100",
+      "author_login": "Charismatron",
+      "authored_at": "2017-10-08T06:39:15Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "79e7e66babe9d86ffd899fa04845856728764065",
+      "author_login": "harshitkumar31",
+      "authored_at": "2017-10-02T05:51:30Z",
+      "message": "Merge branch 'master' into master"
+    },
+    {
+      "sha": "b03ca8518b28fc39011ea2e66aa7f32af1d13372",
+      "author_login": "harshitkumar31",
+      "authored_at": "2017-10-02T05:45:52Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "2ddfc4b438eda44945a136b075c4a60fdf8d515e",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-10T13:32:05Z",
+      "message": "Merge pull request #288 from aretecode/patch-1"
+    },
+    {
+      "sha": "703de2c013593f4b00f2373e7de7803eee731542",
+      "author_login": "aretecode",
+      "authored_at": "2017-08-10T06:44:54Z",
+      "message": "fix markdown links"
+    },
+    {
+      "sha": "a1f22e2ca32e471cba9261bb1cda5ea6f36cb73c",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-07T11:37:00Z",
+      "message": "Merge pull request #287 from 12bay/master"
+    },
+    {
+      "sha": "1378f6808c47b6e34c5e5ce539484332ad88b361",
+      "author_login": "nghiepdev",
+      "authored_at": "2017-08-07T10:09:39Z",
+      "message": "Add react-redux-modal-flex to package"
+    },
+    {
+      "sha": "8cec8f86ab1e47bbbffe904ef207f87ebb26f77c",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-07T00:04:47Z",
+      "message": "Merge pull request #285 from nickbalestra/patch-1"
+    },
+    {
+      "sha": "2bce8eb041678d23737109625716548e6d9c0286",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-07T00:04:34Z",
+      "message": "Merge pull request #286 from dogada/master"
+    },
+    {
+      "sha": "4f348e98a85e68580af69fa5e2225b5bd6785ab9",
+      "author_login": "dogada",
+      "authored_at": "2017-08-06T15:04:58Z",
+      "message": "Add fast-redux to Boilerplate"
+    },
+    {
+      "sha": "e55318d0f3c107570f7591f465d539269f53fe73",
+      "author_login": "nickbalestra",
+      "authored_at": "2017-08-04T18:02:21Z",
+      "message": "Update README.md"
+    },
+    {
+      "sha": "832bb1bc1ea0ab38adaaaec88a0754b95a91be6b",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-03T22:27:17Z",
+      "message": "Merge pull request #281 from wellguimaraes/patch-1"
+    },
+    {
+      "sha": "48788ab9bc7c2238e16db78bebb1becd4bf9d708",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-03T22:26:58Z",
+      "message": "Merge pull request #282 from martinvd/patch-1"
+    },
+    {
+      "sha": "ee1038938d390a8768efdb53f3916ac1343cdd0b",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-03T22:26:21Z",
+      "message": "Merge pull request #283 from llh911001/master"
+    },
+    {
+      "sha": "319034eedb14ea202ecfea96ff8faaa42a4e7de4",
+      "author_login": "xgrommx",
+      "authored_at": "2017-08-03T22:25:58Z",
+      "message": "Merge pull request #284 from vaidik/add-cookies-middleware"
+    },
+    {
+      "sha": "9702c8151f5e723ac030843226a85d3edaac7645",
+      "author_login": "vaidik",
+      "authored_at": "2017-08-03T07:54:43Z",
+      "message": "add redux-cookies-middleware in the middlewares section"
+    },
+    {
+      "sha": "b056adca034ef5f3b9d44af691fc93292c85f10b",
+      "author_login": null,
+      "authored_at": "2017-08-01T03:05:09Z",
+      "message": "Add Mirror framework in `frameworks`"
+    },
+    {
+      "sha": "34fb16429da1abdc850dd01314b38948e94444e1",
+      "author_login": null,
+      "authored_at": "2017-07-31T22:00:00Z",
+      "message": "Fix repository title"
+    },
+    {
+      "sha": "a8557112f37cf927bca53166c14fabaa220677df",
+      "author_login": "wellguimaraes",
+      "authored_at": "2017-07-21T20:16:04Z",
+      "message": "Added Actionware lib to tools"
+    },
+    {
+      "sha": "3c5f263b3445013c5a5c15b7eecc9cc5dfe0e7de",
+      "author_login": "xgrommx",
+      "authored_at": "2017-07-13T21:59:00Z",
+      "message": "Merge pull request #280 from oxyno-zeta/master"
+    },
+    {
+      "sha": "b8773a848e662b8bbfd4122e2c9ed964fa5dd31d",
+      "author_login": "oxyno-zeta",
+      "authored_at": "2017-07-13T16:19:56Z",
+      "message": "Add Redux-autoreducers in Tools"
+    },
+    {
+      "sha": "5bdc4a0643e1bad984b1ab7a5b837546fc7b6358",
+      "author_login": "xgrommx",
+      "authored_at": "2017-07-06T21:47:05Z",
+      "message": "Merge pull request #279 from joshburgess/patch-1"
+    },
+    {
+      "sha": "b026b9ba96c83ad1efc2282b73ca2209c8f05ca8",
+      "author_login": "joshburgess",
+      "authored_at": "2017-07-06T21:35:07Z",
+      "message": "Add redux-most to Middlewares section"
+    },
+    {
+      "sha": "b28835afffd937a902cf7f77c3d019c658e42fb3",
+      "author_login": "xgrommx",
+      "authored_at": "2017-07-04T15:12:49Z",
+      "message": "Merge pull request #278 from szhigunov/patch-1"
+    },
+    {
+      "sha": "fc50c16d2f19ec2bdd37df124511da9f592225ed",
+      "author_login": "szhigunov",
+      "authored_at": "2017-07-04T14:43:36Z",
+      "message": "Add React Redux Workflow - Graphical Cheat Sheet "
+    },
+    {
+      "sha": "5754880c4231d60c346f27d17302a9c63de2bacd",
+      "author_login": "xgrommx",
+      "authored_at": "2017-07-03T17:56:51Z",
+      "message": "Merge pull request #277 from AndersDJohnson/patch-2"
+    },
+    {
+      "sha": "43b14850a306fb06802e6f04461208edfe963146",
+      "author_login": "AndersDJohnson",
+      "authored_at": "2017-07-02T22:13:19Z",
+      "message": "feat: add redux-reducer-async"
+    },
+    {
+      "sha": "ebdf80f0b78b6fa9c2d303c58f1983320fafbe92",
+      "author_login": "xgrommx",
+      "authored_at": "2017-06-30T21:48:45Z",
+      "message": "Merge pull request #276 from gamtiq/master"
+    },
+    {
+      "sha": "ebc8141bf58884167696a5ac0d86cf62b6aeb44d",
+      "author_login": "gamtiq",
+      "authored_at": "2017-06-28T19:08:55Z",
+      "message": "Add listate to tools"
+    },
+    {
+      "sha": "37450cc57e443b137d72bb2d9858c91d282bedbd",
+      "author_login": "xgrommx",
+      "authored_at": "2017-05-25T14:04:20Z",
+      "message": "Merge pull request #274 from helloyou2012/patch-1"
+    },
+    {
+      "sha": "1077c4921e780c03ef0631b414833b0da4ede04d",
+      "author_login": "xgrommx",
+      "authored_at": "2017-05-25T14:03:51Z",
+      "message": "Merge pull request #275 from FirstStar/master"
+    },
+    {
+      "sha": "390c726a2c484ceaccfae9daebffb795b50112f5",
+      "author_login": "firststar",
+      "authored_at": "2017-05-25T10:10:33Z",
+      "message": "Delete: Doc of Redux(Japanese version) section"
+    },
+    {
+      "sha": "988031be525ef24ac44b21cd690fb182eac92566",
+      "author_login": "helloyou2012",
+      "authored_at": "2017-05-25T08:46:50Z",
+      "message": "Add yax to tools"
+    },
+    {
+      "sha": "a95a5814c2bf9a79dda3033dd88a720d2f9528f4",
+      "author_login": "xgrommx",
+      "authored_at": "2017-05-22T05:33:04Z",
+      "message": "Merge pull request #273 from zhahaoyu/patch-1"
+    },
+    {
+      "sha": "52c8c56b83f68709d9798adf642da69c0415aa07",
+      "author_login": "zhahaoyu",
+      "authored_at": "2017-05-21T18:22:29Z",
+      "message": "Change \"Simple Chinese\" to \"Simplified Chinese\""
+    },
+    {
+      "sha": "29bf88c3f1e47c4e3e703586ebcb8cb8644a0e7e",
+      "author_login": "xgrommx",
+      "authored_at": "2017-05-19T08:54:03Z",
+      "message": "Merge pull request #268 from sabrehagen/patch-1"
+    }
+  ],
+  "issues": [
+    {
+      "number": 347,
+      "title": "Added info about the configure-react CLI package that helps to create Redux Boilerplate",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2022-10-04T11:14:47Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 346,
+      "title": "Add Redux auth starter boilerplate for CRA.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-10-13T16:26:01Z",
+      "closed_at": "2022-06-08T21:15:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 345,
+      "title": "Linking an article regarding redux saga introduction",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2021-09-23T04:58:56Z",
+      "closed_at": "2022-06-08T21:16:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 344,
+      "title": "Dead link",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-10-16T11:37:28Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 343,
+      "title": "Added an article for React State Management using React hooks and Redux",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-10-06T12:43:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 342,
+      "title": "Add redux-async-adapter library",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-10-05T02:29:33Z",
+      "closed_at": "2022-06-07T03:06:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 341,
+      "title": "Add redux-smart-actions library",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-09-10T22:05:10Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 340,
+      "title": "Updated redux-saga-requests with redux-requests",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-09-05T21:37:55Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 339,
+      "title": "Wrong/broken riotjs links",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-07-06T12:45:50Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 338,
+      "title": "Add redux-saga-retry to tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-06-21T16:05:04Z",
+      "closed_at": "2025-03-13T18:56:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 337,
+      "title": "Add react-redux-saga-boilerplate to boilerplates",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-06-21T16:01:58Z",
+      "closed_at": "2025-03-13T18:56:19Z",
+      "first_response_at": null
+    },
+    {
+      "number": 336,
+      "title": "Adds Classpert courses list",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-06-12T05:52:17Z",
+      "closed_at": "2026-11-27T09:05:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 335,
+      "title": "Add feednext below the Resources",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-05-31T10:09:21Z",
+      "closed_at": "2021-12-04T12:32:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 334,
+      "title": "Add redux-dom-mutation-observer middleware",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-05-11T13:46:32Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 333,
+      "title": "add normalized-reducer",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-04-18T19:28:02Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 332,
+      "title": "Add link to list of awesome-lists",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-03-23T11:17:24Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 331,
+      "title": "Added \"Understand and implement your own Redux\"",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-03-18T21:20:34Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 330,
+      "title": "Fix typo and add unsplash-wallpapers to the main Readme",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-03-07T08:44:57Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 329,
+      "title": "Remove redux-ts-utils",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2020-03-03T23:18:22Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 328,
+      "title": "Add unsplash-wallpapers",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-03-02T09:31:24Z",
+      "closed_at": "2020-03-03T23:10:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 323,
+      "title": "Add framework: rechyons",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2020-02-26T08:38:57Z",
+      "closed_at": "2020-03-03T23:10:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 322,
+      "title": "redux-minimal server doesn't response",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2020-01-09T19:48:06Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 321,
+      "title": "add encaps",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-11-30T16:08:07Z",
+      "closed_at": "2020-03-03T23:10:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 320,
+      "title": "Added Redux and Redux Observable",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-05-10T18:56:52Z",
+      "closed_at": "2020-03-03T23:11:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 319,
+      "title": "Added link to \"Learn Redux by coding a Mini-Redux\"",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-04-23T12:42:09Z",
+      "closed_at": "2020-03-03T23:12:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 318,
+      "title": "Add redux-ts-utils",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-03-21T13:09:22Z",
+      "closed_at": "2020-03-03T23:13:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 317,
+      "title": "eslint-plugin-redux-reselect",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-03-15T10:45:35Z",
+      "closed_at": "2020-03-03T23:13:44Z",
+      "first_response_at": null
+    },
+    {
+      "number": 316,
+      "title": "add redux-fluent",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2019-03-10T17:17:42Z",
+      "closed_at": "2021-04-23T21:04:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 315,
+      "title": "Update Japanese version's site URL of Redux documentation",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2019-02-26T13:04:13Z",
+      "closed_at": "2020-03-03T23:14:47Z",
+      "first_response_at": null
+    },
+    {
+      "number": 314,
+      "title": "Added redux-lightweight",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2018-12-20T11:18:25Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 313,
+      "title": "Adds easy-peasy",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-10-23T15:40:25Z",
+      "closed_at": "2018-12-04T04:24:33Z",
+      "first_response_at": null
+    },
+    {
+      "number": 311,
+      "title": "Add redux-browser-extension-sync to tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-09-04T10:07:53Z",
+      "closed_at": "2018-10-05T15:35:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 310,
+      "title": "Add stapp to Boilerplate",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-07-31T04:30:04Z",
+      "closed_at": "2018-10-05T15:35:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 309,
+      "title": "Redux Typescript",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2018-07-25T08:39:39Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 308,
+      "title": "Add BlueChip",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-06-24T22:36:33Z",
+      "closed_at": "2018-10-05T15:35:44Z",
+      "first_response_at": null
+    },
+    {
+      "number": 307,
+      "title": "Added Curated Redux Resources",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-06-09T02:31:02Z",
+      "closed_at": "2018-12-04T04:25:34Z",
+      "first_response_at": null
+    },
+    {
+      "number": 306,
+      "title": "Add redux-callbag middleware",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-28T09:31:59Z",
+      "closed_at": "2018-03-31T04:27:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 305,
+      "title": "Add redux-saga-requests to redux tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-03-26T11:08:15Z",
+      "closed_at": "2018-03-31T04:27:15Z",
+      "first_response_at": null
+    },
+    {
+      "number": 304,
+      "title": "Add redux-actiontyper",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-02-19T23:02:36Z",
+      "closed_at": "2018-02-24T07:43:40Z",
+      "first_response_at": null
+    },
+    {
+      "number": 303,
+      "title": "Added Redux Box",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-28T19:56:28Z",
+      "closed_at": "2018-02-24T07:43:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 302,
+      "title": "Redux-bees",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-26T21:50:16Z",
+      "closed_at": "2018-02-24T07:44:08Z",
+      "first_response_at": null
+    },
+    {
+      "number": 301,
+      "title": "Add entities-reducer",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-24T15:01:02Z",
+      "closed_at": "2018-01-26T04:21:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 300,
+      "title": "Add Rematch to list of Redux Frameworks",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2018-01-19T05:00:57Z",
+      "closed_at": "2018-01-21T03:37:13Z",
+      "first_response_at": null
+    },
+    {
+      "number": 299,
+      "title": "It's just Angular!",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-12-18T16:48:10Z",
+      "closed_at": "2018-01-21T03:37:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 298,
+      "title": "Add redux-data-fx",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-12-07T13:28:34Z",
+      "closed_at": "2017-12-10T15:44:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 297,
+      "title": "Add redoodle",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-11-17T16:07:56Z",
+      "closed_at": "2017-12-10T15:44:43Z",
+      "first_response_at": null
+    },
+    {
+      "number": 296,
+      "title": "Add Japanese version of Redux documentation",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-11-05T01:22:38Z",
+      "closed_at": "2017-11-05T21:27:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 295,
+      "title": "update link to the reselect library",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-10-28T17:22:11Z",
+      "closed_at": "2017-12-10T15:44:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 294,
+      "title": "Add action-creator-mirror",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2017-10-25T10:17:58Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 293,
+      "title": "add table of contents using doctoc",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-10-19T22:59:57Z",
+      "closed_at": "2017-10-21T20:06:42Z",
+      "first_response_at": null
+    },
+    {
+      "number": 292,
+      "title": "Add redux-resource listings",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-10-11T22:14:38Z",
+      "closed_at": "2017-10-21T20:06:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 291,
+      "title": "Update README.md with a book and a video course",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-10-08T06:40:22Z",
+      "closed_at": "2017-10-21T20:07:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 290,
+      "title": "Adding axios-promise-redux-middleware ",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-10-02T05:47:26Z",
+      "closed_at": "2017-10-21T20:07:11Z",
+      "first_response_at": null
+    },
+    {
+      "number": 289,
+      "title": "Adding redux-data-structures",
+      "state": "open",
+      "is_pull_request": true,
+      "created_at": "2017-08-23T22:12:36Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 288,
+      "title": "fix readme links",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-10T06:45:05Z",
+      "closed_at": "2017-08-10T13:32:06Z",
+      "first_response_at": null
+    },
+    {
+      "number": 287,
+      "title": "Add react-redux-modal-flex to package",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-07T10:10:19Z",
+      "closed_at": "2017-08-07T11:37:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 286,
+      "title": "Add fast-redux to Boilerplate",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-06T15:06:20Z",
+      "closed_at": "2017-08-07T00:04:35Z",
+      "first_response_at": null
+    },
+    {
+      "number": 285,
+      "title": "Update README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-04T18:02:46Z",
+      "closed_at": "2017-08-07T00:04:48Z",
+      "first_response_at": null
+    },
+    {
+      "number": 284,
+      "title": "add redux-cookies-middleware in the middlewares section",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-03T07:58:07Z",
+      "closed_at": "2017-08-03T22:25:58Z",
+      "first_response_at": null
+    },
+    {
+      "number": 283,
+      "title": "Add Mirror framework in `frameworks`",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-08-01T03:07:33Z",
+      "closed_at": "2017-08-03T22:26:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 282,
+      "title": "Fix repository title",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-31T22:03:46Z",
+      "closed_at": "2017-08-03T22:26:59Z",
+      "first_response_at": null
+    },
+    {
+      "number": 281,
+      "title": "Added Actionware lib to tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-21T20:16:15Z",
+      "closed_at": "2017-08-03T22:27:18Z",
+      "first_response_at": null
+    },
+    {
+      "number": 280,
+      "title": "Add Redux-autoreducers in Tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-13T16:25:02Z",
+      "closed_at": "2017-07-13T21:59:01Z",
+      "first_response_at": null
+    },
+    {
+      "number": 279,
+      "title": "Add redux-most to Middlewares section",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-06T21:35:22Z",
+      "closed_at": "2017-07-06T21:47:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 278,
+      "title": "Add React Redux Workflow - Graphical Cheat Sheet",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-04T14:43:43Z",
+      "closed_at": "2017-07-04T15:12:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 277,
+      "title": "feat: add redux-reducer-async",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-07-02T22:13:41Z",
+      "closed_at": "2017-07-03T17:56:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 276,
+      "title": "Add listate to tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-06-28T19:10:19Z",
+      "closed_at": "2017-06-30T21:48:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 275,
+      "title": "Delete: Doc of Redux(Japanese version) section",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-05-25T10:14:28Z",
+      "closed_at": "2017-05-25T14:03:52Z",
+      "first_response_at": null
+    },
+    {
+      "number": 274,
+      "title": "Add yax to tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-05-25T08:47:45Z",
+      "closed_at": "2017-05-25T14:04:21Z",
+      "first_response_at": null
+    },
+    {
+      "number": 273,
+      "title": "Change \"Simple Chinese\" to \"Simplified Chinese\"",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-05-21T18:23:01Z",
+      "closed_at": "2017-05-22T05:33:05Z",
+      "first_response_at": null
+    },
+    {
+      "number": 272,
+      "title": "Add redux-url middleware",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-05-18T22:36:17Z",
+      "closed_at": "2017-05-19T08:51:53Z",
+      "first_response_at": null
+    },
+    {
+      "number": 271,
+      "title": "Add redux-on",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-05-02T14:56:43Z",
+      "closed_at": "2017-10-26T08:41:29Z",
+      "first_response_at": null
+    },
+    {
+      "number": 270,
+      "title": "Adding AsyncDataLoader Link",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-04-27T16:12:03Z",
+      "closed_at": "2017-05-19T08:53:22Z",
+      "first_response_at": null
+    },
+    {
+      "number": 269,
+      "title": "Adding react-redux-persist-sentry logging middleware",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-04-12T11:33:54Z",
+      "closed_at": "2017-05-19T08:53:41Z",
+      "first_response_at": null
+    },
+    {
+      "number": 268,
+      "title": "Add redux-action-host middleware",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-04-02T05:50:24Z",
+      "closed_at": "2017-05-19T08:54:04Z",
+      "first_response_at": null
+    },
+    {
+      "number": 267,
+      "title": "Angular to React/Redux",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-03-28T03:19:57Z",
+      "closed_at": "2017-03-28T20:35:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 266,
+      "title": "What about redux-cycles?",
+      "state": "closed",
+      "is_pull_request": false,
+      "created_at": "2017-03-24T12:12:46Z",
+      "closed_at": "2018-08-20T04:12:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 265,
+      "title": "Added react-redux-modal-provider to React section",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-03-15T12:35:07Z",
+      "closed_at": "2017-03-15T15:35:49Z",
+      "first_response_at": null
+    },
+    {
+      "number": 264,
+      "title": "Add entman to tools",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-03-02T17:52:55Z",
+      "closed_at": "2017-03-06T12:10:16Z",
+      "first_response_at": null
+    },
+    {
+      "number": 263,
+      "title": "Add redux-store-validator",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-02-12T04:13:55Z",
+      "closed_at": "2017-02-12T10:30:51Z",
+      "first_response_at": null
+    },
+    {
+      "number": 262,
+      "title": "Correct link for redux documentation in russian",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-02-10T07:21:51Z",
+      "closed_at": "2017-02-10T07:48:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 261,
+      "title": "Update ng2-redux link",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-02-05T00:25:36Z",
+      "closed_at": "2017-02-05T02:49:57Z",
+      "first_response_at": null
+    },
+    {
+      "number": 260,
+      "title": "Added Aurelia Redux Article",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-01-25T08:58:02Z",
+      "closed_at": "2017-02-05T02:50:07Z",
+      "first_response_at": null
+    },
+    {
+      "number": 259,
+      "title": "Added link to Edux.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-01-12T21:13:14Z",
+      "closed_at": "2017-01-13T13:18:14Z",
+      "first_response_at": null
+    },
+    {
+      "number": 258,
+      "title": "Add ARc to boilerplates",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-01-12T19:26:17Z",
+      "closed_at": "2017-02-05T02:50:24Z",
+      "first_response_at": null
+    },
+    {
+      "number": 257,
+      "title": "Added redux-cheerio middleware link",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-01-11T19:07:48Z",
+      "closed_at": "2017-02-05T02:50:37Z",
+      "first_response_at": null
+    },
+    {
+      "number": 256,
+      "title": "Add redux-fetch-middleware in README.",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2017-01-01T12:52:34Z",
+      "closed_at": "2017-01-02T12:33:31Z",
+      "first_response_at": null
+    },
+    {
+      "number": 255,
+      "title": "Update the url of react-redux-book",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-12-10T07:19:18Z",
+      "closed_at": "2016-12-19T14:59:56Z",
+      "first_response_at": null
+    },
+    {
+      "number": 254,
+      "title": "Number of Stars per Project",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2016-12-03T17:06:49Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 253,
+      "title": "Add article, tutorial, boilerplate and middleware in Chinese",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-12-03T06:34:43Z",
+      "closed_at": "2016-12-04T21:28:17Z",
+      "first_response_at": null
+    },
+    {
+      "number": 252,
+      "title": "Broken URL",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-12-01T21:57:46Z",
+      "closed_at": "2016-12-04T21:28:23Z",
+      "first_response_at": null
+    },
+    {
+      "number": 251,
+      "title": "Add android redux sample on examples",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-24T18:21:39Z",
+      "closed_at": "2016-12-04T21:28:30Z",
+      "first_response_at": null
+    },
+    {
+      "number": 250,
+      "title": "add redux-reporter middleware",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-23T20:29:10Z",
+      "closed_at": "2016-11-23T20:33:45Z",
+      "first_response_at": null
+    },
+    {
+      "number": 249,
+      "title": "Add redux-define",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2016-11-20T18:42:44Z",
+      "closed_at": null,
+      "first_response_at": null
+    },
+    {
+      "number": 248,
+      "title": "Added සිංහල, Sinhala language project to Readme",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-20T16:14:43Z",
+      "closed_at": "2016-11-20T17:36:28Z",
+      "first_response_at": null
+    },
+    {
+      "number": 247,
+      "title": "Link to doghouse-redux",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-18T02:19:27Z",
+      "closed_at": "2016-11-18T11:14:50Z",
+      "first_response_at": null
+    },
+    {
+      "number": 246,
+      "title": "redux-react-i18n added",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-10T15:51:21Z",
+      "closed_at": "2016-11-10T23:01:36Z",
+      "first_response_at": null
+    },
+    {
+      "number": 245,
+      "title": "Update README.md",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-10T03:06:05Z",
+      "closed_at": "2016-11-10T23:01:55Z",
+      "first_response_at": null
+    },
+    {
+      "number": 244,
+      "title": "Add Redux Ship",
+      "state": "closed",
+      "is_pull_request": true,
+      "created_at": "2016-11-06T13:06:32Z",
+      "closed_at": "2016-11-10T23:02:08Z",
+      "first_response_at": null
+    },
+    {
+      "number": 243,
+      "title": "Please see this example of using OOP in redux",
+      "state": "open",
+      "is_pull_request": false,
+      "created_at": "2016-11-04T08:53:33Z",
+      "closed_at": null,
+      "first_response_at": null
+    }
+  ],
+  "contributors": [
+    {
+      "login": "xgrommx",
+      "contributions": 487
+    },
+    {
+      "login": "chentsulin",
+      "contributions": 4
+    },
+    {
+      "login": "r-park",
+      "contributions": 4
+    },
+    {
+      "login": "andrewcoelho",
+      "contributions": 3
+    },
+    {
+      "login": "DenisIzmaylov",
+      "contributions": 3
+    },
+    {
+      "login": "lexich",
+      "contributions": 3
+    },
+    {
+      "login": "harshitkumar31",
+      "contributions": 3
+    },
+    {
+      "login": "wapgear",
+      "contributions": 3
+    },
+    {
+      "login": "miya-start",
+      "contributions": 2
+    },
+    {
+      "login": "federicobond",
+      "contributions": 2
+    },
+    {
+      "login": "FredericHeem",
+      "contributions": 2
+    },
+    {
+      "login": "diegohaz",
+      "contributions": 2
+    },
+    {
+      "login": "Jackong",
+      "contributions": 2
+    },
+    {
+      "login": "jhen0409",
+      "contributions": 2
+    },
+    {
+      "login": "lastmjs",
+      "contributions": 2
+    },
+    {
+      "login": "knpwrs",
+      "contributions": 2
+    },
+    {
+      "login": "larsbs",
+      "contributions": 2
+    },
+    {
+      "login": "kolodny",
+      "contributions": 2
+    },
+    {
+      "login": "nara",
+      "contributions": 2
+    },
+    {
+      "login": "wyze",
+      "contributions": 2
+    },
+    {
+      "login": "slybridges",
+      "contributions": 2
+    },
+    {
+      "login": "stoeffel",
+      "contributions": 2
+    },
+    {
+      "login": "wmertens",
+      "contributions": 2
+    },
+    {
+      "login": "dogada",
+      "contributions": 2
+    },
+    {
+      "login": "aaronjensen",
+      "contributions": 2
+    },
+    {
+      "login": "alanrubin",
+      "contributions": 2
+    },
+    {
+      "login": "yildizberkay",
+      "contributions": 2
+    },
+    {
+      "login": "berwin",
+      "contributions": 2
+    },
+    {
+      "login": "appleboy",
+      "contributions": 2
+    },
+    {
+      "login": "caljrimmer",
+      "contributions": 2
+    },
+    {
+      "login": "calvinl",
+      "contributions": 2
+    },
+    {
+      "login": "camsong",
+      "contributions": 2
+    },
+    {
+      "login": "posabsolute",
+      "contributions": 2
+    },
+    {
+      "login": "colinmeinke",
+      "contributions": 2
+    },
+    {
+      "login": "coryhouse",
+      "contributions": 2
+    },
+    {
+      "login": "danielbugl",
+      "contributions": 2
+    },
+    {
+      "login": "2color",
+      "contributions": 2
+    },
+    {
+      "login": "idolize",
+      "contributions": 2
+    },
+    {
+      "login": "Dindaleon",
+      "contributions": 2
+    },
+    {
+      "login": "rubyboy",
+      "contributions": 1
+    },
+    {
+      "login": "jokeyrhyme",
+      "contributions": 1
+    },
+    {
+      "login": "rhrn",
+      "contributions": 1
+    },
+    {
+      "login": "rwieruch",
+      "contributions": 1
+    },
+    {
+      "login": "rishantagarwal",
+      "contributions": 1
+    },
+    {
+      "login": "rickharrison",
+      "contributions": 1
+    },
+    {
+      "login": "rwilhelm",
+      "contributions": 1
+    },
+    {
+      "login": "remko",
+      "contributions": 1
+    },
+    {
+      "login": "raulccabreu",
+      "contributions": 1
+    },
+    {
+      "login": "commandtab",
+      "contributions": 1
+    },
+    {
+      "login": "rajdee",
+      "contributions": 1
+    },
+    {
+      "login": "sandaruny",
+      "contributions": 1
+    },
+    {
+      "login": "ctrlplusb",
+      "contributions": 1
+    },
+    {
+      "login": "ulshv",
+      "contributions": 1
+    },
+    {
+      "login": "szhigunov",
+      "contributions": 1
+    },
+    {
+      "login": "SethDavenport",
+      "contributions": 1
+    },
+    {
+      "login": "ShMcK",
+      "contributions": 1
+    },
+    {
+      "login": "shzhng",
+      "contributions": 1
+    },
+    {
+      "login": "soroushchehresa",
+      "contributions": 1
+    },
+    {
+      "login": "sotayamashita",
+      "contributions": 1
+    },
+    {
+      "login": "anish000kumar",
+      "contributions": 1
+    },
+    {
+      "login": "mxstbr",
+      "contributions": 1
+    },
+    {
+      "login": "mihirsoni",
+      "contributions": 1
+    },
+    {
+      "login": "tuommii",
+      "contributions": 1
+    },
+    {
+      "login": "mfpiccolo",
+      "contributions": 1
+    },
+    {
+      "login": "viruschidai",
+      "contributions": 1
+    },
+    {
+      "login": "supnate",
+      "contributions": 1
+    },
+    {
+      "login": "nthompson196",
+      "contributions": 1
+    },
+    {
+      "login": "nghiepdev",
+      "contributions": 1
+    },
+    {
+      "login": "MethodGrab",
+      "contributions": 1
+    },
+    {
+      "login": "nickbalestra",
+      "contributions": 1
+    },
+    {
+      "login": "nikgraf",
+      "contributions": 1
+    },
+    {
+      "login": "Nilanth",
+      "contributions": 1
+    },
+    {
+      "login": "olegakbarov",
+      "contributions": 1
+    },
+    {
+      "login": "oxyno-zeta",
+      "contributions": 1
+    },
+    {
+      "login": "PatrickJS",
+      "contributions": 1
+    },
+    {
+      "login": "pauldijou",
+      "contributions": 1
+    },
+    {
+      "login": "perry-mitchell",
+      "contributions": 1
+    },
+    {
+      "login": "broucz",
+      "contributions": 1
+    },
+    {
+      "login": "prank7",
+      "contributions": 1
+    },
+    {
+      "login": "prayagverma",
+      "contributions": 1
+    },
+    {
+      "login": "raineroviir",
+      "contributions": 1
+    },
+    {
+      "login": "giphybot",
+      "contributions": 1
+    },
+    {
+      "login": "bekatom",
+      "contributions": 1
+    },
+    {
+      "login": "sorrycc",
+      "contributions": 1
+    },
+    {
+      "login": "cristianszwarc",
+      "contributions": 1
+    },
+    {
+      "login": "dazza999",
+      "contributions": 1
+    },
+    {
+      "login": "gaboesquivel",
+      "contributions": 1
+    },
+    {
+      "login": "Agamennon",
+      "contributions": 1
+    },
+    {
+      "login": "isomoar",
+      "contributions": 1
+    },
+    {
+      "login": "just4fun",
+      "contributions": 1
+    },
+    {
+      "login": "kelvinr",
+      "contributions": 1
+    },
+    {
+      "login": "kiki-le-singe",
+      "contributions": 1
+    },
+    {
+      "login": "mandeepbrar",
+      "contributions": 1
+    },
+    {
+      "login": "nicoqh",
+      "contributions": 1
+    },
+    {
+      "login": "pacrabeted",
+      "contributions": 1
+    },
+    {
+      "login": "qualityjacks",
+      "contributions": 1
+    },
+    {
+      "login": "tngan",
+      "contributions": 1
+    },
+    {
+      "login": "longtian",
+      "contributions": 1
+    },
+    {
+      "login": "hanszhoou",
+      "contributions": 1
+    },
+    {
+      "login": "ufukomer",
+      "contributions": 1
+    }
+  ],
+  "releases": [],
+  "collected_at": "2026-12-07T18:05:49.534612Z"
+}
